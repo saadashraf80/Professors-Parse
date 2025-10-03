@@ -13,8 +13,13 @@
     "axios": "^1.12.2",
     "cheerio": "^1.1.2",
     "csv-writer": "^1.6.0",
+    "fs-extra": "^11.3.2",
     "json2csv": "^6.0.0-alpha.2",
     "node-fetch": "^3.3.2",
-    "puppeteer": "^24.23.0"
+    "playwright": "^1.55.1",
+    "puppeteer": "^24.23.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "user-agents": "^1.1.667"
   }
 }
