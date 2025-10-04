@@ -1,25 +1,25 @@
-Name,Position,Email,Research Interests
+name,Position,email,research
 Dr. Jason Bowey,Lecturer,jason.bowey@usask.ca,
-Dr. Zadia Codabux,Associate Professor,zcodabux@cs.usask.ca,Empirical software engineering; Technical debt; Software metrics; Predictive analytics; Software quality; Software maintenance
-Dr. Ralph  Deters,Professor,deters@cs.usask.ca,Multi-Agent Systems; Scalability & Dependability of Distributed Systems; Mobile & Ubiquitous Computing
-Dr. Christopher  Dutchyn,Associate Professor,dutchyn@cs.usask.ca,Programming Language Design and Implementation; Software Engineering; Programming Environments
-Dr. Derek  Eager,Professor,eager@cs.usask.ca,Computer system performance evaluation and modeling; Distributed computer systems; Computer networks; Internet content distribution; Internet multimedia applications
-Dr. Mark  Eramian,"Professor, Undergraduate Chair",eramian@cs.usask.ca,Image Segmentation; Medical Image Analysis; Computer-assisted Diagnosis; Image Processing; Computer Vision
-Dr. Carl  Gutwin,"Professor, Graduate Chair",gutwin@cs.usask.ca,Human Computer Interaction; Computer Supported Cooperative Work
-Dr. Nadeem  Jamali,Professor,jamali@cs.usask.ca,Concurrency; Distributed Systems; Coordination
-Dr. Lingling Jin,Associate Professor,lingling.jin@cs.usask.ca,Bioinformatics; Natural Computing; Genome Evolution; Comparative Genomics; Mathematical Genomics
+Dr. Zadia Codabux,Associate Professor,zcodabux@cs.usask.ca,"Software quality, Software maintenance"
+Dr. Ralph  Deters,Professor,deters@cs.usask.ca,Multi-Agent Systems
+Dr. Christopher  Dutchyn,Associate Professor,dutchyn@cs.usask.ca,"Programming Language Design and Implementation, Software Engineering"
+Dr. Derek  Eager,Professor,eager@cs.usask.ca,"Distributed computer systems, Computer networks"
+Dr. Mark  Eramian,"Professor, Undergraduate Chair",eramian@cs.usask.ca,Computer Vision
+Dr. Carl  Gutwin,"Professor, Graduate Chair",gutwin@cs.usask.ca,Human Computer Interaction
+Dr. Nadeem  Jamali,Professor,jamali@cs.usask.ca,"Concurrency, Distributed Systems"
+Dr. Lingling Jin,Associate Professor,lingling.jin@cs.usask.ca,
 Dr. Lucas Lehnert,Assistant Professor,lucas.lehnert@usask.ca,
 Dr. Jeff Long,Lecturer,jeff.long@cs.usask.ca,
-Dr. Dwight Makaroff,Professor,makaroff@cs.usask.ca,Distributed Systems and Performance; Multicore Archetechtures and Application Performance; Security and Intrusion Issues in Wireless Networks; Sensor Networks
-Dr. Ian McQuillan,Professor,mcquillan@cs.usask.ca,Bioinformatics; Natural Computing; Formal Language and Automata Theory; Theoretical Computer Science
-Dr. Debajyoti  Mondal,Associate Professor,dmondal@cs.usask.ca,"Information visualization including cartography and visual analytics of big data; Graph drawing and its applications in practical domains; Computational geometry and topological aspects of graph theory; Interdisciplinary research that integrates geometric concepts into software analysis, bioinformatics, and geographic routing"
-Dr. Nathaniel Osgood,Professor,osgood@cs.usask.ca,Computational and Mathematical Modeling and Toolbuilding in Suppor of Public Health
-Dr. Mrigank  Rochan,Assistant Professor,mrochan@cs.usask.ca,Computer Vision; Machine Learning
-Dr. Banani Roy,Associate Professor,banani.roy@usask.ca,"Software Maintenace and Renovaton; Software Analytics; Empirical Software Engineering; Program Comprehension, and; Scientific Workflow Management System"
-Dr. Chanchal  Roy,Professor,croy@cs.usask.ca,Software Engineering; Software Maintenance and Evolution
-Dr. Kevin Schneider,Professor,kevin.schneider@usask.ca,"Software Research; Software Architecture and Design; Software Evolution and Maintenance; Software Analysis and Navigation; Software Visualization, Simulation and Modeling; Forward and Reverse Engineering; Human Computer Interaction; Domain Specific Languages; Collaborative Software Teams"
-Dr. Raymond Spiteri,"Professor, Director of Centre for High-Performance Computing",spiteri@cs.usask.ca,Scientific Computing; Applied Mathematics and Computer Science
-Dr. Natalia Stakhanova,Professor,natalia@cs.usask.ca,Malware analysis & attribution; Software obfuscation & reverse engineering; Mobile security; e-Health security; Security of Internet-of-Things devices
-Dr. Ian  Stavness,"Professor, Department Head",stavness@usask.ca,Biomedical Computation & Visualization; Biomechanical Modeling; Medical Image Processing; Computer Graphics; Physics-based Animation; 3D Displays
-Dr. Julita Vassileva,Professor,jiv@cs.usask.ca,"Personalization, User Modeling, Recommender Systems, Interactive Visualizations; Social Computing, Incentive Mechanisms for Participation, Persuasive Technologies; Social Personalized Learning Environments, Peer-help, Learning Communities; Decentralized Social Architectures, Peer-to-Peer and Multi-Agent Systems; Trust and Privacy, Trust and Reputation Mechanisms"
-Dr. Yen-Ting (Allen) Yeh,Assistant Professor,allen.yeh@usask.ca,Human Computer Interaction; Computer Supported Cooperative Work; Human Factors; Creative Arts; Computer Vision
+Dr. Dwight Makaroff,Professor,makaroff@cs.usask.ca,"Distributed Systems and Performance, Sensor Networks"
+Dr. Ian McQuillan,Professor,mcquillan@cs.usask.ca,
+Dr. Debajyoti  Mondal,Associate Professor,dmondal@cs.usask.ca,"Geographic routing"
+Dr. Nathaniel Osgood,Professor,osgood@cs.usask.ca,
+Dr. Mrigank  Rochan,Assistant Professor,mrochan@cs.usask.ca,"Computer Vision, Machine Learning"
+Dr. Banani Roy,Associate Professor,banani.roy@usask.ca,""
+Dr. Chanchal  Roy,Professor,croy@cs.usask.ca,"Software Engineering, Software Maintenance and Evolution"
+Dr. Kevin Schneider,Professor,kevin.schneider@usask.ca,"Software Architecture and Design, Software Evolution and Maintenance, Human Computer Interaction"
+Dr. Raymond Spiteri,"Professor, Director of Centre for High-Performance Computing",spiteri@cs.usask.ca,
+Dr. Natalia Stakhanova,Professor,natalia@cs.usask.ca,Security of Internet-of-Things devices
+Dr. Ian  Stavness,"Professor, Department Head",stavness@usask.ca,
+Dr. Julita Vassileva,Professor,jiv@cs.usask.ca,"Peer-to-Peer and Multi-Agent Systems"
+Dr. Yen-Ting (Allen) Yeh,Assistant Professor,allen.yeh@usask.ca,"Human Computer Interaction, Computer Vision"

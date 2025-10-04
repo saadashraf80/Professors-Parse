@@ -1,102 +1,102 @@
-Name,Email,Areas of Interest
-Yagiz Aksoy,yagiz@sfu.ca,Illumination and Material Analysis in Images; Realistic Image Editing and Movie Post-Production; Computer Graphics for Cognitive Science
-Alaa Alameldeen,alaa@sfu.ca,Computer Architecture; Memory Systems; Hardware Security; Distributed Systems; Parallel Architectures and High-Performance Computing; Performance Evaluation of Computing Systems
-Saba Alimadadi,saba@sfu.ca,Human-centred software engineering; Program analysis ; Program comprehension; Debugging; Software engineering ; Program analysis; Web engineering
-Matthew Amy,matt_amy@sfu.ca,Research Interests; - Quantum compilers &amp; programming languages; - Quantum circuit optimization; - Formal verification of quantum programs; - Models of quantum computation; ; Teaching Interests; - Theory of classical &amp; quantum computation ; - Programming languages &amp; compilers; - Discrete mathematics
-Ouldooz Baghban Karimi,ouldooz@sfu.ca,"Networks and Systems; Virtualization; Data, Security, and Privacy; Data Communications and Networking; Database Systems; Web Systems Architecture"
-Gregory Baker,ggbaker@sfu.ca,Web technologies and web systems development; Programming languages and paradigms; Introductory programming
+name,email,research
+Yagiz Aksoy,yagiz@sfu.ca,Material Analysis in Images
+Alaa Alameldeen,alaa@sfu.ca,"Distributed Systems, Parallel Architectures and High-Performance Computing, Performance Evaluation of Computing Systems"
+Saba Alimadadi,saba@sfu.ca,"Human-centred software engineering, Software engineering, Web engineering"
+Matthew Amy,matt_amy@sfu.ca,
+Ouldooz Baghban Karimi,ouldooz@sfu.ca,"Networks and Systems, Database Systems, Web Systems Architecture"
+Gregory Baker,ggbaker@sfu.ca,Web technologies and web systems development
 Brad Bart,bbart@sfu.ca,
-Steven Bergner,sbergner@sfu.ca,Data acquisition and machine learning; Visual interfaces for computational modelling ; NLP applications in big data
-Andrei Bulatov,abulatov@sfu.ca,Constraint problems; Computational complexity; Combinatorics; Clone theory and universal algebra; Algorithms and complexity; Discrete mathematics
-Robert D. Cameron,cameron@sfu.ca,High performance parsing and text processing; SIMD and multicore parallelism; Programming language technology; Software systems; Open software technology; Symbolic computing techniques; Hardware-software interface; Software systems capstone projects
-Sheelagh Carpendale,sheelagh@sfu.ca,"Information Visualization, Interaction Design, Large Display Interaction, Visual Analytics, Personal Visualization, Human Computer Interaction, Interactive Technologies, Collaborative Interaction, Open Data, Data Empowerment, Research Methodologies"
-Bobby Chan,bobbyc@sfu.ca,Discrete Mathematics; Web Application Development; Computer Design; Assembly Language Programming; Theoretical Computing Science; Software Engineering
-Angel Chang,angel_xuan_chang@sfu.ca,Natural language processing and understanding; Linking natural language with visual and 3D representations; Multimodal grounding of language; Embodied AI; Machine learning for biodiversity monitoring;
-Mo Chen,mochen@sfu.ca,Multi-robot systems; Safety-critical systems; Motion planning; Control theory; Computational methods; Robotics; ​Dynamical systems ​modeling; Optimization; Numerical analysis
-Victor Cheung,v_cheung@sfu.ca,"Human-Computer Interaction, and interaction &amp; interface design; Physical computing, interactive media, and game design &amp; development; Programming languages; Algorithms and data structures"
-Parmit Chilana,pchilana@sfu.ca,Research Interest:; human-computer interaction; design of interactive systems; crowdsourcing/ social computing; ; Teaching Interests:; user-centered design; research methods; intro programming;
-Diana Cukierman,diana@sfu.ca,"Research Interests:; Computing Science Education; Learning strategies tailored to CS and STEM disciplines (see Academic Enhancement Program); Pedagogy, active learning, communication skills; Artificial Intelligence; ; Teaching Interests:; Introductory programming; Computing Science and Ethics; Artificial Intelligence; Discrete math; Introductory computer architecture;"
-Ryan D'Arcy,rdarcy@sfu.ca,"My research is driven fundamentally by the interface between neuroscience and non-invasive biomedical imaging. The work blends basic studies of complex neural systems with clinical work that uses functional imaging to improve the treatment of brain diseases and disorders.; ; Neuroscience; Systems neuroscience, cognitive neuroscience, clinical neuroscience, and neuropsychology; ; Imaging; High field magnetic resonance imaging (MRI), functional MRI, magnetoencephalography (MEG), high density electroencephalography (EEG), evoked potentials (EPs), event-related brain potentials (ERPs), source analysis, and transcranial magnetic stimulation (TMS); ; Clinical; Brain injury, epilepsy, brain tumours, stroke, Alzheimer’s disease, multiple sclerosis; ; Translational; Medical devices and imaging software"
+Steven Bergner,sbergner@sfu.ca,
+Andrei Bulatov,abulatov@sfu.ca,
+Robert D. Cameron,cameron@sfu.ca,
+Sheelagh Carpendale,sheelagh@sfu.ca,"Human Computer Interaction"
+Bobby Chan,bobbyc@sfu.ca,"Web Application Development, Software Engineering"
+Angel Chang,angel_xuan_chang@sfu.ca,Machine learning for biodiversity monitoring
+Mo Chen,mochen@sfu.ca,
+Victor Cheung,v_cheung@sfu.ca,"Human-Computer Interaction, development, Algorithms and data structures"
+Parmit Chilana,pchilana@sfu.ca,Human-computer interaction
+Diana Cukierman,diana@sfu.ca,"Artificial Intelligence, Artificial Intelligence"
+Ryan D'Arcy,rdarcy@sfu.ca,""
 Toby Donaldson,tjd@sfu.ca,
-John Edgar,johnwill@sfu.ca,"Teaching Interests:; Introductory Computing Science and Programming; Data Structures and Algorithms; Database Systems; ; Research Interests:; Algorithm animations, designing (and playing) games."
-Martin Ester,ester@sfu.ca,Research Interests:; Data mining; Machine learning; Causal discovery; Transfer learning; Knowledge representation and machine learning; Biomedical applications; ; Teaching Interests:; Database systems; Data mining
+John Edgar,johnwill@sfu.ca,""
+Martin Ester,ester@sfu.ca,Machine learning
 Eugene Fiume,efiume@sfu.ca,Computer graphics
-Brian Fraser,bfraser@sfu.ca,"Teaching Interests:; Software engineering, including development methods, object-oriented design, and programming languages; Embedded systems"
-Yasutaka Furukawa,furukawa@sfu.ca,Research Interests:; Computer Vision; Deep Learning; Computer Graphics; Computational Photography; ; Teaching Interests:; Computer Vision; Computer Graphics
-Uwe Glaesser,glaesser@sfu.ca,Research Interests:; Cyber Security; Maritime Security; Crime Data Analysis; Situational Awareness; Formal Engineering Methods
-Qianping Gu,qgu@sfu.ca,Research Interests:; Algorithms and computation; Combinatorial optimization in networks; Parallel/distributed computing; ; Teaching Interests:; Design and analysis of algorithms; Graph algorithms
-Ghassan Hamarneh,hamarneh@sfu.ca,Research Interests:; Medical Image Analysis; ; Teaching Interests:; Scientific computing; Signal and image processing; Health informatics and biomedical computing; Medical imaging and medical image analysis
-Mohamed Hefeeda,mhefeeda@sfu.ca,Research Interests:; Multimedia networking over wired and wireless networks; Peer-to peer systems; Internet Protocols; Cloud and high-performance computing; ; Teaching Interests:; Multimedia Systems; Computer Networks; Operating Systems
-Valentine Kabanets,kabanets@sfu.ca,Research Interests:; Computational complexity theory; Pseudorandomness and derandomization; Circuit lower bounds; Logic in complexity theory; ; Teaching Interests:; Computability and Complexity; Data structures and Algorithms
-Harinder Singh Khangura,khangura@sfu.ca,"Teaching Interests:; Computer Organization/Architecture; Operating Systems; Undergraduate writing courses; ; Research Interests:; The social impact of computers on our lives, such as free speech, privacy, ethics, access, and intellectual property."
-Lawrence Kim,lawkim@sfu.ca,Research Interests:; Human-Computer Interaction; Tangible User Interfaces; Human-Robot Interaction; ; Teaching Interests:; Human-Computer Interaction; Physical Computing; ; Visit my research lab: https://tangent.cs.sfu.ca/
-Steven Ko,steveyko@sfu.ca,Research Interests: ; Systems; Software Engineering; ; Teaching Interests:; Systems; Programming Languages; Software Engineering
-Anne Lavergne,alavergn@sfu.ca,"Research Interests; - Computing Science Education; - Teaching and Learning Strategies such as active learning, effective feedback, assessments; ; Teaching Interests; - Introduction to Computing Science and Software Development using either Python or C and C++; - Data Structures and Programming using C++; - Software Engineering; - Introduction to Computer Systems (Computer Architecture)"
-LINYI LI,linyi_li@sfu.ca,Research Interests:; Deep learning; Trustworthy machine learning and computer security; Large language models; Software engineering; ; Teaching Interests:; Deep learning and large language models; Trustworthy machine learning and computer security; Software engineering and AI
-Maxwell Libbrecht,maxwl@sfu.ca,Research Interests:; machine learning; probabilistic modeling; unsupervised learning; submodular optimization; genomics; gene regulation; ; Teaching Interests:; machine learning; probability and statistics; data structures and algorithms; discrete math
-Angelica Lim,angelica@sfu.ca,Research Interests:; Human Robot Interaction; Affective Computing; Multimodal Perception and Learning; Developmental Robotics; ; Teaching Interests:; Introduction to Computer Science; Software Engineering; Robotics; Artificial Intelligence
-Jiangchuan Liu,jcliu@sfu.ca,"Research Interests:; Internet architecture and protocols; Multimedia content, distribution, and processing; Wireless mobile networking; Cloud computing and big data networking; Online gaming and social networking; ; Teaching Interests:; Data communications and networking; Multimedia computing"
-Felix Lo,felix_lo@sfu.ca,Social and Ethical Critique of AI; Human-AI Symbiosis; Indigenous AI; Critical Philosophy of Technology; Non-western Philosophy of Technology; ; Social and Ethical Implications of Computing Technologies; Technical Writing; Machine Learning; Software Engineering
-Hang Ma,hangma@sfu.ca,Research Interests:; Artificial Intelligence; Robotics; Multi-Agent/Robot Systems; Machine Learning; ; Teaching Interests:; Artificial Intelligence; Intelligent Systems; Robotics
-Ali Mahdavi-Amiri,amahdavi@sfu.ca,Research Interests:; Deep geometry processing; Computational fabrication; Geometric modelling; Computer graphics; ; Teaching Interests:; Visual computing; Artificial intelligence; Geometric modeling; Computer graphics
-Zhengjie Miao,zhengjie_miao@sfu.ca,Research Interests:; Database Systems; Data Management; Data Curation and Integration; Data Provenance; ; Teaching Interests:; Database Systems; Data Science; Data Visualization
-Anders Miltner,miltner@sfu.ca,Research Interests:; Program synthesis; Automated refactoring; Automated verification; Functional programming; ; Teaching Interests:; Programming languages; Formal reasoning; Automated analysis
-Steven Pearce,stevenp@sfu.ca,Research Interests:; Spectral Methods in Mathematics; Computational Magnetohydrodynamics applied to Astrophysical Dynamo Theory; Computational Fluid Dynamics applied to Cratering Mechanics and Oceanic Asteroidal Impact Generation of Megatsunamis; Mathematical Inverse Theory applied to High Energy Astrophysics; The Theory of Technology; Graph Theoretic Approach to Cellular Automata; Quantum Computing; ; Teaching Interests:; Mathematics; Physics; Sociotechnology
-Xue Bin Jason Peng,xbpeng@sfu.ca,Research Interests:; Reinforcement Learning ; Computer Animation; Robotic Locomotion; Motion Control; ; Teaching Interests:; Reinforcement Learning; Computer Animation; Computer Graphics
-Frederick Popowich,popowich@sfu.ca,"Research Interests:; How computers can be used to process human language either to make it easier for human beings to interact with computers, or to make it easier for human beings to interact with each other.; Intelligent Systems and their Applications; ; Teaching Interests:; Natural Language Processing; Artificial intelligence; Big Data"
-Janice Regan,jregan@sfu.ca,"Data communications and networking; Operating systems,; Software engineering"
-Anoop Sarkar,anoop@sfu.ca,"Research Interests:; My research is focused on machine learning algorithms applied to natural language processing: in the areas of statistical machine translation, statistical parsing and formal language theory; ; Teaching Interests:; Computational Linguistics and Natural Language Processing; Programming Languages and Compilers"
-Manolis Savva,msavva@sfu.ca,Research Interests:; human-centric 3D scene analysis; generative methods for 3D content creation; computer graphics for artificial intelligence; ; Teaching Interests:; computer graphics; computer vision; data visualization
-Oliver Schulte,oschulte@cs.sfu.ca,Research Interests:; Machine Learning; Statistical Learning for Relational Databases; Computational Game Theory; Computational Logic; ; Teaching Interests:; Database Systems; Artificial Intelligence; Computers and Society
-Igor Shinkar,ishinkar@sfu.ca,Research Interests:; Computational complexity; Property testing; Discrete mathematics; Probability theory; ; Teaching Interests:; Computability and Complexity; Algorithms; Discrete mathematics
-Arrvindh Shriraman,ashriram@sfu.ca,Research Interests:; Improving energy efficiency of software; Multicore memory systems; Hardware/Software Interface for improving programming; Synchronization; ; Teaching Interests:; Parallel programming and synchronization; Energy conscious software programming
-William Sumner,wsumner@sfu.ca,Research Interests:; Automated debugging &amp; debugging tools; Concurrency &amp; parallelism; Program analysis &amp; transformation; ; Teaching Interests:; Tools and methods for software quality; Compilers &amp; runtime systems
-Andrea Tagliasacchi,andrea.tagliasacchi@sfu.ca,Computer Vision; Computer Graphics; Geometric Deep Learning; 3D Perception
-Mohammad Tayebi,tayebi@sfu.ca,Research Interests; Machine Learning for Cybersecurity; AI Safety and Security; Machine Learning for Public Safety; ; ; Teaching Interests; Applied Cybersecurity; Secure Software Design; Database Systems
-Evgenia Ternovska,ter@sfu.ca,Logic-based artificial intelligence; Knowledge representation; Efficient reasoning
-Sharan Vaswani,sharan_vaswani@sfu.ca,Research Interests:; Reinforcement Learning; Optimization; Machine Learning; ; Teaching Interests:; Optimization; Reinforcement Learning; Machine Learning
-Nicholas Vincent,nicholas_vincent@sfu.ca,Research Interests:; Human-computer interaction; Responsible artificial intelligence; Human-centric machine learning; ; Teaching Interests:; Human-computer interaction; Social computing; Human-centric machine learning
-Keval Vora,keval@sfu.ca,Research Interests:; Parallel &amp; Distributed Computing; Irregular Big Data Processing; High Performance Computing; ; Teaching Interests:; Parallel Computing; Distributed Systems
-Ke Wang,wangk@sfu.ca,Research Interests:; Mining massive datasets; Mining biological data; Graph and network data; Data privacy; ; Teaching Interests:; Database; Data mining and data privacy; Information retrieval
-Tao Wang,taowang@sfu.ca,Research Interests: ; Anonymity networks; Traffic analysis; Privacy enhancing technologies; ; Teaching Interests: ; Computer security and privacy; Discrete mathematics; Machine learning
-Tianzheng Wang,tzwang@sfu.ca,Research Interests:; Database systems; Transaction processing; Synchronization; Parallel and distributed computing; Embedded systems. ; ; Teaching Interests:; Databases; Operating systems ; Parallel programming
-Yuepeng Wang,yuepeng@sfu.ca,Research Interests:; Program synthesis; Program verification; Programming languages; Formal methods; ; Teaching Interests:; Programming languages; Formal Verification; Compilers
-Kay C Wiese,wiese@sfu.ca,Research Interests:; Bioinformatics and Computational Biology; Evolutionary Computation; Computational Intelligence and Machine Learning; ; Teaching Interests:; Computational Biology and Bioinformatics; Data Structures and Algorithms; Discrete Mathematics
-Jianliang Wu,wujl@sfu.ca,Research Interests:; Systems Security and Privacy; Formal Analysis; Machine Learning Security and Privacy; ; Teaching Interests:; Network Security; Software Security; Networks;
-Cynthia Xie,cxie@sfu.ca,Intensive Mandarin Chinese courses; Heritage Mandarin courses; Technical reading and writing
-Xingdong Yang,xingdong_yang@sfu.ca,Research Interests:; Human-Computer Interaction ; ; Teaching Interests: ; Human-Computer Interaction; Mobile Computing
-KangKang Yin,kkyin@sfu.ca,Research Interests:; computer animation; computer graphics; humanoid robotics; machine learning; multimedia analysis; ; Teaching Interests:; Computer Animation; Computer Graphics; Scientific Computing; Machine Learning
-Richard Zhang,haoz@sfu.ca,Research Interests:; Geometry processing; Computer graphics; Shape modelling and analysis; ; Teaching Interests:; Computer graphics; Geometry modeling and processing; Computer animation
-Siqi Zhou,siqi@sfu.ca,Research Interests:; Robotics; Machine Learning; Control Theory; Multi-Robot Coordination; ; Teaching Interests:; Machine Learning; Robot Control; Applied Mathematics
-Zhenman Fang,zhenman@sfu.ca,Computer Engineering; Computer Architecture and Organization; Programming for Heterogeneous Systems; Hardware/Software Codesign
+Brian Fraser,bfraser@sfu.ca,""
+Yasutaka Furukawa,furukawa@sfu.ca,"Computer Vision, Deep Learning"
+Uwe Glaesser,glaesser@sfu.ca, 
+Qianping Gu,qgu@sfu.ca,Parallel/distributed computing
+Ghassan Hamarneh,hamarneh@sfu.ca,
+Mohamed Hefeeda,mhefeeda@sfu.ca, "Peer-to peer systems, Cloud and high-performance computing"
+Valentine Kabanets,kabanets@sfu.ca,
+Harinder Singh Khangura,khangura@sfu.ca,"The social impact of computers on our lives"
+Lawrence Kim,lawkim@sfu.ca,Human-Computer Interaction
+Steven Ko,steveyko@sfu.ca,"Systems, Software Engineering"
+Anne Lavergne,alavergn@sfu.ca,
+LINYI LI,linyi_li@sfu.ca,"Deep learning, Software engineering"
+Maxwell Libbrecht,maxwl@sfu.ca,Machine learning
+Angelica Lim,angelica@sfu.ca,
+Jiangchuan Liu,jcliu@sfu.ca,"Internet architecture and protocols, Cloud computing and big data networking"
+Felix Lo,felix_lo@sfu.ca, "Machine Learning, Software Engineering"
+Hang Ma,hangma@sfu.ca, "Artificial Intelligence, Multi-Agent/Robot Systems, Machine Learning"
+Ali Mahdavi-Amiri,amahdavi@sfu.ca,
+Zhengjie Miao,zhengjie_miao@sfu.ca, Database Systems
+Anders Miltner,miltner@sfu.ca,
+Steven Pearce,stevenp@sfu.ca,
+Xue Bin Jason Peng,xbpeng@sfu.ca,
+Frederick Popowich,popowich@sfu.ca,"Intelligent Systems and their Applications"
+Janice Regan,jregan@sfu.ca,"Networking, Operating systems, Software engineering"
+Anoop Sarkar,anoop@sfu.ca,""
+Manolis Savva,msavva@sfu.ca,
+Oliver Schulte,oschulte@cs.sfu.ca, Machine Learning
+Igor Shinkar,ishinkar@sfu.ca,
+Arrvindh Shriraman,ashriram@sfu.ca,"Improving energy efficiency of software, Synchronization"
+William Sumner,wsumner@sfu.ca,Parallelism
+Andrea Tagliasacchi,andrea.tagliasacchi@sfu.ca,Computer Vision
+Mohammad Tayebi,tayebi@sfu.ca,Machine Learning for Public Safety
+Evgenia Ternovska,ter@sfu.ca,
+Sharan Vaswani,sharan_vaswani@sfu.ca,Machine Learning
+Nicholas Vincent,nicholas_vincent@sfu.ca,Human-computer interaction
+Keval Vora,keval@sfu.ca,"Parallel & Distributed Computing, High Performance Computing"
+Ke Wang,wangk@sfu.ca,
+Tao Wang,taowang@sfu.ca,
+Tianzheng Wang,tzwang@sfu.ca,"Database systems, Transaction processing, Synchronization, Parallel and distributed computing, Embedded systems"
+Yuepeng Wang,yuepeng@sfu.ca,
+Kay C Wiese,wiese@sfu.ca,Machine Learning
+Jianliang Wu,wujl@sfu.ca,Machine Learning
+Cynthia Xie,cxie@sfu.ca,
+Xingdong Yang,xingdong_yang@sfu.ca,Human-Computer Interaction
+KangKang Yin,kkyin@sfu.ca,
+Richard Zhang,haoz@sfu.ca,
+Siqi Zhou,siqi@sfu.ca,Machine Learning
+Zhenman Fang,zhenman@sfu.ca,
 Tenzin Doleck,tenzin_doleck@sfu.ca,
-Saeid Asgari,asgt.saeid@gmail.com,"My research is around developing interpretable and trustworthy (robust, fair, and reliable) machine learning systems that can handle domain shifts and spurious correlations without significant failures. Lately, my work has been focused on foundation models and leveraging language models for interpreting various models, including those related to vision. I am also actively working on addressing copyright and parroting (memorization) issues in large generative models."
-Daniel Cohen-Or,,"I am a Professor at the Department of Computer Science, an ACM fellow, and The Isaias Nizri Chair in Visual Computing. I received a B.Sc. cum laude in both Mathematics and Computer Science (1985), a M.Sc. cum laude in Computer Science (1986) from Ben-Gurion University, and a Ph.D. from the Department of Computer Science (1991) at State University of New York at Stony Brook.; ; My research interests are in Computer Graphics, Visual Computing and Geometric Modeling. Currently, focusing on generative models.; ; I was the recipient of the Eurographics Outstanding Technical Contributions Award in 2005, ACM SIGGRAPH Computer Graphics Achievement Award in 2018. In 2012 I’ve received The People’s Republic of China Friendship Award. In 2015 I’ve been named a Thomson Reuters Highly Cited Researcher. In 2016 I’ve become an adjunct Professor at the Simon Fraser University In 2019 I’ve won The Kadar Family Award for Outstanding Research. In 2020 I’ve received The Eurographics Distinguished Career Award."
+Saeid Asgari,asgt.saeid@gmail.com,"Machine learning"
+Daniel Cohen-Or,,"Visual Computing"
 Graham Finlayson,G.Finlayson@uea.ac.uk,
-Shervin Shirmohammadi,shervin@eecs.uottawa.ca,"Shervin Shirmohammadi received his Ph.D. in Electrical Engineering in 2000 from the University of Ottawa, Canada, and after spending 3 years in the industry as a senior architect and project manager, joined as Assistant Professor the same University, where since 2012 he has been a Full Professor with the School of Electrical Engineering and Computer Science. He is Director of the Discover Laboratory, doing research in machine learning-assisted measurements, especially vision-based measurement, IoT measurements, and multimedia and network measurements. The results of his research, funded by more than $28 million from public and private sectors, have led to over 400 publications, 4 Best Paper awards, over 70 researchers trained at the postdoctoral, PhD, and Master’s levels, 30+ patents and technology transfers to the private sector, and a number of awards. He is the founding Editor-in-Chief of the IEEE Open Journal of Instrumentation and Measurement, was the Editor-in-Chief of the IEEE Transactions on Instrumentation and Measurement from 2017 to 2021, the Associate Editor-in-Chief of IEEE Instrumentation and Measurement Magazine in 2014 and 2015, and is currently on the latter’s editorial board.; ; He has been an IEEE Instrumentation and Measurement Society (IMS) AdCom member since 2014, currently serves as its Executive Vice President, and was a Board of Directors member of IMS's flagship conference IEEE I2MTC from 2014 to 2016.; ; Dr. Shirmohammadi is an IEEE Fellow “for contributions to multimedia systems and network measurements”, winner of the 2019 George S. Glinski Award for Excellence in Research, winner of the 2021 IEEE IMS Distinguished Service Award, winner of the 2023 IEEE IMS Technical Award “for contributions to the advancement of machine learning-assisted measurements”, a Senior Member of the ACM, a University of Ottawa Gold Medalist, and a licensed Professional Engineer in Ontario.;"
-Gregory Mori,mori@sfu.ca,"Dr. Greg Mori was born in Vancouver and grew up in Richmond, BC. He received the Ph.D. degree in Computer Science from the University of California, Berkeley in 2004. He received an Hon. B.Sc. in Computer Science and Mathematics with High Distinction from the University of Toronto in 1999. He spent one year (1997-1998) as an intern at Advanced Telecommunications Research (ATR) in Kyoto, Japan. After graduating from Berkeley, he returned home to Vancouver and is currently a Professor in the School of Computing Science at Simon Fraser University.; ; He was a Visiting Scientist at Google in Mountain View, California in 2014-2015. He served as Director of the School of Computing Science from 2015-2018. He is now Senior Research Director for RBC's Borealis AI.; ; Dr. Mori conducts research in computer vision and machine learning, and teaches classes in data structures and programming, artificial intelligence, computer vision, and machine learning. Dr. Mori received the Canadian Image Processing and Pattern Recognition Society (CIPPRS) Award for Research Excellence and Service in 2008. Dr. Mori received NSERC Discovery Accelerator Supplement awards in 2008 and 2015. He received the ICCV Helmholtz Prize in 2017. He served on the editorial boards of IJCV and T-PAMI, the top journals in computer vision, and on the organizing committees for CVPR, ICCV, ECCV, NeurIPS, and ICLR, the top conferences in computer vision and machine learning. He was a Program Chair for CVPR 2020 and will be a General Chair for CVPR 2023. He is privileged to have worked with many excellent students while at SFU."
-Kwang  Moo Yi,kmyi@cs.ubc.ca,Visual geometry; Computer vision; Machine learning
+Shervin Shirmohammadi,shervin@eecs.uottawa.ca,"Internet of Things"
+Gregory Mori,mori@sfu.ca,""
+Kwang  Moo Yi,kmyi@cs.ubc.ca,"Computer vision, Machine learning"
 Pulei Xiong,pulei.xiong@nrc-cnrc.gc.ca,
-Stella Atkins,stella@sfu.ca,"Medical Image Display and Analysis, and telehealth issues. This includes MR image segmentation, brain atrophy studies, image registration, denoising and enhancement, and radiology workstation design. Additionally, I am interested in the use of eyetrackers which provide a new imaging modality for seeing inside the brain."
-Binay Bhattacharya,binay@sfu.ca,Design and analysis of geometric algorithms; Approximation algorithms; Resource allocation optimization; Vehicle routing; Transportation scheduling
-Warren Burton,burton@sfu.ca,"Research interests include both functional programming and parallel computing, with the primary emphasis being placed on the intersection of these two areas. The overall objective of this work is to contribute to the development of high-level, machine independent languages for parallel programming.; ; Current activities include:; (1) Exploration of methods for permitting nondeterministic behavior in parallel functional programs while retaining deterministic semantics.; (2) Consideration of ways to allow complicated multilinked data structures to be updated in place.; (3) Study of various scheduling problems that arise with the parallel implementation of functional languages.; (4) Development of annotations to control the run-time behavior of parallel functional programs.; (5) Various other issues related to the design, implementation and use of functional languages.; (6) Various other issues related to the design, implementation and use of languages for parallel computing"
-Veronica Dahl,veronica@sfu.ca,"Research Interests:; Logic programming, logic grammars; computational linguistics and its applications; knowledge bases and intelligent systems; computational molecular biology; high level internet programming; ; Teaching Interests:; Computational Linguistics; Artificial Intelligence; Computers in the Humanities; Knowledge based systems"
-James Delgrande,jim@sfu.ca,Research Interests:; Knowledge representation and reasoning; Belief change; Reasoning about action and change; Nonmonotonic reasoning; Preference handling; ; Teaching Interests:; Knowledge Representation; Artificial Intelligence; Database Systems
-Mark Drew,mark@sfu.ca,"Research Interests:; Image processing, colour, computer vision, computer graphics, multimedia, and visualization.; ; Teaching Interests:; Illumination in Imaging and Video; Multimedia Systems"
-Brian Funt,funt@sfu.ca,Research Interests:; Digital Colour Imaging; Colour Constancy; Colour in Medicine; Colour Perception; ; Teaching Interests:; Computational Colour Vision; Machine Vision; Computing Science for Science Students Using MATLAB
-Bob Hadley,hadley@sfu.ca,Research Interests:; Use of connectionist (neural) nets in acquisition of syntactic and semantic knowledge; Philosophical Implications of Artificial Intelligence; The Combinatorial Limitations of Neural Networks; ; Teaching Interests:; Computational Cognitive Science; Artificial Intelligence; Social Implications of Computers
-Bill Havens,havens@sfu.ca,"My research is concerned with developing Constraint Programming methodology for Intelligent Systems applications. The methodology includes constraint solving algorithms, systematic and heuristic search procedures, constraint optimization, belief propagation and multiagent systems. Our research group forms the SFU Intelligent Systems Laboratory .; Constraint Programming is an effective technology for solving real-world combinatorial problems in scheduling, planning and configuration. We are particularly interested in mixed-initiative reasoning systems which allow strong peer interaction between the intelligent system and the user of the system. My current research focuses on combining incremental constructive search methods and iterative repair methods in a unified multiagent architecture called Resolver. We are also interested in adapting bayesian propagation algorithms as heuristics for solving constraint satisfaction problems."
-Pavol Hell,pavol@sfu.ca,Research Interests:; Algorithmic graph theory; Complexity of algorithms; Combinatorics of networks; ; Teaching Interests:; Graph algorithms; Algorithms and complexity; Discrete optimization
-David Mitchell,mitchell@sfu.ca,Propositional satisfiability and finite domain constraint satisfaction results on the complexity of these problems aspects of design of practical algorithms for SAT and CSP application to formal verification and related tasks
-Jian Pei,jpei@sfu.ca,"Teaching Interests:; Data mining; Web search and information retrieval; Database systems; ; Research Interests:; Data mining and database systems; Business intelligence, data warehousing and online analytic processing (OLAP); Web search and information retrieval; Social media and social networks; Health and medical informatics"
-Thomas C. Shermer,shermer@sfu.ca,Research Interests:; Software engineering: tools and methods; Compiler construction; Program transformations; Theoretical computer networks; Computational geometry;
-Tiko Kameda,tiko@sfu.ca,"My research interest lies in the areas of distributed computing, computer networks, computational geometry, and algorithms in general. My current research topics include synchronization in distributed systems, mobile intruders detection in a polygon, and video on demand."
-Ramesh Krishnamurti,ramesh@sfu.ca,Linear programming; Duality; Matching; Designing Approximation algorithms based on linear programming
-Ze-Nian Li,li@sfu.ca,"Research Interests:; Computer vision; Multimedia; Artificial Intelligence; ; Teaching Interests:; Undergraduate and Graduate teaching and curriculum development in Vision and Multimedia; Development of the Dual Degree Programs with Zhejiang University, China"
-Art Liestman,art@sfu.ca,Research Interests:; Network structure; Network communications; Graph theory ; Graph algorithms; ; Teaching Interests:; Algorithms; Complexity; Discrete mathematics; Technical writing
+Stella Atkins,stella@sfu.ca,""
+Binay Bhattacharya,binay@sfu.ca,
+Warren Burton,burton@sfu.ca,"Parallel computing"
+Veronica Dahl,veronica@sfu.ca,""
+James Delgrande,jim@sfu.ca,
+Mark Drew,mark@sfu.ca,"Computer vision"
+Brian Funt,funt@sfu.ca,
+Bob Hadley,hadley@sfu.ca,
+Bill Havens,havens@sfu.ca,"Multiagent systems"
+Pavol Hell,pavol@sfu.ca,
+David Mitchell,mitchell@sfu.ca,
+Jian Pei,jpei@sfu.ca,"Database systems, Web search and information retrieval, Social media and social networks"
+Thomas C. Shermer,shermer@sfu.ca,Software engineering
+Tiko Kameda,tiko@sfu.ca,"Distributed computing, computer networks"
+Ramesh Krishnamurti,ramesh@sfu.ca,
+Ze-Nian Li,li@sfu.ca,"Computer vision; Artificial Intelligence;"
+Art Liestman,art@sfu.ca,Network communications
 Wo-shun Luk,woshun@sfu.ca,Database Systems and Distributed Parallel Processing
-Joseph Peters,peters@sfu.ca,Research Interests:; Modelling and performance analysis of communication networks; Communication algorithms; Distributed computation; Multimedia networking; ; Teaching Interests:; Algorithms and Complexity Theory; Network Communication; Simulation and Modelling
-James J Weinkam,jjw@sfu.ca,"My main interests are in the use of special purpose languages and database techniques to solve applied problems. I am particularly interested in the area of Computational Epidemiology, the analysis of large, public heath databases for the purpose of estimating mortality and morbidity risks. My work has involved analysis of temporal trends in mortality rates and investigation of the potential biases affecting relative risk estimates and techniques for correcting for them."
-Tom Calvert,tom@sfu.ca,"My research focuses on computer based tools for user interaction with multimedia systems. This includes the use of networked multimedia for telelearning and systems for the choreography and animation of human figures.; ; In collaboration with Dr. Linda Harasim of the SFU School of Communication and an interdisciplinary team, we have developed the web-based Virtual-U system for online collaborative learning. I have served as Co-leader of the TeleLearning Network of Centres of Excellence.; ; My co-workers and I in the Graphics and Multimedia Research Lab developed the Life Forms™ system for the choreography and animation of multiple human figures. The system was developed to support human figure animation, movement planning and the composition of dance. Life Forms has been instrumented and was used as a tool to study the creative processes involved in composition and animation. The research work was done in the Graphics and Multimedia Research Lab at SFU. The Life Forms™ product was distributed in Windows'95, Macintosh and Silicon Graphics IRIS versions throughout the world. The software is being further developed and marketed by CREDO Interactive Inc."
+Joseph Peters,peters@sfu.ca,Distributed computation
+James J Weinkam,jjw@sfu.ca,""
+Tom Calvert,tom@sfu.ca,""
 Anthony Hunter Dixon,,
 Ryan Shea,,

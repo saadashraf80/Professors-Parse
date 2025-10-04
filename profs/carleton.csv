@@ -1,49 +1,49 @@
-Name,Position,Email,Research Interests
-AbdelRahman Abdou,Associate Professor,abdou@scs.carleton.ca,"Internet Security; Internet Measurements, Computer Systems and Network Security, SSL/TLS, Secure DNS, Authentication, Secure BGP, Secure Internet Geolocation, Software Defined-Network Security."
-Michel Barbeau,Professor,barbeau@scs.carleton.ca,"Wireless Communications and Networking; Wide area ad hoc networks, underwater communications and networks, quantum communications and networks, software defined radio."
-David Barrera,Associate Professor,David.Barrera@carleton.ca,"Security and environmental sustainability, computer and network security, Internet of Things (IoT) security, operating systems security."
-Olga Baysal,Institute for Data Science Director & Associate Professor,Olga.Baysal@carleton.ca,"Software engineering, Mining Software Repositories, Human Aspects of Software Engineering, Data Science; Empirical software engineering, code review, recommender systems, mining Stack Overflow and GitHub, machine learning, NLP, qualitative research (e.g., survey, experiments, interviews), eye tracking, API summarization, etc."
+name,Position,email,research
+AbdelRahman Abdou,Associate Professor,abdou@scs.carleton.ca,"Internet Security"
+Michel Barbeau,Professor,barbeau@scs.carleton.ca,"Wireless Communications and Networking"
+David Barrera,Associate Professor,David.Barrera@carleton.ca,"Internet of Things (IoT) security, operating systems security."
+Olga Baysal,Institute for Data Science Director & Associate Professor,Olga.Baysal@carleton.ca,"Software engineering, machine learning, API summarization"
 Sean Benjamin,"Lecturer, Teaching Stream",seanbenjamin@cunet.carleton.ca,
-Prosenjit Bose,Chancellor's Professor & Associate Dean (Research and International),jit@scs.carleton.ca,"Algorithms, Data Structures, Computational Geometry, Graph Theory; Design and Analysis of Algorithms and Data Structures, Applied Geometric Computing (applications to manufacturing, computer vision, pattern recognition), Discrete and Computational Geometry, Computer Vision, Data Structures, Discrete Mathematics, Graph Algorithms, Graph Theory, Image Processing, Pattern Recognition, Randomized Algorithms, Routing in Networks"
-Sonia Chiasson,Professor & HCI Program Co-Director,chiasson@scs.carleton.ca,"Usable security, human-computer interaction, computer security, educational games; Usable security and privacy for children, user authentication, usable security for mobile devices, improving mental models of security, visualizations of computer security, persuasive games to improve security behaviour of end-users, phishing and trust of web interfaces, collaborative security code reviews"
-Robert Collier,"Associate Professor, Teaching Stream",robert.collier@scs.carleton.ca,"Genetic Algorithms, Computing Education"
-Jean-Pierre Corriveau,Director and Graduate Director,jeanpier@scs.carleton.ca,For Object-Oriented Testing: scenario testing and test data generation. For Text Understanding: contextualized and generative comprehension
-Dwight Deugo,Associate Professor,deugo@scs.carleton.ca,"Mobile Computing, Peer-to-Peer Computing, Evolutionary Computation (Genetic Algorithms, Genetic Programming, Artificial Life), Object-Oriented Systems, Software Patterns, Programming Languages and Open Source Software.; Eclipse, Beacon Technology, Health informatics and Systems"
-Ahmed El-Roby,Associate Professor,Ahmed.ElRoby@carleton.ca,"Question Answering, Knowledge Graphs Analytics, Domain Adaptation, Data Integration, Sports Analytics.; Question Answering Over Knowledge Graphs, Heterogeneous Recommendations, Knowledge Graphs Analytics, Time-Sensitive Sports Analytics."
-Yuhong Guo,Professor &  Canada Research Chair,Yuhong.Guo@carleton.ca,"Machine Learning, Artificial Intelligence, Computer Vision, Natural Language Processing, Medical Data Analysis; Representation Learning, Domain Adaptation and Generalization, Few-shot Learning, Zero-shot Learning, Continual Learning, Weakly Supervised Learning, Semi-supervised Learning, Unsupervised and Self-Supervised Learning, Reinforcement Learning, Active Learning, Federated Learning, Safe Learning."
+Prosenjit Bose,Chancellor's Professor & Associate Dean (Research and International),jit@scs.carleton.ca,"Computer Vision, Routing in Networks"
+Sonia Chiasson,Professor & HCI Program Co-Director,chiasson@scs.carleton.ca,"Human-computer interaction"
+Robert Collier,"Associate Professor, Teaching Stream",robert.collier@scs.carleton.ca,""
+Jean-Pierre Corriveau,Director and Graduate Director,jeanpier@scs.carleton.ca,""
+Dwight Deugo,Associate Professor,deugo@scs.carleton.ca,"Peer-to-Peer Computing, Programming Languages and Open Source Software"
+Ahmed El-Roby,Associate Professor,Ahmed.ElRoby@carleton.ca,"Time-Sensitive Sports Analytics"
+Yuhong Guo,Professor &  Canada Research Chair,Yuhong.Guo@carleton.ca,"Machine Learning, Artificial Intelligence, Computer Vision, Unsupervised and Self-Supervised Learning"
 Darryl Hill,"Assistant Professor, Teaching Stream",DarrylHill@cmail.carleton.ca,
 Connor Hillen,"Lecturer, Teaching Stream",connorhillen@cunet.carleton.ca,
 Jason Hinek,"Associate Professor, Teaching Stream and Assoc. Director (Recruitment/Outreach)",jason.hinek@carleton.ca,
-Matthew Holden,Associate Professor,Matthew.Holden@carleton.ca,"Surgical Data Science Machine Learning Computer-Assisted Surgery; My primary research interest is in Surgical Data Science. I use machine learning for time series data to improve outcomes in surgery and surgical training, based on sensor information collected in the operating room or simulation environment. Due to the diversity in patients and the cost of adverse outcomes, I advocate for the incorporation of domain knowledge into machine learning for surgery. My work facilitates real-time decision support in the operating room, performance assessment and coaching, and increased surgical efficiency."
-Douglas Howe,Professor,Douglas.Howe@carleton.ca,"Automated Reasoning, Formal Methods in Software Engineering, Programming Languages, and Software Engineering"
-Majid Komeili,Associate Professor,Majid.Komeili@carleton.ca,"Machine learning, deep learning, and related areas in computer vision and natural language processing.; I am interested in interpretable machine learning, deep neural networks, and transfer learning. The goal is to create ML models with explainability in mind or to develop methods that can decipher existing black-box ML models. I am also interested in how ML models can learn to perform new tasks with a limited amount of labeled data; a capability that human is very good at."
-Evangelos Kranakis,Chancellor's Professor,kranakis@scs.carleton.ca,"Analysis of Algorithms and advances in Distributed and Computational Biology, Distributed and Mobile Agent Computing, Networks (Ad Hoc, Communication, Sensor, Social, Wireless). and Cryptographic and Network Security"
-Wilf LaLonde,Professor,lalonde@scs.carleton.ca,"Animation Systems, Interactive 3D Games, Object-Oriented Systems, Parsers, and Computer Graphics"
-Mark Lanthier,Assistant Professor and Assoc. Director (Undergrad),lanthier@scs.carleton.ca,Robotics
+Matthew Holden,Associate Professor,Matthew.Holden@carleton.ca,""
+Douglas Howe,Professor,Douglas.Howe@carleton.ca,"Software Engineering"
+Majid Komeili,Associate Professor,Majid.Komeili@carleton.ca,"Machine learning, deep learning, and related areas in computer vision and natural language processing"
+Evangelos Kranakis,Chancellor's Professor,kranakis@scs.carleton.ca,"Network Security"
+Wilf LaLonde,Professor,lalonde@scs.carleton.ca,"Object-Oriented Systems"
+Mark Lanthier,Assistant Professor and Assoc. Director (Undergrad),lanthier@scs.carleton.ca,""
 Christine Laurendeau,"Associate Professor, Teaching stream",claurend@scs.carleton.ca,
-Anil Maheshwari,Professor & DSAAI Program Director,anil_maheshwari@carleton.ca,"Design, Analysis and Implementation of Algorithms for Problems arising in Computational Geometry, Graph Theory, Discrete Mathematics, and Data Science."
+Anil Maheshwari,Professor & DSAAI Program Director,anil_maheshwari@carleton.ca,""
 Ava McKenney,"Assistant Professor, Teaching Stream",avamckenney@cunet.carleton.ca,
-Edward  Melcer,Associate Professor,edwardmelcer@cunet.carleton.ca,"Human-Computer Interaction, Educational Games, Tangibles, Augmented Reality, Virtual Reality, Game Studies; Game design and development, alternative game controllers, fabrication technologies for games, game-based training and assessment, games for health, games for social good, interactive narratives, visualizing game communities"
-Nadine Marie Moacdieh,Associate Professor,Nadine.Moacdieh@carleton.ca,"Human-computer interaction, user-centered design; Display clutter, data overload, eye tracking, driver distraction, head-up displays, adaptive interfaces, healthcare informatics, interruption management"
-Pat Morin,Professor,morin@scs.carleton.ca,"Algorithms, data structures, graphs, and geometry"
-David Mould,Professor,mould@scs.carleton.ca,"Computer Graphics, Computer Games; Non-Photorealistic Rendering, Image Stylization, Texture Synthesis, Procedural Modeling, Nonlinear Storytelling"
+Edward  Melcer,Associate Professor,edwardmelcer@cunet.carleton.ca,"Human-Computer Interaction"
+Nadine Marie Moacdieh,Associate Professor,Nadine.Moacdieh@carleton.ca,"Human-computer interaction"
+Pat Morin,Professor,morin@scs.carleton.ca,"data structures"
+David Mould,Professor,mould@scs.carleton.ca,""
 Svetlana Obraztsova,Assistant Professor,SvetlanaObraztsova@cunet.carleton.ca,
-Zinovi Rabinovich,Assistant Professor,ZinoviRabinovich@cunet.carleton.ca,"Artificial Intelligence, Multi-Agent Systems, Multi-Agent Learning; Modelling of manipulative interactions, inclusive of machine-human interactions Perceptual control and emergent behaviour"
+Zinovi Rabinovich,Assistant Professor,ZinoviRabinovich@cunet.carleton.ca,"Artificial Intelligence, Multi-Agent Systems"
 Andrew Runka,"Associate Professor, Teaching Stream",AndrewRunka@CUNET.CARLETON.CA,
-Alina Shaikhet,"Associate Professor, Teaching Stream",AlinaShaikhet@cunet.carleton.ca,"Algorithms, Computational Geometry, Graph Theory, Visualization, Computing Education."
-Alexa Sharp,"Associate Professor, Teaching Stream",AlexaSharp3@cunet.carleton.ca,"Algorithms, Algorithmic Game Theory, Network and Graph Theory."
-Michiel Smid,Professor,michiel@scs.carleton.ca,"Algorithms; Computational Geometry, Geometric Networks, Graph Algorithms, Data Structures, Applications of Computational Geometry in Manufacturing"
-Anil Somayaji,Associate Professor,soma@scs.carleton.ca,"Computer Security, Operating Systems, Intrusion Detection, Complex Adaptive Systems, Artificial Life"
-Elizabeth Stobert,Assistant Professor & HCI Program Co-Director,elizabeth.stobert@carleton.ca,"Human-Computer Interaction and Computer Security; Dr. Stobert’s research interests are in usable security systems, applying research from cognitive science to improve the design of security systems. She is interested in usable authentication, usable security for healthcare, and security education."
-Sriram Subramanian,Assistant Professor,SriramSubramanian@cunet.carleton.ca,"Multi-agent Systems, Reinforcement Learning, Game Theory, Deep Learning, Machine Learning, AI Safety, Generative AI; My primary research interest is in the area of multi-agent systems. I am interested in the issues of scale, non-stationarity, effective communication, safety, and sample inefficiency in multi-agent learning systems. As a consequence, my area of work is at the intersection of Reinforcement Learning and Game Theory. I am also highly interested in the theoretical aspects of Reinforcement Learning. I have two important and related long-term research goals. The first is to bridge the widening gap between the theoretical understanding and empirical advances of multi-agent reinforcement learning. The second is to make multi-agent learning algorithms applicable to a variety of large-scale real-world problems."
-Alan Tsang,Assistant Professor,AlanTsang@cunet.carleton.ca,"Artificial Intelligence, Multi-agent Systems, Game Theory, Graph Theory, Social Networks; Computational Social Choice, Voting Theory, Social Network Simulations, Algorithmic Fairness, Fair Allocation"
-Oliver Van Kaick,Associate Professor,Oliver.vanKaick@carleton.ca,"Geometric Modeling, Processing, and Visualization Shape Analysis"
-Paul Van Oorschot,Professor,paulv@scs.carleton.ca,"Authentication, Computer Security, Internet Security, Applied Cryptography, Information Security; Authentication and Identity Management, System Security, Software Security, Application and Web Security, Network Security, Smartphone Security, Usability and Security, Passwords, Public-Key Infrastructure, SSL/TLS."
+Alina Shaikhet,"Associate Professor, Teaching Stream",AlinaShaikhet@cunet.carleton.ca,""
+Alexa Sharp,"Associate Professor, Teaching Stream",AlexaSharp3@cunet.carleton.ca,"Algorithms"
+Michiel Smid,Professor,michiel@scs.carleton.ca,"Algorithms"
+Anil Somayaji,Associate Professor,soma@scs.carleton.ca,"Computer Security, Operating Systems"
+Elizabeth Stobert,Assistant Professor & HCI Program Co-Director,elizabeth.stobert@carleton.ca,"Human-Computer Interaction and Computer Security"
+Sriram Subramanian,Assistant Professor,SriramSubramanian@cunet.carleton.ca,"Multi-agent Systems, Deep Learning, Machine Learning"
+Alan Tsang,Assistant Professor,AlanTsang@cunet.carleton.ca,"Artificial Intelligence, Multi-agent Systems, Fair Allocation"
+Oliver Van Kaick,Associate Professor,Oliver.vanKaick@carleton.ca,""
+Paul Van Oorschot,Professor,paulv@scs.carleton.ca,"Authentication, Computer Security, Internet Security"
 Junfeng Wen,Assistant Professor,JunfengWen@cunet.carleton.ca,Artificial Intelligence and Machine Learning
-Lianying Zhao,Associate Professor,Lianying.Zhao@carleton.ca,"Trusted computing, Hardware/architectural security support, Systems security, Authentication and privacy; Dr. Zhao’s primary research interests mainly concern low-level platform security, including but not limited to hardware, firmware, hypervisor and OS. Specifically, he would like to find out the actual trustworthiness of underlying components that are assumed or have to be trusted, and based on the findings what can be done to eventually achieve trustworthy program execution. He is also interested in solutions to authentication, privacy preservation and data protection that make use of the low-level approaches."
-Dave Campbell,Professor,Dave.Campbell@carleton.ca,"Inferential Data Science, Bayesian Algorithms, Machine Learning, Text and Image Processing, Opening Black Boxes, Computational Statistics"
-Jim Davies,Associate Professor,jim@jimdavies.org,"Artificial intelligence; cognitive modeling; imagination; creativity; aesthetics; mental imagery; brain modeling; Jim Davies runs the Science of Imagination Laboratory, which focuses on making computer models of human imagination–creating visual scenes that are novel but realistic. This involves psychologically-informed artificial intelligence, as well as spiking neural-network modeling."
-Audrey Girouard,Professor,Audrey.Girouard@carleton.ca,"Human Computer Interaction; Next Generation Interaction Techniques, Deformable User Interactions, Flexible Displays, Novel Technologies for Rehabilitation, Accessibility Research"
+Lianying Zhao,Associate Professor,Lianying.Zhao@carleton.ca,"Systems security, Authentication and privacy"
+Dave Campbell,Professor,Dave.Campbell@carleton.ca,"Machine Learning, Image Processing"
+Jim Davies,Associate Professor,jim@jimdavies.org,"Artificial intelligence"
+Audrey Girouard,Professor,Audrey.Girouard@carleton.ca,"Human Computer Interaction"
 Lesley Istead,Assistant Professor,lesley.istead@carleton.ca,
 Chris Joslin,Professor,Chris.Joslin@carleton.ca,
 Ashraf Matrawy,Professor,Ashraf.Matrawy@carleton.ca,

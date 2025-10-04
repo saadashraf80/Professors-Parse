@@ -1,48 +1,48 @@
-Name,Title,Email,Research Topics
-Dr. Raza Abidi,Professor; Director of Health Informatics,ssrabidi@dal.ca,AI in Health; Digital Health; Semantic Web; Decision Support Systems
-Dr. Dirk Arnold,Professor,dirk@cs.dal.ca,Evolutionary computation; Optimization
-Dr. Rob Beiko,Professor,beiko@cs.dal.ca,Bioinformatics; Comparative genomics and phylogenetics; Machine learning; Visualization of biological data; Human microbiome
-Dr. J. Blustein,Associate Professor,jamie@cs.dal.ca,Hypertext; Human-computer interaction; Web science; Digital libraries; Annotation; Text analytics; E-learning; Sensemaking; Information seeking
-Dr. Peter Bodorik,Professor,Peter.Bodorik@dal.ca,Blockchain smart contract development; Transforming BPMN models to smart contracts; Supporting collaborative long-term transactions in blockchains; Developing transactional systems for distributed applications
-Dr. FE Bordeleau,Assistant Professor,fe.bordeleau@dal.ca,Management of Information; Data Analytics; Production Engineering
-Dr. Alexander Brandt,Assistant Professor,ABrandt@dal.ca,"Symbolic and Scientific Computation; Parallel and Heterogeneous Computing; Software Performance Engineering; High-Performance Computing; Software Engineering for Science and Mathematics; Applications in Gaming, Graphics, Simulation, and Visualization"
-Dr. Stephen Brooks,Professor,sbrooks@cs.dal.ca,Computer graphics; Visualization; 3D geospatial information systems
-Dr. Lizbeth Olivia Escobedo Bravo,Assistant Professor,lz750872@dal.ca,Human-Computer Interaction; Ubicomp; Children-Computer Interaction; Accessible Computing
-Dr. Richard Evans,Associate Professor in Digital Innovation,R.Evans@dal.ca,Digital Innovation and Transformation; Design and Engineering Management; Information and Knowledge Management
-Dr. Travis Gagie,Associate Professor,travis.gagie@dal.ca,Compact Data Structures; Data Compression; Pattern Matching; String Algorithms
-Dr. Israat Haque,Associate Professor,israat@dal.ca,Software-defined Networking (SDN); Cyber-physical Systems (CPS); Internet of Things (IoT); 5G/6G technologies
-Dr. Meng He,Professor,mhe@cs.dal.ca,Algorithms & data structures; Computational geometry
-Dr. Carlos R. Hernandez Castillo,Assistant Professor,carlos.hernandez@dal.ca,Neuroimaging; Movement Disorders; Neuroscience; Computer Vision
-Dr. Malcolm Heywood,Professor,mheywood@cs.dal.ca,Genetic programming; Coevolution and reinforcement learning; Partial observability and internal state
-Dr. Vlado Keselj,Professor,vlado@cs.dal.ca,Text processing; Natural language processing; Data mining; Algorithmics; Multi-agent systems; Computational number theory; Programming languages
-Dr. Marta Kryven,Assistant Professor,marta.kryven@dal.ca,Cognitive psychology; Computational models of behaviour; Large Language Models; Spatial navigation; Program synthesis; Representation learning
-Dr. Samer Lahoud,Associate Professor,sml@dal.ca,Wireless communications; Cellular networks; Internet of Things; Network energy efficiency
-Dr. Mayra Donaji Barrera Machuca,Assistant Professor,mbarrera@dal.ca,Human-Computer Interaction (HCI); Virtual Reality; Augmented Reality; 3D User Interfaces design and evaluation; Spatial Thinking
-Dr. Finlay Maguire,Assistant Professor,finlay.maguire@dal.ca,Genomic Epidemiology; Health Data Science; Bioinformatics; Infectious Diseases; Machine Learning; Computational Social Science; Medical Microbiology
-Dr. Joseph Malloch,Associate Professor,jmalloch@dal.ca,Human-computer interaction (HCI); Input device design and evaluation; Sound and music computing; Creativity support tools
-Dr. Manuel Mattheisen,Associate Professor,manuel.mattheisen@dal.ca,Community Health and Epidemiology; Genetic Epidemiology; Bioinformatics; Molecular Genetics (especially in complex traits); Genome-wide Association Studies (GWAS); Polygenic Risk Scoring (PRS); Genomics and Epigenomics
-Dr. Michael McAllister,Associate Professor,mcallist@cs.dal.ca,distributed systems; networks; privacy and security; computational geometry
-Dr. Evangelos E. Milios,Professor,eem@cs.dal.ca,Visual Text Analytics; Modelling and Mining of Networked Information Spaces; Text Mining; Graph Mining; Social Network Analysis
-Dr. Suresh Raja Neethirajan,Associate Professor & Dalhousie University Research Chair,sureshraja@dal.ca,Digital Agriculture; Artificial Intelligence; Big Data Analytics; Animal-Computer Interaction; Sensors & Bio-Instrumentation
-Dr. Oladapo Oyebode,Assistant Professor,oladapo.oyebode@dal.ca,Human-Centred AI; User Adaptive Systems; Persuasive Technologies; Dynamic User Modelling; Intervention Design; Digital Health
-Dr. Sageev Oore,,sageev@dal.ca,"Machine learning; Deep learning; Computational creativity; Deep learning models and tools for music, art & text generation"
-Dr. Rita Orji,Professor,rita.orji@dal.ca,Human-Computer Interaction; Persuasive Technology; Behaviour Change Systems; Games for Change; Personalized and Adaptive Systems; Human-Computer Interaction for Health; Human-Computer Interaction for Development; Internet of Behaviour; Technology for Social and Public Goods
-Dr. Eric Poitras,Associate Professor,eric.poitras@dal.ca,Computer science education; Educational data mining; Learning analytics; Instructional design; Adaptive instructional systems; Self-regulated learning
-Dr. Janarthanan Rajendran,Assistant Professor & Sexton Chair in Reinforcement Learning,janarthanan.rajendran@dal.ca,Reinforcement Learning; Deep Learning
-Dr. Masud Rahman,Assistant Professor,mh264771@dal.ca,Software engineering; Software maintenance & evolution; Software debugging; Code search; Code reviews; Mining software repositories
-Dr. Paul Ralph,Professor,paulralph@dal.ca,Software Engineering; Human-Centered Design; Game Design; Project Management; Research Methods
-Dr. Derek Reilly,Professor,reilly@cs.dal.ca,Human computer interaction; Ubiquitous computing; Mixed reality; Whole body interaction; Computer supported cooperative work; Information visualization
-Dr. Frank Rudzicz,Associate Professor,frank@dal.ca,Natural Language Processing; Machine Learning; Healthcare; Speech Technologies; Explainable AI; Fairness in ML
-Dr. Hassan Sajjad,Associate Professor,HSajjad@dal.ca,Deep learning; Natural language processing; Interpretation of neural network models; Robustness and generalization; Language generation
-Dr. Srinivas (Srini) Sampalli,Professor,srini@cs.dal.ca,"Cyber security, risk mitigation, vulnerability analysis, intrusion detection & prevention; Emerging wireless technologies; Mobile computing; Applications of near field communications (NFC), radio frequency identification (RFID) systems, smartphones, sensor networks & body area networks; Applications of emerging wireless technologies in healthcare"
-Dr. Hanieh Shakeri,Assistant Professor,hanieh@dal.ca,Human Computer Interaction; Ubiquitous Computing; Design Research
-Dr. Tushar Sharma,Assistant Professor,tushar@Dal.Ca,Software engineering; Applied machine learning for software engineering; Software maintenance and evolution; Software code quality and refactoring; Mining software repositories
-Dr. Gabriel Spadon,Assistant Professor,spadon@dal.ca,Data Mining; Geoinformatics; Network Science; Machine Learning; Spatiotemporal Analytics
-Dr. Yujie Tang,Assistant Professor,yujie.tang@dal.ca,Internet of vehicles; Resource management in heterogeneous networks; Machine learning; Software-defined networking; Cooperative networking; Cognitive radio networks
-Dr. Thomas Trappenberg,Professor,tt@cs.dal.ca,Computational neuroscience; Machine learning
-Dr. Rina Wehbe,Assistant Professor,rina.wehbe@dal.ca,Games4change; Learning and Education; Affective Computing; User Difficulty; Expert Users; Animal-computer Interaction
-Dr. Chris Whidden,Assistant Professor,cwhidden@dal.ca,Approximation and fixed-parameter algorithms; Computational biology; Evolutionary trees and networks; Graph theory; Hybridization and lateral genetic transfer; NP-hardness; Oceans data analytics
-Dr. Nils Wilde,Assistant Professor,nils.wilde@dal.ca,"Robotics, Autonomous Systems; Human Robot Interaction, Preference Learning, Online Learning; Multi-robot / multi-agent systems; Planning and Optimization"
-Dr. Ga Wu,Assistant Professor,ga.wu@dal.ca,Machine learning; Recommender Systems; Deep Generative Models
-Dr. Qiang Ye,Professor,qye@cs.dal.ca,Wireless Networks; Mobile Computing; Internet of Things; Network Security; Data Analytics
-Dr. Norbert Zeh,Professor,nzeh@cs.dal.ca,Algorithms and data structures; I/O-efficient and cache-oblivious algorithms; Parallel algorithms; Graph algorithms; Computational geometry
+name,Title,email,research
+Dr. Raza Abidi,Professor; Director of Health Informatics,ssrabidi@dal.ca,"AI in Health, Semantic Web"
+Dr. Dirk Arnold,Professor,dirk@cs.dal.ca,"Optimization"
+Dr. Rob Beiko,Professor,beiko@cs.dal.ca,Machine learning
+Dr. J. Blustein,Associate Professor,jamie@cs.dal.ca,"Human-computer interaction, Web science"
+Dr. Peter Bodorik,Professor,Peter.Bodorik@dal.ca,"Blockchain smart contract development"
+Dr. FE Bordeleau,Assistant Professor,fe.bordeleau@dal.ca,Production Engineering
+Dr. Alexander Brandt,Assistant Professor,ABrandt@dal.ca,"Software Performance Engineering, High-Performance Computing"
+Dr. Stephen Brooks,Professor,sbrooks@cs.dal.ca,""
+Dr. Lizbeth Olivia Escobedo Bravo,Assistant Professor,lz750872@dal.ca,"Human-Computer Interaction, Children-Computer Interaction"
+Dr. Richard Evans,Associate Professor in Digital Innovation,R.Evans@dal.ca,""
+Dr. Travis Gagie,Associate Professor,travis.gagie@dal.ca,""
+Dr. Israat Haque,Associate Professor,israat@dal.ca,Internet of Things
+Dr. Meng He,Professor,mhe@cs.dal.ca,Algorithms
+Dr. Carlos R. Hernandez Castillo,Assistant Professor,carlos.hernandez@dal.ca,Computer Vision
+Dr. Malcolm Heywood,Professor,mheywood@cs.dal.ca,""
+Dr. Vlado Keselj,Professor,vlado@cs.dal.ca,"Multi-agent systems, Programming languages"
+Dr. Marta Kryven,Assistant Professor,marta.kryven@dal.ca,""
+Dr. Samer Lahoud,Associate Professor,sml@dal.ca,Internet of Things
+Dr. Mayra Donaji Barrera Machuca,Assistant Professor,mbarrera@dal.ca,Human-Computer Interaction
+Dr. Finlay Maguire,Assistant Professor,finlay.maguire@dal.ca,Machine Learning
+Dr. Joseph Malloch,Associate Professor,jmalloch@dal.ca,Human-computer interaction
+Dr. Manuel Mattheisen,Associate Professor,manuel.mattheisen@dal.ca,
+Dr. Michael McAllister,Associate Professor,mcallist@cs.dal.ca,"Distributed systems, networks, privacy and security"
+Dr. Evangelos E. Milios,Professor,eem@cs.dal.ca,Social Network Analysis
+Dr. Suresh Raja Neethirajan,Associate Professor & Dalhousie University Research Chair,sureshraja@dal.ca,Artificial Intelligence
+Dr. Oladapo Oyebode,Assistant Professor,oladapo.oyebode@dal.ca,Human-Centred AI
+Dr. Sageev Oore,,sageev@dal.ca,"Machine learning, Deep learning"
+Dr. Rita Orji,Professor,rita.orji@dal.ca,"Human-Computer Interaction for Health; Human-Computer Interaction for Development; Technology for Social and Public Goods"
+Dr. Eric Poitras,Associate Professor,eric.poitras@dal.ca,""
+Dr. Janarthanan Rajendran,Assistant Professor & Sexton Chair in Reinforcement Learning,janarthanan.rajendran@dal.ca,Deep Learning
+Dr. Masud Rahman,Assistant Professor,mh264771@dal.ca,Software engineering
+Dr. Paul Ralph,Professor,paulralph@dal.ca,"Software Engineering, Human-Centered Design, Project Management"
+Dr. Derek Reilly,Professor,reilly@cs.dal.ca,"Human computer interaction, Ubiquitous computing"
+Dr. Frank Rudzicz,Associate Professor,frank@dal.ca,Machine Learning
+Dr. Hassan Sajjad,Associate Professor,HSajjad@dal.ca,Deep learning
+Dr. Srinivas (Srini) Sampalli,Professor,srini@cs.dal.ca,"Sensor networks"
+Dr. Hanieh Shakeri,Assistant Professor,hanieh@dal.ca,Human Computer Interaction
+Dr. Tushar Sharma,Assistant Professor,tushar@Dal.Ca,"Software engineering, Applied machine learning for software engineering"
+Dr. Gabriel Spadon,Assistant Professor,spadon@dal.ca,"Network Science; Machine Learning"
+Dr. Yujie Tang,Assistant Professor,yujie.tang@dal.ca,"Internet of vehicles, Machine learning"
+Dr. Thomas Trappenberg,Professor,tt@cs.dal.ca,Machine learning
+Dr. Rina Wehbe,Assistant Professor,rina.wehbe@dal.ca,""
+Dr. Chris Whidden,Assistant Professor,cwhidden@dal.ca,""
+Dr. Nils Wilde,Assistant Professor,nils.wilde@dal.ca,"Multi-agent systems"
+Dr. Ga Wu,Assistant Professor,ga.wu@dal.ca,Machine learning
+Dr. Qiang Ye,Professor,qye@cs.dal.ca, Internet of Things
+Dr. Norbert Zeh,Professor,nzeh@cs.dal.ca,Algorithms
