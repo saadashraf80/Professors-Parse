@@ -9,8 +9,8 @@ const CSV_PATH = path.resolve("test.csv");      // professors file
 const CV_PATH = path.resolve("resume.pdf");     // your CV
 const SENT_LOG = path.resolve("sent.json");     // track sent emails
 const BATCH_SIZE = 10;                          // max per run
-const BASE_DELAY_MS = 60000;                    // 60s base delay
-const JITTER_MS = 20000;                        // ±20s random delay
+const BASE_DELAY_MS = 60000 * 5;                    // 5min base delay
+const JITTER_MS = 60000 * 4;                        // ±4min random delay
 const DAILY_LIMIT = 100;                        // max emails per day
 
 // === SMTP CONFIG ===
@@ -61,26 +61,62 @@ function saveSent(data) {
   fs.writeFileSync(SENT_LOG, JSON.stringify(data, null, 2));
 }
 
-// personalize email
 function buildEmailBody(prof) {
-  const interest = prof.research
-    ? `I was very interested to see your research in ${prof.research}.`
-    : `I was very interested to read about your research areas.`;
+  // Mapping email domains to university names and countries
+  const universityEmailMap = {
+    "carleton.ca": { name: "Carleton University", country: "Canada" },
+    "chalmers.se": { name: "Chalmers University of Technology", country: "Sweden" },
+    "concordia.ca": { name: "Concordia University", country: "Canada" },
+    "dal.ca": { name: "Dalhousie University", country: "Canada" },
+    "kth.se": { name: "KTH Royal Institute of Technology", country: "Sweden" },
+    "lakeheadu.ca": { name: "Lakehead University", country: "Canada" },
+    "cs.lth.se": { name: "Lund University", country: "Sweden" },
+    "mun.ca": { name: "Memorial University of Newfoundland", country: "Canada" },
+    "cs.usask.ca": { name: "University of Saskatchewan", country: "Canada" },
+    "sfu.ca": { name: "Simon Fraser University", country: "Canada" },
+    "it.uu.se": { name: "Uppsala University", country: "Sweden" },
+    "uregina.ca": { name: "University of Regina", country: "Canada" },
+    "yorku.ca": { name: "York University", country: "Canada" }
+  };
+
+  // Extract the domain from professor's email
+  const emailDomain = prof.email.split('@')[1];
+  const universityInfo = universityEmailMap[emailDomain] || { name: "your university" };
+
+  // Format research string to include "and" before last one if multiple
+  let formattedResearch = prof.research ? prof.research.trim() : null;
+  if (formattedResearch && formattedResearch.includes(',')) {
+    const parts = formattedResearch.split(',').map(p => p.trim()).filter(Boolean);
+    if (parts.length > 1) {
+      formattedResearch = parts.slice(0, -1).join(', ') + ' and ' + parts.slice(-1);
+    }
+  }
+
+  const researchMention = formattedResearch
+    ? `I was interested in your research in <b>${formattedResearch}</b>, which aligns closely with my interests in Software Engineering, DevOps, multimodal AI, and its real-world applications.`
+    : `I was very interested to read about your diverse research areas, which connect well with my interests in applied AI.`;
+
+  // Build the location string (avoid "your country" if missing)
+  const locationText = universityInfo.country
+    ? `${universityInfo.name}, ${universityInfo.country}`
+    : universityInfo.name;
 
   return `
-Dear Professor ${prof.name.split(" ").slice(-1)[0]},
+<p>Dear Professor ${prof.name.split(" ").slice(-1)[0]},</p>
+<p>My name is <b>Waqas Ali Qureshi</b>, and I am pursuing a B.E. in Software Engineering at the <b>National University of Sciences and Technology (NUST)</b>, Pakistan (CGPA 3.18/4, 7th semester). ${researchMention}</p>
+<p>I am currently researching <b>multimodal survival analysis for cardiovascular risk prediction</b>, combining ECG signals, echocardiography, and clinical data using deep learning. I am building an <b>AI-driven lead generation system</b> that automates 70%+ of the lifecycle by integrating LLMs with a dynamic “Lead Memory Vault” for personalized outreach as my final year project. Alongside, I have built strong software engineering skills through internships and roles at <b>Markaz (YC W22)</b>, Pakistan's second largest marketplace with respect to the number of orders and <b>Ehsaas</b>. Hence, I have contributed to scalable systems and cloud-native applications.</p>
+<p>I plan to apply for a <b>Master’s program at ${locationText}</b>, aiming to develop research expertise at the intersection of <b>AI and software systems</b>. I would be deeply honored if I could contribute to your research group and learn under your supervision. My CV is attached for your reference.</p>
 
-My name is Waqas Ali Qureshi — I am completing a B.E. in Software Engineering at NUST (CGPA 3.18/4, currently in my 7th semester). ${interest}
+<p>Would you be open to discussing potential supervision or funded MSc opportunities for a motivated student with my profile?</p>
 
-I am applying for a Master's program and would be honored to be supervised by you. My background includes industry experience in software engineering, and I am transitioning into research in multimodal AI (currently focused on computer vision). My CV is attached.
-
-Would you be open to supervising a motivated MSc student with my profile, potentially with funding? I would be grateful for your guidance.
-
-Best regards,  
-Waqas Ali Qureshi  
-waqasali00123@gmail.com | wqureshi.bese22seecs@seecs.edu.pk | +92 331 5849858
-  `;
+<p>Best regards,<br>
+<b>Waqas Ali Qureshi</b><br>
+<a href="mailto:waqasali00123@gmail.com">waqasali00123@gmail.com</a> | <a href="mailto:wqureshi.bese22seecs@seecs.edu.pk">wqureshi.bese22seecs@seecs.edu.pk</a> | +92 331 5849858</p>
+`;
 }
+
+
+
 
 // send one email
 async function sendEmail(prof) {
@@ -109,6 +145,7 @@ async function sendEmail(prof) {
 
 // main service loop
 async function main() {
+  console.log("here we go again :(")
   while (true) {
     const profs = await loadProfs();
     const sent = loadSent();
@@ -116,9 +153,8 @@ async function main() {
     const countToday = sent.dailyCount[today] || 0;
 
     if (countToday >= DAILY_LIMIT) {
-      console.log("✅ Daily limit reached. Sleeping until tomorrow...");
-      await sleep(1000 * 60 * 60); // sleep 1 hour, then recheck
-      continue;
+      console.log("✅ Daily limit reached.");
+      break;
     }
 
     const remainingToday = DAILY_LIMIT - countToday;
@@ -143,9 +179,13 @@ async function main() {
 
         if (sent.dailyCount[today] >= DAILY_LIMIT) break;
       }
-      await sleep(randomDelay(BASE_DELAY_MS, JITTER_MS));
+
+      const sleepTime = randomDelay(BASE_DELAY_MS, JITTER_MS) 
+      console.log(`Sending next in ${(sleepTime / 60000).toFixed(1)} minutes...`);
+      await sleep(sleepTime);
     }
   }
+  // console.log("hellow")
 }
 
 main().catch(console.error);
