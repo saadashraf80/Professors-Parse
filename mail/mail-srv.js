@@ -5,12 +5,12 @@ import nodemailer from "nodemailer";
 import "dotenv/config";
 
 // === CONFIG ===
-const CSV_PATH = path.resolve("test.csv");      // professors file
+const CSV_PATH = path.resolve("final.csv");      // professors file
 const CV_PATH = path.resolve("resume.pdf");     // your CV
 const SENT_LOG = path.resolve("sent.json");     // track sent emails
 const BATCH_SIZE = 10;                          // max per run
 const BASE_DELAY_MS = 60000 * 5;                    // 5min base delay
-const JITTER_MS = 60000 * 4;                        // ±4min random delay
+const JITTER_MS = 60000;                        // ±1min random delay
 const DAILY_LIMIT = 100;                        // max emails per day
 
 // === SMTP CONFIG ===
@@ -64,7 +64,7 @@ function saveSent(data) {
 function buildEmailBody(prof) {
   // Mapping email domains to university names and countries
   const universityEmailMap = {
-    "carleton.ca": { name: "Carleton University", country: "Canada" },
+    "scs.carleton.ca": { name: "Carleton University", country: "Canada" },
     "chalmers.se": { name: "Chalmers University of Technology", country: "Sweden" },
     "concordia.ca": { name: "Concordia University", country: "Canada" },
     "dal.ca": { name: "Dalhousie University", country: "Canada" },
