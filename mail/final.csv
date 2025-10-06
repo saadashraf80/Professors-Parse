@@ -1,491 +1,522 @@
-"name","email","research"
-"AbdelRahman Abdou","abdou@scs.carleton.ca","Internet Security"
-"Michel Barbeau","barbeau@scs.carleton.ca","Wireless Communications and Networking"
-"David Barrera","David.Barrera@carleton.ca","Internet of Things (IoT) security, operating systems security."
-"Olga Baysal","Olga.Baysal@carleton.ca","Software engineering, machine learning, API summarization"
-"Sean Benjamin","seanbenjamin@cunet.carleton.ca",""
-"Prosenjit Bose","jit@scs.carleton.ca","Computer Vision, Routing in Networks"
-"Sonia Chiasson","chiasson@scs.carleton.ca","Human-computer interaction"
-"Robert Collier","robert.collier@scs.carleton.ca",""
-"Jean-Pierre Corriveau","jeanpier@scs.carleton.ca",""
-"Dwight Deugo","deugo@scs.carleton.ca","Peer-to-Peer Computing, Programming Languages and Open Source Software"
-"Ahmed El-Roby","Ahmed.ElRoby@carleton.ca","Time-Sensitive Sports Analytics"
-"Yuhong Guo","Yuhong.Guo@carleton.ca","Machine Learning, Artificial Intelligence, Computer Vision, Unsupervised and Self-Supervised Learning"
-"Darryl Hill","DarrylHill@cmail.carleton.ca",""
-"Connor Hillen","connorhillen@cunet.carleton.ca",""
-"Jason Hinek","jason.hinek@carleton.ca",""
-"Matthew Holden","Matthew.Holden@carleton.ca",""
-"Douglas Howe","Douglas.Howe@carleton.ca","Software Engineering"
-"Majid Komeili","Majid.Komeili@carleton.ca","Machine learning, deep learning, and related areas in computer vision and natural language processing"
-"Evangelos Kranakis","kranakis@scs.carleton.ca","Network Security"
-"Wilf LaLonde","lalonde@scs.carleton.ca","Object-Oriented Systems"
-"Mark Lanthier","lanthier@scs.carleton.ca",""
-"Christine Laurendeau","claurend@scs.carleton.ca",""
-"Anil Maheshwari","anil_maheshwari@carleton.ca",""
-"Ava McKenney","avamckenney@cunet.carleton.ca",""
-"Edward  Melcer","edwardmelcer@cunet.carleton.ca","Human-Computer Interaction"
-"Nadine Marie Moacdieh","Nadine.Moacdieh@carleton.ca","Human-computer interaction"
-"Pat Morin","morin@scs.carleton.ca","data structures"
-"David Mould","mould@scs.carleton.ca",""
-"Svetlana Obraztsova","SvetlanaObraztsova@cunet.carleton.ca",""
-"Zinovi Rabinovich","ZinoviRabinovich@cunet.carleton.ca","Artificial Intelligence, Multi-Agent Systems"
-"Andrew Runka","AndrewRunka@CUNET.CARLETON.CA",""
-"Alina Shaikhet","AlinaShaikhet@cunet.carleton.ca",""
-"Alexa Sharp","AlexaSharp3@cunet.carleton.ca","Algorithms"
-"Michiel Smid","michiel@scs.carleton.ca","Algorithms"
-"Anil Somayaji","soma@scs.carleton.ca","Computer Security, Operating Systems"
-"Elizabeth Stobert","elizabeth.stobert@carleton.ca","Human-Computer Interaction and Computer Security"
-"Sriram Subramanian","SriramSubramanian@cunet.carleton.ca","Multi-agent Systems, Deep Learning, Machine Learning"
-"Alan Tsang","AlanTsang@cunet.carleton.ca","Artificial Intelligence, Multi-agent Systems, Fair Allocation"
-"Oliver Van Kaick","Oliver.vanKaick@carleton.ca",""
-"Paul Van Oorschot","paulv@scs.carleton.ca","Authentication, Computer Security, Internet Security"
-"Junfeng Wen","JunfengWen@cunet.carleton.ca","Artificial Intelligence and Machine Learning"
-"Lianying Zhao","Lianying.Zhao@carleton.ca","Systems security, Authentication and privacy"
-"Dave Campbell","Dave.Campbell@carleton.ca","Machine Learning, Image Processing"
-"Jim Davies","jim@jimdavies.org","Artificial intelligence"
-"Audrey Girouard","Audrey.Girouard@carleton.ca","Human Computer Interaction"
-"Lesley Istead","lesley.istead@carleton.ca",""
-"Chris Joslin","Chris.Joslin@carleton.ca",""
-"Ashraf Matrawy","Ashraf.Matrawy@carleton.ca",""
-"Omair Shafiq","OmairShafiq@cunet.carleton.ca",""
-"Wei Shi","wei.shi@carleton.ca",""
-"Rob Teather","Rob.Teather@carleton.ca",""
-"Batmaz, Anil Ufuk","ufuk.batmaz@concordia.ca","Virtual Reality, Augmented Reality, Human-Computer Interaction"
-"Belilovsky, Eugene","eugene.belilovsky@concordia.ca",""
-"Bentaleb, Abdelhak","abdelhak.bentaleb@concordia.ca","Computer Networks and Systems, Edge/Cloud Computing, IoT, Applied AI/ML"
-"Bergler, Sabine","sabine.bergler@concordia.ca","artificial intelligence"
-"Cespedes, Sandra","sandra.cespedes@concordia.ca","Internet of Things, Vehicular Networking"
-"Chen, Tse-Hsun (Peter)","tse-hsun.chen@concordia.ca","Software engineering"
-"Constantinides, Constantinos","constantinos.constantinides@concordia.ca",""
-"Dargham, Joumana","joumana.dargham@concordia.ca","Software engineering, Development processes"
-"Desai, Bipin  C.","BipinC.Desai@concordia.ca",""
-"Dohmatob, Elvis","elvis.dohmatob@concordia.ca","Artificial intelligence, machine learning,neural networks,"
-"Eavis, Todd","todd.eavis@concordia.ca","Programming languages, continuous integration and delivery"
-"Fevens, Thomas","thomas.fevens@concordia.ca","Deep Learning"
-"Glatard, Tristan","tristan.glatard@concordia.ca",""
-"Goswami, Dhrubajyoti","dhrubajyoti.goswami@concordia.ca",""
-"Grahne, Gösta","gosta.grahne@concordia.ca",""
-"Guéhéneuc, Yann-Gaël","yann-gael.gueheneuc@concordia.ca","Software development, Internet of Things"
-"Hanna, Aiman","aiman.hanna@concordia.ca",""
-"Harutyunyan, Hovhannes","hovhannes.harutyunyan@concordia.ca",""
-"Hosseini, Mahdi  S.","mahdi.hosseini@concordia.ca",""
-"Houari, Nora","nora.houari@concordia.ca",""
-"Jannatpour, Ali","Ali.Jannatpour@concordia.ca","Software Engineering, Applied Machine Learning"
-"Jaumard, Brigitte","brigitte.jaumard@concordia.ca","Machine Learning, Networking"
-"Jayakumar, Rajagopalan","rajagopalan.jayakumar@concordia.ca",""
-"Kersten-Oertel, Marta","marta.kersten@concordia.ca","Human-Computer Interaction"
-"Kosseim, Leila","leila.kosseim@concordia.ca","Artificial Intelligence"
-"Krzyzak, Adam","adam.krzyzak@concordia.ca",""
-"Mansour, Essam","essam.mansour@concordia.ca",""
-"Mellah, Hakim","hakim.mellah@concordia.ca","Computer Networks, IoT"
-"Mendhurwar, Kaustubha","kaustubha.mendhurwar@concordia.ca",""
-"Morales Alvarado, Rodrigo","rodrigo.moralesalvarado@concordia.ca","Internet of Things"
-"Mudur, Sudhir","sudhir.mudur@concordia.ca","Deep Learning"
-"Narayanan, Lata","lata.narayanan@concordia.ca","Distributed computing"
-"Pankratov, Denis","denis.pankratov@concordia.ca","Algorithm Design"
-"Paquet, Joey","joey.paquet@concordia.ca","Demand-driven computing"
-"Popa, Tiberiu","tiberiu.popa@concordia.ca",""
-"Probst, David  K.","david.probst@concordia.ca",""
-"Poullis, Charalambos","charalambos.poullis@concordia.ca","Computer Vision"
-"Ravanelli, Mirco","mirco.ravanelli@concordia.ca","Deep learning, machine learning, Deep learning networks, Artificial Intelligence"
-"Rigby, Peter","peter.rigby@concordia.ca",""
-"Rilling, Juergen","juergen.rilling@concordia.ca","Software engineering, Internet of Things, machine learning"
-"Shihab, Emad","emad.shihab@concordia.ca","Software Engineering, Software Architecture"
-"Suen, Ching  Yee","chingyee.suen@concordia.ca","Image processing, AI, machine learning"
-"Shiri V., Nematollaah","nemat.shiri@concordia.ca","Database, Machine Learning"
-"Tan, Shin Hwei","shinhwei.tan@concordia.ca","Software Testing,"
-"Tsantalis, Nikolaos","nikolaos.tsantalis@concordia.ca","Software Engineering"
-"Wang, Yang","yang.wang@concordia.ca","Computer vision, machine learning"
-"Xiao, Yiming","yiming.xiao@concordia.ca","Human-computer interaction, machine learning, deep learning, Computer vision"
-"Yan, Yuhong","yuhong.yan@concordia.ca",""
-"Yang, Jinqiu","jinqiu.yang@concordia.ca",""
-"Basha, Nagi","nagi.basha@concordia.ca",""
-"Ghaderpanah, Sadegh","sadegh.ghaderpanah@concordia.ca",""
-"Jababo, Khaled","khaled.jababo@concordia.ca",""
-"Kamthan, Pankaj","pankaj.kamthan@concordia.ca",""
-"Mirsalari, Reza","reza.mirsalari@concordia.ca",""
-"Ranj Bar, Amin","amin.ranjbar@concordia.ca",""
-"Taleb, Mohamed","mohamed.taleb@concordia.ca","Software Architectures, Cloud-Oriented Architecture, Software Engineering"
-"Thiel, Stuart","stuart.thiel@concordia.ca","Web Application Architecture, Enterprise Applications"
-"Titus, Kerly","kerly.titus@concordia.ca",""
-"Vasilyeva, Natalia","natalia.vasilyeva@concordia.ca",""
-"Dr. Raza Abidi","ssrabidi@dal.ca","AI in Health, Semantic Web"
-"Dr. Dirk Arnold","dirk@cs.dal.ca","Optimization"
-"Dr. Rob Beiko","beiko@cs.dal.ca","Machine learning"
-"Dr. J. Blustein","jamie@cs.dal.ca","Human-computer interaction, Web science"
-"Dr. Peter Bodorik","Peter.Bodorik@dal.ca","Blockchain smart contract development"
-"Dr. FE Bordeleau","fe.bordeleau@dal.ca","Production Engineering"
-"Dr. Alexander Brandt","ABrandt@dal.ca","Software Performance Engineering, High-Performance Computing"
-"Dr. Stephen Brooks","sbrooks@cs.dal.ca",""
-"Dr. Lizbeth Olivia Escobedo Bravo","lz750872@dal.ca","Human-Computer Interaction, Children-Computer Interaction"
-"Dr. Richard Evans","R.Evans@dal.ca",""
-"Dr. Travis Gagie","travis.gagie@dal.ca",""
-"Dr. Israat Haque","israat@dal.ca","Internet of Things"
-"Dr. Meng He","mhe@cs.dal.ca","Algorithms"
-"Dr. Carlos R. Hernandez Castillo","carlos.hernandez@dal.ca","Computer Vision"
-"Dr. Malcolm Heywood","mheywood@cs.dal.ca",""
-"Dr. Vlado Keselj","vlado@cs.dal.ca","Multi-agent systems, Programming languages"
-"Dr. Marta Kryven","marta.kryven@dal.ca",""
-"Dr. Samer Lahoud","sml@dal.ca","Internet of Things"
-"Dr. Mayra Donaji Barrera Machuca","mbarrera@dal.ca","Human-Computer Interaction"
-"Dr. Finlay Maguire","finlay.maguire@dal.ca","Machine Learning"
-"Dr. Joseph Malloch","jmalloch@dal.ca","Human-computer interaction"
-"Dr. Manuel Mattheisen","manuel.mattheisen@dal.ca",""
-"Dr. Michael McAllister","mcallist@cs.dal.ca","Distributed systems, networks, privacy and security"
-"Dr. Evangelos E. Milios","eem@cs.dal.ca","Social Network Analysis"
-"Dr. Suresh Raja Neethirajan","sureshraja@dal.ca","Artificial Intelligence"
-"Dr. Oladapo Oyebode","oladapo.oyebode@dal.ca","Human-Centred AI"
-"Dr. Sageev Oore","sageev@dal.ca","Machine learning, Deep learning"
-"Dr. Rita Orji","rita.orji@dal.ca","Human-Computer Interaction for Health; Human-Computer Interaction for Development; Technology for Social and Public Goods"
-"Dr. Eric Poitras","eric.poitras@dal.ca",""
-"Dr. Janarthanan Rajendran","janarthanan.rajendran@dal.ca","Deep Learning"
-"Dr. Masud Rahman","mh264771@dal.ca","Software engineering"
-"Dr. Paul Ralph","paulralph@dal.ca","Software Engineering, Human-Centered Design, Project Management"
-"Dr. Derek Reilly","reilly@cs.dal.ca","Human computer interaction, Ubiquitous computing"
-"Dr. Frank Rudzicz","frank@dal.ca","Machine Learning"
-"Dr. Hassan Sajjad","HSajjad@dal.ca","Deep learning"
-"Dr. Srinivas (Srini) Sampalli","srini@cs.dal.ca","Sensor networks"
-"Dr. Hanieh Shakeri","hanieh@dal.ca","Human Computer Interaction"
-"Dr. Tushar Sharma","tushar@Dal.Ca","Software engineering, Applied machine learning for software engineering"
-"Dr. Gabriel Spadon","spadon@dal.ca","Network Science; Machine Learning"
-"Dr. Yujie Tang","yujie.tang@dal.ca","Internet of vehicles, Machine learning"
-"Dr. Thomas Trappenberg","tt@cs.dal.ca","Machine learning"
-"Dr. Rina Wehbe","rina.wehbe@dal.ca",""
-"Dr. Chris Whidden","cwhidden@dal.ca",""
-"Dr. Nils Wilde","nils.wilde@dal.ca","Multi-agent systems"
-"Dr. Ga Wu","ga.wu@dal.ca","Machine learning"
-"Dr. Qiang Ye","qye@cs.dal.ca"," Internet of Things"
-"Dr. Norbert Zeh","nzeh@cs.dal.ca","Algorithms"
-"Cyrille Artho","artho@kth.se",""
-"Erik Aurell","eaurell@kth.se",""
-"Per Austrin","austrin@kth.se",""
-"Seyedmohammad Azimi Abarghouei","seyaa@kth.se",""
-"Ricardo Baeza Yates","raby2@kth.se",""
-"Musard Balliu","musard@kth.se",""
-"Gisele Barboni Miranda","gmirand@kth.se",""
-"Benoit Baudry","baudry@kth.se",""
-"Claes Beckman","claesb@kth.se",""
-"Slimane Ben Slimane","slimane@kth.se",""
-"Ioana-Oriana Bercea","bercea@kth.se",""
-"Filip Berendt","berendt@kth.se",""
-"Emil Björnson","emilbjo@kth.se",""
-"Henrik Boström","bostromh@kth.se",""
-"Gunilla Elisabeth Bradley","gbradley@kth.se",""
-"Francesco Brandoli","brandoli@kth.se",""
-"David Broman","dbro@kth.se",""
-"Mats Brorsson","matsbror@kth.se",""
-"Joel Brynielsson","joel@kth.se",""
-"Sonja Buchegger","buc@kth.se",""
-"Paris Carbone","parisc@kth.se",""
-"Cicek Cavdar","cavdar@kth.se",""
-"Torsten Cegrell","cegrell@kth.se",""
-"Marco Chiesa","mchiesa@kth.se",""
-"Mika Cohen","mikac@kth.se",""
-"Jörg Conradt","jconradt@kth.se",""
-"Sebastian Dalleiger","sdall@kth.se",""
-"Mads Dam","mfd@kth.se",""
-"György Dán","gyuri@kth.se",""
-"Roberto De La Torre Martinez","rdltm@kth.se",""
-"Mathias Ekstedt","mekstedt@kth.se",""
-"Olivia Eriksson","olivia@kth.se",""
-"Andreas Ermedahl","ermedahl@kth.se",""
-"Carlo Fischione","carlofi@kth.se",""
-"Viktoria Fodor","vjfodor@kth.se",""
-"Erik Fransén","erikf@kth.se",""
-"Zhenggang Gao","zga@kth.se",""
-"Aristides Gionis","argioni@kth.se",""
-"Sarunas Girdzijauskas","sarunasg@kth.se",""
-"Roberto Guanciale","robertog@kth.se",""
-"Dilian Gurov","dilian@kth.se",""
-"Julius Häger","juliusha@kth.se",""
-"Anne Håkansson","annehak@kth.se",""
-"Philipp Haller","phaller@kth.se",""
-"Jeanette Hällgren Kotaleski","jeanette@kth.se",""
-"Pawel Andrzej Herman","paherman@kth.se",""
-"Markus Hidell","mahidell@kth.se",""
-"Johannes Hjorth","hjorth@kth.se",""
-"Johan Hoffman","jhoffman@kth.se",""
-"Anders Holst","aho@kth.se",""
-"Johan Jansson","jjan@kth.se",""
-"Carl-Gustaf Jansson","cgja@kth.se",""
-"Hongyu Jin","hongyuj@kth.se",""
-"Pontus Johnson","pontusj@kth.se",""
-"Viggo Kann","viggo@kth.se",""
-"Johan Karlander","karlan@kth.se",""
-"Gunnar Karlsson","gk@kth.se",""
-"Benjamin Kelley","bekelley@kth.se",""
-"Fredrik Kilander","fki@kth.se",""
-"Dejan Kostic","dmk@kth.se",""
-"Alexander Kozlov","akozlov@kth.se",""
-"Arvind Kumar","arvkumar@kth.se",""
-"Jens Lagergren","jensl@kth.se",""
-"Anders Lansner","ala@kth.se",""
-"Frej Larssen","flarssen@kth.se",""
-"Joakim Lilliesköld","joakiml@kth.se",""
-"Tony Lindeberg","tony@kth.se",""
-"Joakim Loxdal","loxdal@kth.se",""
-"Monika Lundell","molun@kth.se",""
-"Gerald Quentin Maguire Jr","maguire@kth.se",""
-"Jan Markendahl","janmar@kth.se",""
-"Stefano Markidis","markidis@kth.se",""
-"Ingemar Markström","ingemarm@kth.se",""
-"Björn Martinsson","bmart@kth.se",""
-"Erik Marton Åsgrim","erima@kth.se",""
-"Mihhail Matskin","misha@kth.se",""
-"Karl Meinke","karlm@kth.se",""
-"Martin Monperrus","monperrus@kth.se",""
-"Johan Montelius","johanmon@kth.se",""
-"Danupon Na Nongkai","danupon@kth.se",""
-"Mats Näslund","matsna@kth.se",""
-"Hamed Nemati","hnnemati@kth.se",""
-"Mats Nilsson","matsnils@kth.se",""
-"Håkan Olsson","hakano@kth.se",""
-"Mustafa Özger","ozger@kth.se",""
-"Panagiotis Papadimitratos","papadim@kth.se",""
-"Amir Hossein Payberah","payberah@kth.se",""
-"Bo Peng","bopeng@kth.se",""
-"Christopher Peters","chpeters@kth.se",""
-"Vitaly Petrov","vitalyp@kth.se",""
-"Marina Petrova","petrovam@kth.se",""
-"Dirk Pleiter","pleiter@kth.se",""
-"Artur Podobas","podobas@kth.se",""
-"Parisa Ramezani","parram@kth.se",""
-"Martin Rehn","rehn@kth.se",""
-"Mario Romero Vega","marior@kth.se",""
-"Robert Rönngren","rron@kth.se",""
-"Andreas Sabelfeld","andsab@kth.se",""
-"Anass Sedrati","anass@kth.se",""
-"Maximilian Senftleben","maxsen@kth.se",""
-"Peter Sjödin","psj@kth.se",""
-"Isaac Skog","skog@kth.se",""
-"Kevin Smith","ksmith@kth.se",""
-"Rolf Stadler","stadler@kth.se",""
-"Todor Stojanovski","todor@kth.se",""
-"Emre Süren","emsuren@kth.se",""
-"Golnaz Taheri","golnazt@kth.se",""
-"Björn Thuresson","thure@kth.se",""
-"Hosein Toosi","hoseint@kth.se",""
-"Martin Trapp","mtrapp@kth.se",""
-"Elena Troubitsyna","elenatro@kth.se",""
-"Muhammad Asad Ullah","maulla@kth.se",""
-"Anders Västberg","vastberg@kth.se",""
-"Vladimir Vlassov","vladv@kth.se",""
-"Johan Wahréus","wahreus@kth.se",""
-"Tino Weinkauf","weinkauf@kth.se",""
-"Douglas Wikström","dog@kth.se",""
-"Jens Zander","jenz@kth.se",""
-"Dr. Sabah Mohammed","sabah.mohammed@lakeheadu.ca",""
-"Dr. Thiago E. Alves de Oliveira","talvesd@lakeheadu.ca",""
-"Dr. Hosam El-Ocla, P. Eng.","hosam@lakeheadu.ca",""
-"Dr. Saad B. Ahmed","sbinahm@lakeheadu.ca",""
-"Yoshimasa Kubo","yoshimasa.kubo@lakeheadu.ca",""
-"Manfred Lau","manfred.lau@lakeheadu.ca",""
-"Moira MacNeil","mmacnei3@lakeheadu.ca",""
-"M. Mazhar Rathore","mazhar.rathore@lakeheadu.ca",""
-"Ali Ashgar Nazari Shirehjini","anazari3@lakeheadu.ca",""
-"Dr. Xing Tan","xtan27@lakeheadu.ca",""
-"Kaiyu Wu","kwu22@lakeheadu.ca",""
-"Tomas Akenine-Möller","tomas.akenine-moller@cs.lth.se",""
-"Johan Bentzer","johan.bentzer@cs.lth.se",""
-"Elizabeth Bjarnason","elizabeth.bjarnason@cs.lth.se",""
-"Markus Borg","markus.borg@cs.lth.se",""
-"Susanna de Rezende","susanna.rezende@cs.lth.se",""
-"Emelie Engström","emelie.engstrom@cs.lth.se",""
-"Niklas Fors","niklas.fors@cs.lth.se",""
-"Mathias Haage","mathias.haage@cs.lth.se",""
-"Görel Hedin","gorel.hedin@cs.lth.se",""
-"Marcus Klang","marcus.klang@cs.lth.se",""
-"Volker Krueger","volker.krueger@cs.lth.se",""
-"Jacek Malec","jacek.malec@cs.lth.se",""
-"Peter Möller","peter.moller@cs.lth.se",""
-"Jakob Nordström","jakob.nordstrom@cs.lth.se",""
-"Pierre Nugues","pierre.nugues@cs.lth.se",""
-"Rohith Prem Maben","rohith.prem_maben@aviation.lth.se",""
-"Björn Regnell","bjorn.regnell@cs.lth.se",""
-"Per Runeson","per.runeson@cs.lth.se",""
-"Maj Stenmark","maj.stenmark@cs.lth.se",""
-"Xuan-Son Vu","xuan-son.vu@cs.lth.se",""
-"Brown, Edward","brown@mun.ca",""
-"Bungay, Sharene","sharene@mun.ca",""
-"Churchill, David","dchurchill@mun.ca",""
-"Fiech, Adrian","afiech@mun.ca",""
-"Hamilton, Matthew","mhamilton@mun.ca",""
-"Hatcher, Mark","mhatcher@mun.ca",""
-"Henderson, Jay","jayhend@mun.ca",""
-"Jiang, Xianta","xiantaj@mun.ca",""
-"Karaji, Rezvan","rkaraji@mun.ca",""
-"Kolokolova, Antonina","kol@mun.ca",""
-"Liao, Lizhi","lliao@mun.ca",""
-"Liu, Kaiyang","kaiyangl@mun.ca",""
-"McIntyre, Steph","smcintyre@mun.ca",""
-"Meruvia-Pastor, Oscar","oscar@mun.ca",""
-"Patra, Pranjal","pranjal.patra@mun.ca",""
-"Peña-Castillo, Lourdes","lourdes.pena@mun.ca",""
-"Popuri, Karteek","kpopuri@mun.ca",""
-"Prado-da-Fonseca, Vinicius","vpradodafons@mun.ca",""
-"Tavakoli, Yashar","yt3165@mun.ca",""
-"Tricco, Terrence","tstricco@mun.ca",""
-"Vardy, Andrew","av@mun.ca",""
-"Wareham, Todd","harold@mun.ca",""
-"Dr. Jason Bowey","jason.bowey@usask.ca",""
-"Dr. Zadia Codabux","zcodabux@cs.usask.ca","Software quality, Software maintenance"
-"Dr. Ralph  Deters","deters@cs.usask.ca","Multi-Agent Systems"
-"Dr. Christopher  Dutchyn","dutchyn@cs.usask.ca","Programming Language Design and Implementation, Software Engineering"
-"Dr. Derek  Eager","eager@cs.usask.ca","Distributed computer systems, Computer networks"
-"Dr. Mark  Eramian","eramian@cs.usask.ca","Computer Vision"
-"Dr. Carl  Gutwin","gutwin@cs.usask.ca","Human Computer Interaction"
-"Dr. Nadeem  Jamali","jamali@cs.usask.ca","Concurrency, Distributed Systems"
-"Dr. Lingling Jin","lingling.jin@cs.usask.ca",""
-"Dr. Lucas Lehnert","lucas.lehnert@usask.ca",""
-"Dr. Jeff Long","jeff.long@cs.usask.ca",""
-"Dr. Dwight Makaroff","makaroff@cs.usask.ca","Distributed Systems and Performance, Sensor Networks"
-"Dr. Ian McQuillan","mcquillan@cs.usask.ca",""
-"Dr. Debajyoti  Mondal","dmondal@cs.usask.ca","Geographic routing"
-"Dr. Nathaniel Osgood","osgood@cs.usask.ca",""
-"Dr. Mrigank  Rochan","mrochan@cs.usask.ca","Computer Vision, Machine Learning"
-"Dr. Banani Roy","banani.roy@usask.ca",""
-"Dr. Chanchal  Roy","croy@cs.usask.ca","Software Engineering, Software Maintenance and Evolution"
-"Dr. Kevin Schneider","kevin.schneider@usask.ca","Software Architecture and Design, Software Evolution and Maintenance, Human Computer Interaction"
-"Dr. Raymond Spiteri","spiteri@cs.usask.ca",""
-"Dr. Natalia Stakhanova","natalia@cs.usask.ca","Security of Internet-of-Things devices"
-"Dr. Ian  Stavness","stavness@usask.ca",""
-"Dr. Julita Vassileva","jiv@cs.usask.ca","Peer-to-Peer and Multi-Agent Systems"
-"Dr. Yen-Ting (Allen) Yeh","allen.yeh@usask.ca","Human Computer Interaction, Computer Vision"
-"Yagiz Aksoy","yagiz@sfu.ca","Material Analysis in Images"
-"Alaa Alameldeen","alaa@sfu.ca","Distributed Systems, Parallel Architectures and High-Performance Computing, Performance Evaluation of Computing Systems"
-"Saba Alimadadi","saba@sfu.ca","Human-centred software engineering, Software engineering, Web engineering"
-"Matthew Amy","matt_amy@sfu.ca",""
-"Ouldooz Baghban Karimi","ouldooz@sfu.ca","Networks and Systems, Database Systems, Web Systems Architecture"
-"Gregory Baker","ggbaker@sfu.ca","Web technologies and web systems development"
-"Brad Bart","bbart@sfu.ca",""
-"Steven Bergner","sbergner@sfu.ca",""
-"Andrei Bulatov","abulatov@sfu.ca",""
-"Robert D. Cameron","cameron@sfu.ca",""
-"Sheelagh Carpendale","sheelagh@sfu.ca","Human Computer Interaction"
-"Bobby Chan","bobbyc@sfu.ca","Web Application Development, Software Engineering"
-"Angel Chang","angel_xuan_chang@sfu.ca","Machine learning for biodiversity monitoring"
-"Mo Chen","mochen@sfu.ca",""
-"Victor Cheung","v_cheung@sfu.ca","Human-Computer Interaction, development, Algorithms and data structures"
-"Parmit Chilana","pchilana@sfu.ca","Human-computer interaction"
-"Diana Cukierman","diana@sfu.ca","Artificial Intelligence, Artificial Intelligence"
-"Ryan D'Arcy","rdarcy@sfu.ca",""
-"Toby Donaldson","tjd@sfu.ca",""
-"John Edgar","johnwill@sfu.ca",""
-"Martin Ester","ester@sfu.ca","Machine learning"
-"Eugene Fiume","efiume@sfu.ca","Computer graphics"
-"Brian Fraser","bfraser@sfu.ca",""
-"Yasutaka Furukawa","furukawa@sfu.ca","Computer Vision, Deep Learning"
-"Uwe Glaesser","glaesser@sfu.ca"," "
-"Qianping Gu","qgu@sfu.ca","Parallel/distributed computing"
-"Ghassan Hamarneh","hamarneh@sfu.ca",""
-"Mohamed Hefeeda","mhefeeda@sfu.ca"," ""Peer-to peer systems, Cloud and high-performance computing"""
-"Valentine Kabanets","kabanets@sfu.ca",""
-"Harinder Singh Khangura","khangura@sfu.ca","The social impact of computers on our lives"
-"Lawrence Kim","lawkim@sfu.ca","Human-Computer Interaction"
-"Steven Ko","steveyko@sfu.ca","Systems, Software Engineering"
-"Anne Lavergne","alavergn@sfu.ca",""
-"LINYI LI","linyi_li@sfu.ca","Deep learning, Software engineering"
-"Maxwell Libbrecht","maxwl@sfu.ca","Machine learning"
-"Angelica Lim","angelica@sfu.ca",""
-"Jiangchuan Liu","jcliu@sfu.ca","Internet architecture and protocols, Cloud computing and big data networking"
-"Felix Lo","felix_lo@sfu.ca"," ""Machine Learning, Software Engineering"""
-"Hang Ma","hangma@sfu.ca"," ""Artificial Intelligence, Multi-Agent/Robot Systems, Machine Learning"""
-"Ali Mahdavi-Amiri","amahdavi@sfu.ca",""
-"Zhengjie Miao","zhengjie_miao@sfu.ca"," Database Systems"
-"Anders Miltner","miltner@sfu.ca",""
-"Steven Pearce","stevenp@sfu.ca",""
-"Xue Bin Jason Peng","xbpeng@sfu.ca",""
-"Frederick Popowich","popowich@sfu.ca","Intelligent Systems and their Applications"
-"Janice Regan","jregan@sfu.ca","Networking, Operating systems, Software engineering"
-"Anoop Sarkar","anoop@sfu.ca",""
-"Manolis Savva","msavva@sfu.ca",""
-"Oliver Schulte","oschulte@cs.sfu.ca"," Machine Learning"
-"Igor Shinkar","ishinkar@sfu.ca",""
-"Arrvindh Shriraman","ashriram@sfu.ca","Improving energy efficiency of software, Synchronization"
-"William Sumner","wsumner@sfu.ca","Parallelism"
-"Andrea Tagliasacchi","andrea.tagliasacchi@sfu.ca","Computer Vision"
-"Mohammad Tayebi","tayebi@sfu.ca","Machine Learning for Public Safety"
-"Evgenia Ternovska","ter@sfu.ca",""
-"Sharan Vaswani","sharan_vaswani@sfu.ca","Machine Learning"
-"Nicholas Vincent","nicholas_vincent@sfu.ca","Human-computer interaction"
-"Keval Vora","keval@sfu.ca","Parallel & Distributed Computing, High Performance Computing"
-"Ke Wang","wangk@sfu.ca",""
-"Tao Wang","taowang@sfu.ca",""
-"Tianzheng Wang","tzwang@sfu.ca","Database systems, Transaction processing, Synchronization, Parallel and distributed computing, Embedded systems"
-"Yuepeng Wang","yuepeng@sfu.ca",""
-"Kay C Wiese","wiese@sfu.ca","Machine Learning"
-"Jianliang Wu","wujl@sfu.ca","Machine Learning"
-"Cynthia Xie","cxie@sfu.ca",""
-"Xingdong Yang","xingdong_yang@sfu.ca","Human-Computer Interaction"
-"KangKang Yin","kkyin@sfu.ca",""
-"Richard Zhang","haoz@sfu.ca",""
-"Siqi Zhou","siqi@sfu.ca","Machine Learning"
-"Zhenman Fang","zhenman@sfu.ca",""
-"Tenzin Doleck","tenzin_doleck@sfu.ca",""
-"Saeid Asgari","asgt.saeid@gmail.com","Machine learning"
-"Graham Finlayson","G.Finlayson@uea.ac.uk",""
-"Shervin Shirmohammadi","shervin@eecs.uottawa.ca","Internet of Things"
-"Gregory Mori","mori@sfu.ca",""
-"Kwang  Moo Yi","kmyi@cs.ubc.ca","Computer vision, Machine learning"
-"Pulei Xiong","pulei.xiong@nrc-cnrc.gc.ca",""
-"Stella Atkins","stella@sfu.ca",""
-"Binay Bhattacharya","binay@sfu.ca",""
-"Warren Burton","burton@sfu.ca","Parallel computing"
-"Veronica Dahl","veronica@sfu.ca",""
-"James Delgrande","jim@sfu.ca",""
-"Mark Drew","mark@sfu.ca","Computer vision"
-"Brian Funt","funt@sfu.ca",""
-"Bob Hadley","hadley@sfu.ca",""
-"Bill Havens","havens@sfu.ca","Multiagent systems"
-"Pavol Hell","pavol@sfu.ca",""
-"David Mitchell","mitchell@sfu.ca",""
-"Jian Pei","jpei@sfu.ca","Database systems, Web search and information retrieval, Social media and social networks"
-"Thomas C. Shermer","shermer@sfu.ca","Software engineering"
-"Tiko Kameda","tiko@sfu.ca","Distributed computing, computer networks"
-"Ramesh Krishnamurti","ramesh@sfu.ca",""
-"Ze-Nian Li","li@sfu.ca","Computer vision; Artificial Intelligence;"
-"Art Liestman","art@sfu.ca","Network communications"
-"Wo-shun Luk","woshun@sfu.ca","Database Systems and Distributed Parallel Processing"
-"Joseph Peters","peters@sfu.ca","Distributed computation"
-"James J Weinkam","jjw@sfu.ca",""
-"Tom Calvert","tom@sfu.ca",""
-"Bol, Roland","roland.bol@it.uu.se",""
-"Borgström, Johannes","johannes.borgstrom@it.uu.se",""
-"Bruggisser, Eva Darulova","eva.darulova@it.uu.se",""
-"Calikus, Ece","ece.calikus@it.uu.se",""
-"Castegren, Elias","elias.castegren@it.uu.se",""
-"Eriksson, Lars-Henrik","lars-henrik.eriksson@it.uu.se",""
-"Fakas, Georgios","georgios.fakas@it.uu.se",""
-"Fiterau Brostean, Paul","paul.fiterau_brostean@it.uu.se",""
-"Flener, Pierre","pierre.flener@it.uu.se",""
-"Francisco Rodriguez, Maria Andreina","maria.andreina.francisco@it.uu.se",""
-"Magnani, Matteo","matteo.magnani@it.uu.se",""
-"Ouhbi, Sofia","sofia.ouhbi@it.uu.se",""
-"Parrow, Joachim","joachim.parrow@it.uu.se",""
-"Pearson, Justin","justin.pearson@it.uu.se",""
-"Risch, Tore","tore.risch@it.uu.se",""
-"Sagonas, Konstantinos","konstantinos.sagonas@it.uu.se",""
-"Vega D'Aurelio, Davide","davide.vega@it.uu.se",""
-"Victor, Björn","bjorn.victor@it.uu.se",""
-"Weber, Tjark","tjark.weber@it.uu.se",""
-"Wrigstad, Tobias","tobias.wrigstad@it.uu.se",""
-"Yuan, Di","di.yuan@it.uu.se",""
-"Cory Butz","Cory.Butz@uregina.ca","Artificial Intelligence and Machine Learning"
-"Joseph Eremondi","Joseph.Eremondi@uregina.ca","Theory of programming languages for diagnosis and repair heuristics for compiler error messages."
-"Lisa Fan","Lisa.Fan@uregina.ca",""
-"Vanessa Figueiredo","vanessa.figueiredo@uregina.ca","Human-centred computing"
-"Howard Hamilton","howard.hamilton@uregina.ca","Artificial Intelligence and Machine Learning"
-"Daryl Hepting","Daryl.Hepting@uregina.ca","Data Science and Data Analytics Human-Centred Computing and Computational Media"
-"Orland Hoeber","orland.hoeber@uregina.ca",""
-"Shakil M. Khan","shakil.khan@uregina.ca","Autonomous Agents and Multiagent Systems"
-"Kamyar Khodamoradi","kamyar.khodamoradi@uregina.ca","Combinatorial optimization"
-"Malek Mouhoub","Malek.Mouhoub@uregina.ca","Geographic Information System (GIS) and Artificial Intelligence."
-"Timothy D. Oleskiw","Timothy.Oleskiw@uregina.ca","Artificial Intelligence and Machine Learning"
-"Samira Sadaoui","Samira.Sadaoui@uregina.ca","Artificial Intelligence & Machine Learning, Software Engineering"
-"Nashid Shahriar","Nashid.Shahriar@uregina.ca","Communication networks and Internet-of-Things (IoT)"
-"Affan Shoukat","Affan.Shoukat@uregina.ca",""
-"Sami Uddin","sami.uddin@uregina.ca","Rapid development of expertise with computer interfaces"
-"Boting Yang","Boting.Yang@uregina.ca","Design and Analysis of Algorithms"
-"JingTao Yao","Jingtao.Yao@uregina.ca","Neural Networks, Electronic Commerce, Web Intelligence, Web-based Support Systems, and Software Engineering."
-"Yiyu Yao","Yiyu.Yao@uregina.ca","Web Intelligence, Machine Learning"
-"Sandra Zilles","Sandra.Zilles@uregina.ca","Artificial intelligence (machine learning, computer vision)"
+name,email,research
+AbdelRahman Abdou,abdou@scs.carleton.ca,Internet Security
+Michel Barbeau,barbeau@scs.carleton.ca,Wireless Communications and Networking
+David Barrera,David.Barrera@carleton.ca,"Internet of Things (IoT) security, operating systems security."
+Olga Baysal,Olga.Baysal@carleton.ca,"Software engineering, machine learning, API summarization"
+Sean Benjamin,seanbenjamin@cunet.carleton.ca,
+Prosenjit Bose,jit@scs.carleton.ca,"Computer Vision, Routing in Networks"
+Sonia Chiasson,chiasson@scs.carleton.ca,Human-computer interaction
+Robert Collier,robert.collier@scs.carleton.ca,
+Jean-Pierre Corriveau,jeanpier@scs.carleton.ca,
+Dwight Deugo,deugo@scs.carleton.ca,"Peer-to-Peer Computing, Programming Languages and Open Source Software"
+Ahmed El-Roby,Ahmed.ElRoby@carleton.ca,Time-Sensitive Sports Analytics
+Yuhong Guo,Yuhong.Guo@carleton.ca,"Machine Learning, Artificial Intelligence, Computer Vision, Unsupervised and Self-Supervised Learning"
+Darryl Hill,DarrylHill@cmail.carleton.ca,
+Connor Hillen,connorhillen@cunet.carleton.ca,
+Jason Hinek,jason.hinek@carleton.ca,
+Matthew Holden,Matthew.Holden@carleton.ca,
+Douglas Howe,Douglas.Howe@carleton.ca,Software Engineering
+Majid Komeili,Majid.Komeili@carleton.ca,"Machine learning, deep learning, and related areas in computer vision and natural language processing"
+Evangelos Kranakis,kranakis@scs.carleton.ca,Network Security
+Wilf LaLonde,lalonde@scs.carleton.ca,Object-Oriented Systems
+Mark Lanthier,lanthier@scs.carleton.ca,
+Christine Laurendeau,claurend@scs.carleton.ca,
+Anil Maheshwari,anil_maheshwari@carleton.ca,
+Ava McKenney,avamckenney@cunet.carleton.ca,
+Edward  Melcer,edwardmelcer@cunet.carleton.ca,Human-Computer Interaction
+Nadine Marie Moacdieh,Nadine.Moacdieh@carleton.ca,Human-computer interaction
+Pat Morin,morin@scs.carleton.ca,data structures
+David Mould,mould@scs.carleton.ca,
+Svetlana Obraztsova,SvetlanaObraztsova@cunet.carleton.ca,
+Zinovi Rabinovich,ZinoviRabinovich@cunet.carleton.ca,"Artificial Intelligence, Multi-Agent Systems"
+Andrew Runka,AndrewRunka@CUNET.CARLETON.CA,
+Alina Shaikhet,AlinaShaikhet@cunet.carleton.ca,
+Alexa Sharp,AlexaSharp3@cunet.carleton.ca,Algorithms
+Michiel Smid,michiel@scs.carleton.ca,Algorithms
+Anil Somayaji,soma@scs.carleton.ca,"Computer Security, Operating Systems"
+Elizabeth Stobert,elizabeth.stobert@carleton.ca,Human-Computer Interaction and Computer Security
+Sriram Subramanian,SriramSubramanian@cunet.carleton.ca,"Multi-agent Systems, Deep Learning, Machine Learning"
+Alan Tsang,AlanTsang@cunet.carleton.ca,"Artificial Intelligence, Multi-agent Systems, Fair Allocation"
+Oliver Van Kaick,Oliver.vanKaick@carleton.ca,
+Paul Van Oorschot,paulv@scs.carleton.ca,"Authentication, Computer Security, Internet Security"
+Junfeng Wen,JunfengWen@cunet.carleton.ca,Artificial Intelligence and Machine Learning
+Lianying Zhao,Lianying.Zhao@carleton.ca,"Systems security, Authentication and privacy"
+Dave Campbell,Dave.Campbell@carleton.ca,"Machine Learning, Image Processing"
+Jim Davies,jim@jimdavies.org,Artificial intelligence
+Audrey Girouard,Audrey.Girouard@carleton.ca,Human Computer Interaction
+Lesley Istead,lesley.istead@carleton.ca,
+Chris Joslin,Chris.Joslin@carleton.ca,
+Ashraf Matrawy,Ashraf.Matrawy@carleton.ca,
+Omair Shafiq,OmairShafiq@cunet.carleton.ca,
+Wei Shi,wei.shi@carleton.ca,
+Rob Teather,Rob.Teather@carleton.ca,
+"Batmaz, Anil Ufuk",ufuk.batmaz@concordia.ca,"Virtual Reality, Augmented Reality, Human-Computer Interaction"
+"Belilovsky, Eugene",eugene.belilovsky@concordia.ca,
+"Bentaleb, Abdelhak",abdelhak.bentaleb@concordia.ca,"Computer Networks and Systems, Edge/Cloud Computing, IoT, Applied AI/ML"
+"Bergler, Sabine",sabine.bergler@concordia.ca,artificial intelligence
+"Cespedes, Sandra",sandra.cespedes@concordia.ca,"Internet of Things, Vehicular Networking"
+"Chen, Tse-Hsun (Peter)",tse-hsun.chen@concordia.ca,Software engineering
+"Constantinides, Constantinos",constantinos.constantinides@concordia.ca,
+"Dargham, Joumana",joumana.dargham@concordia.ca,"Software engineering, Development processes"
+"Desai, Bipin  C.",BipinC.Desai@concordia.ca,
+"Dohmatob, Elvis",elvis.dohmatob@concordia.ca,"Artificial intelligence, machine learning,neural networks,"
+"Eavis, Todd",todd.eavis@concordia.ca,"Programming languages, continuous integration and delivery"
+"Fevens, Thomas",thomas.fevens@concordia.ca,Deep Learning
+"Glatard, Tristan",tristan.glatard@concordia.ca,
+"Goswami, Dhrubajyoti",dhrubajyoti.goswami@concordia.ca,
+"Grahne, Gösta",gosta.grahne@concordia.ca,
+"Guéhéneuc, Yann-Gaël",yann-gael.gueheneuc@concordia.ca,"Software development, Internet of Things"
+"Hanna, Aiman",aiman.hanna@concordia.ca,
+"Harutyunyan, Hovhannes",hovhannes.harutyunyan@concordia.ca,
+"Hosseini, Mahdi  S.",mahdi.hosseini@concordia.ca,
+"Houari, Nora",nora.houari@concordia.ca,
+"Jannatpour, Ali",Ali.Jannatpour@concordia.ca,"Software Engineering, Applied Machine Learning"
+"Jaumard, Brigitte",brigitte.jaumard@concordia.ca,"Machine Learning, Networking"
+"Jayakumar, Rajagopalan",rajagopalan.jayakumar@concordia.ca,
+"Kersten-Oertel, Marta",marta.kersten@concordia.ca,Human-Computer Interaction
+"Kosseim, Leila",leila.kosseim@concordia.ca,Artificial Intelligence
+"Krzyzak, Adam",adam.krzyzak@concordia.ca,
+"Mansour, Essam",essam.mansour@concordia.ca,
+"Mellah, Hakim",hakim.mellah@concordia.ca,"Computer Networks, IoT"
+"Mendhurwar, Kaustubha",kaustubha.mendhurwar@concordia.ca,
+"Morales Alvarado, Rodrigo",rodrigo.moralesalvarado@concordia.ca,Internet of Things
+"Mudur, Sudhir",sudhir.mudur@concordia.ca,Deep Learning
+"Narayanan, Lata",lata.narayanan@concordia.ca,Distributed computing
+"Pankratov, Denis",denis.pankratov@concordia.ca,Algorithm Design
+"Paquet, Joey",joey.paquet@concordia.ca,Demand-driven computing
+"Popa, Tiberiu",tiberiu.popa@concordia.ca,
+"Probst, David  K.",david.probst@concordia.ca,
+"Poullis, Charalambos",charalambos.poullis@concordia.ca,Computer Vision
+"Ravanelli, Mirco",mirco.ravanelli@concordia.ca,"Deep learning, machine learning, Deep learning networks, Artificial Intelligence"
+"Rigby, Peter",peter.rigby@concordia.ca,
+"Rilling, Juergen",juergen.rilling@concordia.ca,"Software engineering, Internet of Things, machine learning"
+"Shihab, Emad",emad.shihab@concordia.ca,"Software Engineering, Software Architecture"
+"Suen, Ching  Yee",chingyee.suen@concordia.ca,"Image processing, AI, machine learning"
+"Shiri V., Nematollaah",nemat.shiri@concordia.ca,"Database, Machine Learning"
+"Tan, Shin Hwei",shinhwei.tan@concordia.ca,"Software Testing,"
+"Tsantalis, Nikolaos",nikolaos.tsantalis@concordia.ca,Software Engineering
+"Wang, Yang",yang.wang@concordia.ca,"Computer vision, machine learning"
+"Xiao, Yiming",yiming.xiao@concordia.ca,"Human-computer interaction, machine learning, deep learning, Computer vision"
+"Yan, Yuhong",yuhong.yan@concordia.ca,
+"Yang, Jinqiu",jinqiu.yang@concordia.ca,
+"Basha, Nagi",nagi.basha@concordia.ca,
+"Ghaderpanah, Sadegh",sadegh.ghaderpanah@concordia.ca,
+"Jababo, Khaled",khaled.jababo@concordia.ca,
+"Kamthan, Pankaj",pankaj.kamthan@concordia.ca,
+"Mirsalari, Reza",reza.mirsalari@concordia.ca,
+"Ranj Bar, Amin",amin.ranjbar@concordia.ca,
+"Taleb, Mohamed",mohamed.taleb@concordia.ca,"Software Architectures, Cloud-Oriented Architecture, Software Engineering"
+"Thiel, Stuart",stuart.thiel@concordia.ca,"Web Application Architecture, Enterprise Applications"
+"Titus, Kerly",kerly.titus@concordia.ca,
+"Vasilyeva, Natalia",natalia.vasilyeva@concordia.ca,
+Dr. Raza Abidi,ssrabidi@dal.ca,"AI in Health, Semantic Web"
+Dr. Dirk Arnold,dirk@cs.dal.ca,Optimization
+Dr. Rob Beiko,beiko@cs.dal.ca,Machine learning
+Dr. J. Blustein,jamie@cs.dal.ca,"Human-computer interaction, Web science"
+Dr. Peter Bodorik,Peter.Bodorik@dal.ca,Blockchain smart contract development
+Dr. FE Bordeleau,fe.bordeleau@dal.ca,Production Engineering
+Dr. Alexander Brandt,ABrandt@dal.ca,"Software Performance Engineering, High-Performance Computing"
+Dr. Stephen Brooks,sbrooks@cs.dal.ca,
+Dr. Lizbeth Olivia Escobedo Bravo,lz750872@dal.ca,"Human-Computer Interaction, Children-Computer Interaction"
+Dr. Richard Evans,R.Evans@dal.ca,
+Dr. Travis Gagie,travis.gagie@dal.ca,
+Dr. Israat Haque,israat@dal.ca,Internet of Things
+Dr. Meng He,mhe@cs.dal.ca,Algorithms
+Dr. Carlos R. Hernandez Castillo,carlos.hernandez@dal.ca,Computer Vision
+Dr. Malcolm Heywood,mheywood@cs.dal.ca,
+Dr. Vlado Keselj,vlado@cs.dal.ca,"Multi-agent systems, Programming languages"
+Dr. Marta Kryven,marta.kryven@dal.ca,
+Dr. Samer Lahoud,sml@dal.ca,Internet of Things
+Dr. Mayra Donaji Barrera Machuca,mbarrera@dal.ca,Human-Computer Interaction
+Dr. Finlay Maguire,finlay.maguire@dal.ca,Machine Learning
+Dr. Joseph Malloch,jmalloch@dal.ca,Human-computer interaction
+Dr. Manuel Mattheisen,manuel.mattheisen@dal.ca,
+Dr. Michael McAllister,mcallist@cs.dal.ca,"Distributed systems, networks, privacy and security"
+Dr. Evangelos E. Milios,eem@cs.dal.ca,Social Network Analysis
+Dr. Suresh Raja Neethirajan,sureshraja@dal.ca,Artificial Intelligence
+Dr. Oladapo Oyebode,oladapo.oyebode@dal.ca,Human-Centred AI
+Dr. Sageev Oore,sageev@dal.ca,"Machine learning, Deep learning"
+Dr. Rita Orji,rita.orji@dal.ca,Human-Computer Interaction for Health; Human-Computer Interaction for Development; Technology for Social and Public Goods
+Dr. Eric Poitras,eric.poitras@dal.ca,
+Dr. Janarthanan Rajendran,janarthanan.rajendran@dal.ca,Deep Learning
+Dr. Masud Rahman,mh264771@dal.ca,Software engineering
+Dr. Paul Ralph,paulralph@dal.ca,"Software Engineering, Human-Centered Design, Project Management"
+Dr. Derek Reilly,reilly@cs.dal.ca,"Human computer interaction, Ubiquitous computing"
+Dr. Frank Rudzicz,frank@dal.ca,Machine Learning
+Dr. Hassan Sajjad,HSajjad@dal.ca,Deep learning
+Dr. Srinivas (Srini) Sampalli,srini@cs.dal.ca,Sensor networks
+Dr. Hanieh Shakeri,hanieh@dal.ca,Human Computer Interaction
+Dr. Tushar Sharma,tushar@Dal.Ca,"Software engineering, Applied machine learning for software engineering"
+Dr. Gabriel Spadon,spadon@dal.ca,Network Science; Machine Learning
+Dr. Yujie Tang,yujie.tang@dal.ca,"Internet of vehicles, Machine learning"
+Dr. Thomas Trappenberg,tt@cs.dal.ca,Machine learning
+Dr. Rina Wehbe,rina.wehbe@dal.ca,
+Dr. Chris Whidden,cwhidden@dal.ca,
+Dr. Nils Wilde,nils.wilde@dal.ca,Multi-agent systems
+Dr. Ga Wu,ga.wu@dal.ca,Machine learning
+Dr. Qiang Ye,qye@cs.dal.ca, Internet of Things
+Dr. Norbert Zeh,nzeh@cs.dal.ca,Algorithms
+Cyrille Artho,artho@kth.se,
+Erik Aurell,eaurell@kth.se,
+Per Austrin,austrin@kth.se,
+Seyedmohammad Azimi Abarghouei,seyaa@kth.se,
+Ricardo Baeza Yates,raby2@kth.se,
+Musard Balliu,musard@kth.se,
+Gisele Barboni Miranda,gmirand@kth.se,
+Benoit Baudry,baudry@kth.se,
+Claes Beckman,claesb@kth.se,
+Slimane Ben Slimane,slimane@kth.se,
+Ioana-Oriana Bercea,bercea@kth.se,
+Filip Berendt,berendt@kth.se,
+Emil Björnson,emilbjo@kth.se,
+Henrik Boström,bostromh@kth.se,
+Gunilla Elisabeth Bradley,gbradley@kth.se,
+Francesco Brandoli,brandoli@kth.se,
+David Broman,dbro@kth.se,
+Mats Brorsson,matsbror@kth.se,
+Joel Brynielsson,joel@kth.se,
+Sonja Buchegger,buc@kth.se,
+Paris Carbone,parisc@kth.se,
+Cicek Cavdar,cavdar@kth.se,
+Torsten Cegrell,cegrell@kth.se,
+Marco Chiesa,mchiesa@kth.se,
+Mika Cohen,mikac@kth.se,
+Jörg Conradt,jconradt@kth.se,
+Sebastian Dalleiger,sdall@kth.se,
+Mads Dam,mfd@kth.se,
+György Dán,gyuri@kth.se,
+Roberto De La Torre Martinez,rdltm@kth.se,
+Mathias Ekstedt,mekstedt@kth.se,
+Olivia Eriksson,olivia@kth.se,
+Andreas Ermedahl,ermedahl@kth.se,
+Carlo Fischione,carlofi@kth.se,
+Viktoria Fodor,vjfodor@kth.se,
+Erik Fransén,erikf@kth.se,
+Zhenggang Gao,zga@kth.se,
+Aristides Gionis,argioni@kth.se,
+Sarunas Girdzijauskas,sarunasg@kth.se,
+Roberto Guanciale,robertog@kth.se,
+Dilian Gurov,dilian@kth.se,
+Julius Häger,juliusha@kth.se,
+Anne Håkansson,annehak@kth.se,
+Philipp Haller,phaller@kth.se,
+Jeanette Hällgren Kotaleski,jeanette@kth.se,
+Pawel Andrzej Herman,paherman@kth.se,
+Markus Hidell,mahidell@kth.se,
+Johannes Hjorth,hjorth@kth.se,
+Johan Hoffman,jhoffman@kth.se,
+Anders Holst,aho@kth.se,
+Johan Jansson,jjan@kth.se,
+Carl-Gustaf Jansson,cgja@kth.se,
+Hongyu Jin,hongyuj@kth.se,
+Pontus Johnson,pontusj@kth.se,
+Viggo Kann,viggo@kth.se,
+Johan Karlander,karlan@kth.se,
+Gunnar Karlsson,gk@kth.se,
+Benjamin Kelley,bekelley@kth.se,
+Fredrik Kilander,fki@kth.se,
+Dejan Kostic,dmk@kth.se,
+Alexander Kozlov,akozlov@kth.se,
+Arvind Kumar,arvkumar@kth.se,
+Jens Lagergren,jensl@kth.se,
+Anders Lansner,ala@kth.se,
+Frej Larssen,flarssen@kth.se,
+Joakim Lilliesköld,joakiml@kth.se,
+Tony Lindeberg,tony@kth.se,
+Joakim Loxdal,loxdal@kth.se,
+Monika Lundell,molun@kth.se,
+Gerald Quentin Maguire Jr,maguire@kth.se,
+Jan Markendahl,janmar@kth.se,
+Stefano Markidis,markidis@kth.se,
+Ingemar Markström,ingemarm@kth.se,
+Björn Martinsson,bmart@kth.se,
+Erik Marton Åsgrim,erima@kth.se,
+Mihhail Matskin,misha@kth.se,
+Karl Meinke,karlm@kth.se,
+Martin Monperrus,monperrus@kth.se,
+Johan Montelius,johanmon@kth.se,
+Danupon Na Nongkai,danupon@kth.se,
+Mats Näslund,matsna@kth.se,
+Hamed Nemati,hnnemati@kth.se,
+Mats Nilsson,matsnils@kth.se,
+Håkan Olsson,hakano@kth.se,
+Mustafa Özger,ozger@kth.se,
+Panagiotis Papadimitratos,papadim@kth.se,
+Amir Hossein Payberah,payberah@kth.se,
+Bo Peng,bopeng@kth.se,
+Christopher Peters,chpeters@kth.se,
+Vitaly Petrov,vitalyp@kth.se,
+Marina Petrova,petrovam@kth.se,
+Dirk Pleiter,pleiter@kth.se,
+Artur Podobas,podobas@kth.se,
+Parisa Ramezani,parram@kth.se,
+Martin Rehn,rehn@kth.se,
+Mario Romero Vega,marior@kth.se,
+Robert Rönngren,rron@kth.se,
+Andreas Sabelfeld,andsab@kth.se,
+Anass Sedrati,anass@kth.se,
+Maximilian Senftleben,maxsen@kth.se,
+Peter Sjödin,psj@kth.se,
+Isaac Skog,skog@kth.se,
+Kevin Smith,ksmith@kth.se,
+Rolf Stadler,stadler@kth.se,
+Todor Stojanovski,todor@kth.se,
+Emre Süren,emsuren@kth.se,
+Golnaz Taheri,golnazt@kth.se,
+Björn Thuresson,thure@kth.se,
+Hosein Toosi,hoseint@kth.se,
+Martin Trapp,mtrapp@kth.se,
+Elena Troubitsyna,elenatro@kth.se,
+Muhammad Asad Ullah,maulla@kth.se,
+Anders Västberg,vastberg@kth.se,
+Vladimir Vlassov,vladv@kth.se,
+Johan Wahréus,wahreus@kth.se,
+Tino Weinkauf,weinkauf@kth.se,
+Douglas Wikström,dog@kth.se,
+Jens Zander,jenz@kth.se,
+Dr. Sabah Mohammed,sabah.mohammed@lakeheadu.ca,
+Dr. Thiago E. Alves de Oliveira,talvesd@lakeheadu.ca,
+"Dr. Hosam El-Ocla, P. Eng.",hosam@lakeheadu.ca,
+Dr. Saad B. Ahmed,sbinahm@lakeheadu.ca,
+Yoshimasa Kubo,yoshimasa.kubo@lakeheadu.ca,
+Manfred Lau,manfred.lau@lakeheadu.ca,
+Moira MacNeil,mmacnei3@lakeheadu.ca,
+M. Mazhar Rathore,mazhar.rathore@lakeheadu.ca,
+Ali Ashgar Nazari Shirehjini,anazari3@lakeheadu.ca,
+Dr. Xing Tan,xtan27@lakeheadu.ca,
+Kaiyu Wu,kwu22@lakeheadu.ca,
+Tomas Akenine-Möller,tomas.akenine-moller@cs.lth.se,
+Johan Bentzer,johan.bentzer@cs.lth.se,
+Elizabeth Bjarnason,elizabeth.bjarnason@cs.lth.se,
+Markus Borg,markus.borg@cs.lth.se,
+Susanna de Rezende,susanna.rezende@cs.lth.se,
+Emelie Engström,emelie.engstrom@cs.lth.se,
+Niklas Fors,niklas.fors@cs.lth.se,
+Mathias Haage,mathias.haage@cs.lth.se,
+Görel Hedin,gorel.hedin@cs.lth.se,
+Marcus Klang,marcus.klang@cs.lth.se,
+Volker Krueger,volker.krueger@cs.lth.se,
+Jacek Malec,jacek.malec@cs.lth.se,
+Peter Möller,peter.moller@cs.lth.se,
+Jakob Nordström,jakob.nordstrom@cs.lth.se,
+Pierre Nugues,pierre.nugues@cs.lth.se,
+Rohith Prem Maben,rohith.prem_maben@aviation.lth.se,
+Björn Regnell,bjorn.regnell@cs.lth.se,
+Per Runeson,per.runeson@cs.lth.se,
+Maj Stenmark,maj.stenmark@cs.lth.se,
+Xuan-Son Vu,xuan-son.vu@cs.lth.se,
+"Brown, Edward",brown@mun.ca,
+"Bungay, Sharene",sharene@mun.ca,
+"Churchill, David",dchurchill@mun.ca,
+"Fiech, Adrian",afiech@mun.ca,
+"Hamilton, Matthew",mhamilton@mun.ca,
+"Hatcher, Mark",mhatcher@mun.ca,
+"Henderson, Jay",jayhend@mun.ca,
+"Jiang, Xianta",xiantaj@mun.ca,
+"Karaji, Rezvan",rkaraji@mun.ca,
+"Kolokolova, Antonina",kol@mun.ca,
+"Liao, Lizhi",lliao@mun.ca,
+"Liu, Kaiyang",kaiyangl@mun.ca,
+"McIntyre, Steph",smcintyre@mun.ca,
+"Meruvia-Pastor, Oscar",oscar@mun.ca,
+"Patra, Pranjal",pranjal.patra@mun.ca,
+"Peña-Castillo, Lourdes",lourdes.pena@mun.ca,
+"Popuri, Karteek",kpopuri@mun.ca,
+"Prado-da-Fonseca, Vinicius",vpradodafons@mun.ca,
+"Tavakoli, Yashar",yt3165@mun.ca,
+"Tricco, Terrence",tstricco@mun.ca,
+"Vardy, Andrew",av@mun.ca,
+"Wareham, Todd",harold@mun.ca,
+Dr. Jason Bowey,jason.bowey@usask.ca,
+Dr. Zadia Codabux,zcodabux@cs.usask.ca,"Software quality, Software maintenance"
+Dr. Ralph  Deters,deters@cs.usask.ca,Multi-Agent Systems
+Dr. Christopher  Dutchyn,dutchyn@cs.usask.ca,"Programming Language Design and Implementation, Software Engineering"
+Dr. Derek  Eager,eager@cs.usask.ca,"Distributed computer systems, Computer networks"
+Dr. Mark  Eramian,eramian@cs.usask.ca,Computer Vision
+Dr. Carl  Gutwin,gutwin@cs.usask.ca,Human Computer Interaction
+Dr. Nadeem  Jamali,jamali@cs.usask.ca,"Concurrency, Distributed Systems"
+Dr. Lingling Jin,lingling.jin@cs.usask.ca,
+Dr. Lucas Lehnert,lucas.lehnert@usask.ca,
+Dr. Jeff Long,jeff.long@cs.usask.ca,
+Dr. Dwight Makaroff,makaroff@cs.usask.ca,"Distributed Systems and Performance, Sensor Networks"
+Dr. Ian McQuillan,mcquillan@cs.usask.ca,
+Dr. Debajyoti  Mondal,dmondal@cs.usask.ca,Geographic routing
+Dr. Nathaniel Osgood,osgood@cs.usask.ca,
+Dr. Mrigank  Rochan,mrochan@cs.usask.ca,"Computer Vision, Machine Learning"
+Dr. Banani Roy,banani.roy@usask.ca,
+Dr. Chanchal  Roy,croy@cs.usask.ca,"Software Engineering, Software Maintenance and Evolution"
+Dr. Kevin Schneider,kevin.schneider@usask.ca,"Software Architecture and Design, Software Evolution and Maintenance, Human Computer Interaction"
+Dr. Raymond Spiteri,spiteri@cs.usask.ca,
+Dr. Natalia Stakhanova,natalia@cs.usask.ca,Security of Internet-of-Things devices
+Dr. Ian  Stavness,stavness@usask.ca,
+Dr. Julita Vassileva,jiv@cs.usask.ca,Peer-to-Peer and Multi-Agent Systems
+Dr. Yen-Ting (Allen) Yeh,allen.yeh@usask.ca,"Human Computer Interaction, Computer Vision"
+Yagiz Aksoy,yagiz@sfu.ca,Material Analysis in Images
+Alaa Alameldeen,alaa@sfu.ca,"Distributed Systems, Parallel Architectures and High-Performance Computing, Performance Evaluation of Computing Systems"
+Saba Alimadadi,saba@sfu.ca,"Human-centred software engineering, Software engineering, Web engineering"
+Matthew Amy,matt_amy@sfu.ca,
+Ouldooz Baghban Karimi,ouldooz@sfu.ca,"Networks and Systems, Database Systems, Web Systems Architecture"
+Gregory Baker,ggbaker@sfu.ca,Web technologies and web systems development
+Brad Bart,bbart@sfu.ca,
+Steven Bergner,sbergner@sfu.ca,
+Andrei Bulatov,abulatov@sfu.ca,
+Robert D. Cameron,cameron@sfu.ca,
+Sheelagh Carpendale,sheelagh@sfu.ca,Human Computer Interaction
+Bobby Chan,bobbyc@sfu.ca,"Web Application Development, Software Engineering"
+Angel Chang,angel_xuan_chang@sfu.ca,Machine learning for biodiversity monitoring
+Mo Chen,mochen@sfu.ca,
+Victor Cheung,v_cheung@sfu.ca,"Human-Computer Interaction, development, Algorithms and data structures"
+Parmit Chilana,pchilana@sfu.ca,Human-computer interaction
+Diana Cukierman,diana@sfu.ca,"Artificial Intelligence, Artificial Intelligence"
+Ryan D'Arcy,rdarcy@sfu.ca,
+Toby Donaldson,tjd@sfu.ca,
+John Edgar,johnwill@sfu.ca,
+Martin Ester,ester@sfu.ca,Machine learning
+Eugene Fiume,efiume@sfu.ca,Computer graphics
+Brian Fraser,bfraser@sfu.ca,
+Yasutaka Furukawa,furukawa@sfu.ca,"Computer Vision, Deep Learning"
+Uwe Glaesser,glaesser@sfu.ca, 
+Qianping Gu,qgu@sfu.ca,Parallel/distributed computing
+Ghassan Hamarneh,hamarneh@sfu.ca,
+Mohamed Hefeeda,mhefeeda@sfu.ca," ""Peer-to peer systems, Cloud and high-performance computing"""
+Valentine Kabanets,kabanets@sfu.ca,
+Harinder Singh Khangura,khangura@sfu.ca,The social impact of computers on our lives
+Lawrence Kim,lawkim@sfu.ca,Human-Computer Interaction
+Steven Ko,steveyko@sfu.ca,"Systems, Software Engineering"
+Anne Lavergne,alavergn@sfu.ca,
+LINYI LI,linyi_li@sfu.ca,"Deep learning, Software engineering"
+Maxwell Libbrecht,maxwl@sfu.ca,Machine learning
+Angelica Lim,angelica@sfu.ca,
+Jiangchuan Liu,jcliu@sfu.ca,"Internet architecture and protocols, Cloud computing and big data networking"
+Felix Lo,felix_lo@sfu.ca," ""Machine Learning, Software Engineering"""
+Hang Ma,hangma@sfu.ca," ""Artificial Intelligence, Multi-Agent/Robot Systems, Machine Learning"""
+Ali Mahdavi-Amiri,amahdavi@sfu.ca,
+Zhengjie Miao,zhengjie_miao@sfu.ca, Database Systems
+Anders Miltner,miltner@sfu.ca,
+Steven Pearce,stevenp@sfu.ca,
+Xue Bin Jason Peng,xbpeng@sfu.ca,
+Frederick Popowich,popowich@sfu.ca,Intelligent Systems and their Applications
+Janice Regan,jregan@sfu.ca,"Networking, Operating systems, Software engineering"
+Anoop Sarkar,anoop@sfu.ca,
+Manolis Savva,msavva@sfu.ca,
+Oliver Schulte,oschulte@cs.sfu.ca, Machine Learning
+Igor Shinkar,ishinkar@sfu.ca,
+Arrvindh Shriraman,ashriram@sfu.ca,"Improving energy efficiency of software, Synchronization"
+William Sumner,wsumner@sfu.ca,Parallelism
+Andrea Tagliasacchi,andrea.tagliasacchi@sfu.ca,Computer Vision
+Mohammad Tayebi,tayebi@sfu.ca,Machine Learning for Public Safety
+Evgenia Ternovska,ter@sfu.ca,
+Sharan Vaswani,sharan_vaswani@sfu.ca,Machine Learning
+Nicholas Vincent,nicholas_vincent@sfu.ca,Human-computer interaction
+Keval Vora,keval@sfu.ca,"Parallel & Distributed Computing, High Performance Computing"
+Ke Wang,wangk@sfu.ca,
+Tao Wang,taowang@sfu.ca,
+Tianzheng Wang,tzwang@sfu.ca,"Database systems, Transaction processing, Synchronization, Parallel and distributed computing, Embedded systems"
+Yuepeng Wang,yuepeng@sfu.ca,
+Kay C Wiese,wiese@sfu.ca,Machine Learning
+Jianliang Wu,wujl@sfu.ca,Machine Learning
+Cynthia Xie,cxie@sfu.ca,
+Xingdong Yang,xingdong_yang@sfu.ca,Human-Computer Interaction
+KangKang Yin,kkyin@sfu.ca,
+Richard Zhang,haoz@sfu.ca,
+Siqi Zhou,siqi@sfu.ca,Machine Learning
+Zhenman Fang,zhenman@sfu.ca,
+Tenzin Doleck,tenzin_doleck@sfu.ca,
+Saeid Asgari,asgt.saeid@gmail.com,Machine learning
+Graham Finlayson,G.Finlayson@uea.ac.uk,
+Shervin Shirmohammadi,shervin@eecs.uottawa.ca,Internet of Things
+Gregory Mori,mori@sfu.ca,
+Kwang  Moo Yi,kmyi@cs.ubc.ca,"Computer vision, Machine learning"
+Pulei Xiong,pulei.xiong@nrc-cnrc.gc.ca,
+Stella Atkins,stella@sfu.ca,
+Binay Bhattacharya,binay@sfu.ca,
+Warren Burton,burton@sfu.ca,Parallel computing
+Veronica Dahl,veronica@sfu.ca,
+James Delgrande,jim@sfu.ca,
+Mark Drew,mark@sfu.ca,Computer vision
+Brian Funt,funt@sfu.ca,
+Bob Hadley,hadley@sfu.ca,
+Bill Havens,havens@sfu.ca,Multiagent systems
+Pavol Hell,pavol@sfu.ca,
+David Mitchell,mitchell@sfu.ca,
+Jian Pei,jpei@sfu.ca,"Database systems, Web search and information retrieval, Social media and social networks"
+Thomas C. Shermer,shermer@sfu.ca,Software engineering
+Tiko Kameda,tiko@sfu.ca,"Distributed computing, computer networks"
+Ramesh Krishnamurti,ramesh@sfu.ca,
+Ze-Nian Li,li@sfu.ca,Computer vision; Artificial Intelligence;
+Art Liestman,art@sfu.ca,Network communications
+Wo-shun Luk,woshun@sfu.ca,Database Systems and Distributed Parallel Processing
+Joseph Peters,peters@sfu.ca,Distributed computation
+James J Weinkam,jjw@sfu.ca,
+Tom Calvert,tom@sfu.ca,
+"Bol, Roland",roland.bol@it.uu.se,
+"Borgström, Johannes",johannes.borgstrom@it.uu.se,
+"Bruggisser, Eva Darulova",eva.darulova@it.uu.se,
+"Calikus, Ece",ece.calikus@it.uu.se,
+"Castegren, Elias",elias.castegren@it.uu.se,
+"Eriksson, Lars-Henrik",lars-henrik.eriksson@it.uu.se,
+"Fakas, Georgios",georgios.fakas@it.uu.se,
+"Fiterau Brostean, Paul",paul.fiterau_brostean@it.uu.se,
+"Flener, Pierre",pierre.flener@it.uu.se,
+"Francisco Rodriguez, Maria Andreina",maria.andreina.francisco@it.uu.se,
+"Magnani, Matteo",matteo.magnani@it.uu.se,
+"Ouhbi, Sofia",sofia.ouhbi@it.uu.se,
+"Parrow, Joachim",joachim.parrow@it.uu.se,
+"Pearson, Justin",justin.pearson@it.uu.se,
+"Risch, Tore",tore.risch@it.uu.se,
+"Sagonas, Konstantinos",konstantinos.sagonas@it.uu.se,
+"Vega D'Aurelio, Davide",davide.vega@it.uu.se,
+"Victor, Björn",bjorn.victor@it.uu.se,
+"Weber, Tjark",tjark.weber@it.uu.se,
+"Wrigstad, Tobias",tobias.wrigstad@it.uu.se,
+"Yuan, Di",di.yuan@it.uu.se,
+Cory Butz,Cory.Butz@uregina.ca,Artificial Intelligence and Machine Learning
+Joseph Eremondi,Joseph.Eremondi@uregina.ca,Theory of programming languages for diagnosis and repair heuristics for compiler error messages.
+Lisa Fan,Lisa.Fan@uregina.ca,
+Vanessa Figueiredo,vanessa.figueiredo@uregina.ca,Human-centred computing
+Howard Hamilton,howard.hamilton@uregina.ca,Artificial Intelligence and Machine Learning
+Daryl Hepting,Daryl.Hepting@uregina.ca,Data Science and Data Analytics Human-Centred Computing and Computational Media
+Orland Hoeber,orland.hoeber@uregina.ca,
+Shakil M. Khan,shakil.khan@uregina.ca,Autonomous Agents and Multiagent Systems
+Kamyar Khodamoradi,kamyar.khodamoradi@uregina.ca,Combinatorial optimization
+Malek Mouhoub,Malek.Mouhoub@uregina.ca,Geographic Information System (GIS) and Artificial Intelligence.
+Timothy D. Oleskiw,Timothy.Oleskiw@uregina.ca,Artificial Intelligence and Machine Learning
+Samira Sadaoui,Samira.Sadaoui@uregina.ca,"Artificial Intelligence & Machine Learning, Software Engineering"
+Nashid Shahriar,Nashid.Shahriar@uregina.ca,Communication networks and Internet-of-Things (IoT)
+Affan Shoukat,Affan.Shoukat@uregina.ca,
+Sami Uddin,sami.uddin@uregina.ca,Rapid development of expertise with computer interfaces
+Boting Yang,Boting.Yang@uregina.ca,Design and Analysis of Algorithms
+JingTao Yao,Jingtao.Yao@uregina.ca,"Neural Networks, Electronic Commerce, Web Intelligence, Web-based Support Systems, and Software Engineering."
+Yiyu Yao,Yiyu.Yao@uregina.ca,"Web Intelligence, Machine Learning"
+Sandra Zilles,Sandra.Zilles@uregina.ca,"Artificial intelligence (machine learning, computer vision)"
+Carl-Johan Seger,secarl@chalmers.se,
+Mary Sheeran,mary.sheeran@chalmers.se,
+Seyed Mohammad Mehdi Ahmadpanah,mohammad.ahmadpanah@chalmers.se,
+Christoph Egger,christoph.egger@chalmers.se,
+Simone Fischer-Hübner,simonefi@chalmers.se,
+Daniel Hedin,daniel.hedin@chalmers.se,
+Benjamin Lundblad,beneri@chalmers.se,
+Ivan Oleinikov,ivanol@chalmers.se,
+Elena Pagnin,elenap@chalmers.se,
+Tamara Rezk,tamara@chalmers.se,
+Alejandro Russo,russo@chalmers.se,
+Andrei Sabelfeld,andrei@chalmers.se,
+Robin Adams,robinad@chalmers.se,
+Thierry Coquand,thierry.coquand@cse.gu.se,
+Nils Anders Danielsson,nad@cse.gu.se,
+Peter Dybjer,peterd@chalmers.se,
+Esther Elodie Samdjna Galby,galby@chalmers.se,
+Christian Sattler,sattler@chalmers.se,
+Yehia Abd Alrahman,yehiaa@chalmers.se,
+Othman Belal,othmanb@chalmers.se,
+Koen Claessen,koen@chalmers.se,
+Karim El-Nahass,karime@chalmers.se,
+Nir Piterman,piterman@chalmers.se,
+Hazem Torfah,hazemto@chalmers.se,
+John Hughes,rjmh@chalmers.se,
+Patrik Jansson,patrik.jansson@chalmers.se,
+Dhasarathy Parthasarathy,dhapar@chalmers.se,
+Mary Sheeran,mary.sheeran@chalmers.se,
+Nicholas Smallbone,nicsma@chalmers.se,
+Joel Svensson,joels@chalmers.se,
+Yinan Yu,yinan@chalmers.se,
