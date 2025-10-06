@@ -1,3 +1,9 @@
-[
-  " rsikandr.bese22seecs@seecs.edu.pk"
-]
+{
+  "sentEmails": [
+    "abdou@scs.carleton.ca",
+    "barbeau@scs.carleton.ca"
+  ],
+  "dailyCount": {
+    "2025-10-06": 2
+  }
+}
