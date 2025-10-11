@@ -1,0 +1,37 @@
+name,email,research,lab
+Byung-Gon Chun,bgchun@snu.ac.kr,Machine learning systems; Big data analytics; Datacenter infrastructure / cloud computing; Operating systems,Software Platform Lab
+Bernhard Egger,bernhard@snu.ac.kr,"Architecture, operating system and compiler interaction for embedded systems; OS/Compiler-issues for portable heterogeneous multi-core architectures; Coarse-grained reconfigurable architectures and compilers; Virtualization techniques for multicores/manycores; GPU performance estimation",Computer Systems and Platforms Lab
+Hyeonsang Eom,hseom@snu.ac.kr,,Distributed Computing Systems Lab
+Chenglin Fan,fanchenglin@snu.ac.kr,Algorithms Theory; Differential Privacy; Machine Learning,Algorithmic Foundations of Data Science Lab
+Soonhoi Ha,sha@iris.snu.ac.kr,,Codesign And Parallel Processing Lab
+Chung-Kil Hur,gil.hur@sf.snu.ac.kr,Software Verification; Relaxed Memory Concurrency; Low-level Language Semantics; Automated & Interactive Theorem Proving,Software Foundations Lab
+Seung-won Hwang,seungwonh@snu.ac.kr,Natural language understanding; Knowledge and data intelligence; Information retrieval and search engines,Language and Data Intelligence Lab
+Wha Sook Jeon,wsjeon@snu.ac.kr,"Resource management for wireless and mobile networks; Mobile networks including 3G/4G cellular systems, wireless PAN/LAN, MBWA; Mobile Internet over cellular systems; Network performance evaluation; Cognitive radio",Mobile Computing and Communications Lab
+Dae R. Jeong,dae.r.jeong@snu.ac.kr,Automating vulnerability detection; Reproducing and diagnosing system failures; Mitigating attacks and hardening systems; Formally verifying security properties of systems,시스템 보안 연구실
+Hanbyul Joo,hbjoo@snu.ac.kr,Computer Vision; Machine Learning; Graphics; Artificial intelligence,Visual Computing Lab
+U Kang,ukang@snu.ac.kr,Deep Learning and Machine Learning; Graphs and Tensors; Recommendation System; Financial AI,Data Mining Lab
+Gunhee Kim,gunhee@snu.ac.kr,"Computer Vision, Machine Learning, Natural Language Processing",Vision and Learning Lab
+Sun Kim,sunkim.bioinfo@snu.ac.kr,,Bio and Health Informatics Lab
+Jihong Kim,kjihong@snu.ac.kr,,Computer Architecture and Embedded Systems Lab
+Jin-Soo Kim,jinsoo.kim@snu.ac.kr,Operating System; Storage System; Parallel and Distributed Computing; Embedded System,Systems Software and Architecture Lab
+Taehyun Kim,taehyun@snu.ac.kr,Quantum cryptography; Quantum algorithms; Development of quantum computer system,Quantum Information and Quantum Computing Lab
+Taekyoung Kwon,tk@mmlab.snu.ac.kr,"Wireless networks: ad-hoc network, sensor network, multimedia streaming; Wireless technologies convergence; Mobile networks: mobility management, peer-to-peer mobility; Ubiquitous/mobile computing; Internet: active queue management, peer-to-peer",Network Convergence & Security Lab
+Youngki LEE,youngkilee@snu.ac.kr,On-device AI Systems; Augmented/Virtual/Mixed Reality Systems; Interactive AI agents; Mobile and Ubiquitous Computing,Human-Centered Computer Systems Lab
+Sang-goo Lee,sglee@snu.ac.kr,,Intelligent Data Systems Lab
+Jae W. Lee,jaewlee@snu.ac.kr,Computer Architecture and Systems; Parallel Programming; Compilers; Security,Architecture and Code Optimization Lab
+Jaejin Lee,jaejin@snu.ac.kr,Programming systems of heterogeneous machines (GPUs and FPGAs); Parallelization and optimization of Deep Learning frameworks (PyTorch and TensorFlow); Deep Learning compilers; Programming and simulation environments of Quantum Computing,Thunder Research Lab
+Jehee Lee,jehee@mrl.snu.ac.kr,,Movement Research Lab
+Chang-Gun Lee,cglee@snu.ac.kr,"Real-Time and Embedded System Architecture; Real-Time Communications; QoS Management in Control Applications, Multimedia Systems, and Web Servers; Satellite and Mobile Communications; Wireless Sensor Networks; Real-Time Ubiquitous Systems",Real-time Ubiquitous System Lab
+Byung-Ro Moon,moon@snu.ac.kr,,Optimization and Financial Engineering Lab
+Bongki Moon,bkmoon@snu.ac.kr,High performance database systems; Parallel and distributed databases; XML indexing and streaming; Spatio-temporal databases,Database Systems Lab
+Kunsoo Park,kpark@thoery.snu.ac.kr,,Computer Theory and Applications Lab
+KyoungSoo Park,kyoungsoo@gmail.com,Scalable networked systems design; Systems support for AI; Computer networking; Distributed systems,T-Networking Lab
+Jaesik Park,jaesik.park@snu.ac.kr,Computer Vision; Machine Learning; Computer Graphics; Robotics,Visual and Geometric Intelligence Lab
+Jinwook Seo,jseo@snu.ac.kr,"Human-Computer Interaction, Interaction Design, User Interface Design; Information Visualization, Visual Analytics; Biomedical Informatics",Human-Computer Interaction Lab
+Yongsoo Song,y.song@snu.ac.kr,Cryptography; Privacy; Security,Cryptography and Privacy Lab
+Hyun Oh Song,hyunoh@snu.ac.kr,Machine learning; Optimization; Robotics; Artificial intelligence,Machine Learning Lab
+Jungdam Won,nonaxis@snu.ac.kr,Computer Graphics; Machine Learning; Biomechnics; Robotics; Animation; Motion Analysis and Synthesis; Motion Simulation and Control; Simulated-based Creature Modeling,Intelligent Motion Lab
+Kwangkeun Yi,kwang@ropas.snu.ac.kr,Static program analysis; Static analysis for safe softwares; Programming systems application of static analysis technology; HOT (higher-order & typed) programming system,Programming Research Lab
+Sungjoo Yoo,sungjoo.yoo@gmail.com,Memory subsystem architectures and software/hardware design optimization methods for mobile and server systems,Computing and Memory Architecture Lab
+Youngjae Yu,youngjaeyu@snu.ac.kr,"Natural Language Processing; Language Grounding with Vision; Multimodal Perception & Reasoning; Physical AI, Embodied Agents; Robot Learning; AI for Science & Education; Social Commonsense Reasoning; AI for Social Good, AI Safety, Alignment & Responsible AI",Physical & Interactive Intelligence Lab
+Byoung-Tak Zhang,btzhang@bi.snu.ac.kr,Artificial intelligence; Learning and adaptive systems,Biointelligence Lab
