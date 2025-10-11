@@ -1,0 +1,37 @@
+name,email,lab,research
+Byungchul Tak,bctak@knu.ac.kr,Cloud System Application AI Lab,A study to identify the causes of system errors through log analysis; Container security enhancement study; NoSQL database monitoring and research on resources
+Chun-Hee Lee,chunhee@knu.ac.kr,Large-Scale Data Computing Lab,"Large-scale data management and analysis (knowledge graph data, social network data, artificial intelligence-related data)"
+Deunsol Jung,deunsol.jung@knu.ac.kr,Computer Vision Lab,Scene graph generation and human–object interaction; Neuro-symbolic learning and AI; Various research topics in visual artificial intelligence
+Dongkyun Kim,dongkyun@knu.ac.kr,Intelligent Network Lab,Vehicle Network (V2X); Internet of Things; underwater network; sensor network; next-generation internet; wifi; 6G network
+Dukyun Nam,dynam@knu.ac.kr,High Performance Computing Lab,Research on many-core-based supercomputer tasks and data processing technology
+Eunjoo Lee,ejlee@knu.ac.kr,Software Engineering Lab,A Study on Support for Open Source Developers; A study on AI-based customized education support
+Gyeore Yun,gyeoreyun@knu.ac.kr,Augmented User eXperience Lab. (AUX Lab.),Automatic generation of sound-based haptic effects; Augmenting user experience based on tactile stimulation
+Hogi Baek,neloyou@knu.ac.kr,Advanced Intelligent Networking (AIN) Lab,"5G/6G Mobile Communication Core Technology Research; UAV base station/relay station-based communication network technology; Space-Air-Ground Integrated Network (utilizing LEO satellites); Vehicle communication technology (V2X/V2V, autonomous vehicle control technology); Multi-access technology in IoT environment (Wi-Fi, WPAN, WBAN); Defense Tactical Data Link Technology (Link-K, Link-16, Link-22); Networked PNT (Positioning, Navigation, and Timing) Technology"
+Hwisoo So,hwisoo.so@knu.ac.kr,Reliability & Compiler Framework Laboratory,"Software modification–based soft error detection and recovery techniques; Enhancing the reliability of AI models against hardware faults, adversarial attacks, and out-of-distribution data; Real-time scheduling with fault awareness; Compiler research based on LLVM and MLIR"
+Hyeyoung Park,hypark@knu.ac.kr,Brain Computing and Machine Intelligence Lab,A plan to overcome the limitations of the error backpropagation learning algorithm (middle-level research by the National Research Foundation of Korea)
+Inuk Jung,inukjung@knu.ac.kr,Bioinformatics Lab,Multiomics integrated analysis study of various diseases; Transcriptome time series pattern analysis study; Clinical and genomic characteristics study of domestic COVID-19 confirmed cases
+Jaehyup Lee,jaehyuplee@knu.ac.kr,Artificial Intelligence Research Lab (AIR lab),Research on predicting and minimizing uncertainty in artificial intelligence models; Artificial intelligence-based computer vision research; Artificial intelligence-based satellite image utilization research
+Jaeil Kim,jaeilkim@knu.ac.kr,Image Processing and Analysis Laboratory (IPA Lab),"Image Processing, Medical Image Computing, Artificial Intelligence, Machine Learning"
+Jaesoo Kim,kjs@knu.ac.kr,Next-Generation Network Lab,Intersection-Based Routing with Fuzzy Multi-Factor Decision for VANETs; FM-Based Outdoor Fingerprint Location Using DNN Algorithm for Large-Scale Internet of Things; A Weighted Quadrangle Positioning Algorithm Using Automatic Distance Correction for Optimizing Indoor Positioning Accuracy
+Jeong Ju Sohn,jeongju.sohn@knu.ac.kr,Software Evolution and Maintenance Lab,Software evolution and maintenance; Automation of testing and debugging through machine learning
+Jeonggeun Kim,jeonggeun.kim@knu.ac.kr,Next Generation Computing Systems Lab,Design of machine learning acceleration method on end-user device based on Processing-In-Memory technology
+Jeonghong Kim,jhk@knu.ac.kr,Multimedia Information Processing Lab,We are conducting research on image classification and clustering into normal and abnormal images through multimedia information analysis using deep learning.
+Jiyeon Lee,jiyeon@knu.ac.kr,SECURE Lab.,web security; Immersive Computing Security; Cyber-Physical System Security
+Jongtaek Lee,jongtaeklee@knu.ac.kr,Vision & Intelligent Systems Lab.,Multi-user 3D posture estimation and evaluation using multiple cameras; A study on building a self-rehabilitation exercise platform based on sensorization of everyday objects using artificial intelligence
+Kujin Kim,kujinkim@knu.ac.kr,Computer Graphics Lab,Shape characteristics analysis for 3D polygonal meshes
+Kyonghoon Kim,kyong.kim@knu.ac.kr,Real-Time Computing Lab,Efficient synthetic real-time system study in large-scale real-time system; Intelligent Diagnosis of Eye Diseases
+Limei Peng,auroraplm@knu.ac.kr,Convergence Communication and Networking Lab,"5G, 6G communication, vehicle communication"
+Myeonggyun Han,mhan@knu.ac.kr,Computer Systems and AI Lab,"Large-scale data management and analysis (knowledge graph data, social network data, artificial intelligence-related data)"
+Myungseok Kim,ms.kim@knu.ac.kr,-,
+Nakhoon Baek,nbaek@knu.ac.kr,Large-scale parallel computing lab,Development and commercialization of OpenGL SC device drivers; Development and commercialization of OpenGL ES device drivers
+Sanghyo Park,s.park@knu.ac.kr,Video Intelligence Lab,Ultralight Neural Network Research for Multipurpose Video Coding; A study on machine learning-based disaster information media text-image conversion technology; Aspect Ratio Conversion Technology Study Considering Object Aspect Ratio; Implementation of VTM-based machine vision encoding tool
+Seokjoo Koh,sjkoh@knu.ac.kr,Internet of Things Standards Lab,"Study on QUIC protocol function improvement and performance optimization; International standardization of IoT-based vehicle infotainment service, etc."
+Seonghyeon Lee,sh0416@knu.ac.kr,Data & Language Intelligence Lab,"Exploring code generation capability in code language models, especially focusing on utilizing other custom functions.; Developing Code Expert Language Models and Coding Agent for AI-assisted Software Development (Funded by National Research Foundation of Korea)"
+Sihyung Lee,sihyunglee@knu.ac.kr,Network System Lab,Automatic program creation through input/output examples and pattern learning
+Soon Ki Jung,skjung@knu.ac.kr,Virtual Reality Lab,
+Woo-Jeoung Nam,nwj0612@knu.ac.kr,Pattern Recognition and Machine Intelligence Lab,
+Woojin Lee,woojin@knu.ac.kr,Embedded Software Engineering Lab,Log-based testing framework study of embedded software; A study on AI-based learning effect enhancement techniques using online learning data; Development of an AI model for predicting physical properties using fiber spinning and dyeing process data
+Yongtae Kim,yongtae@knu.ac.kr,Scalable Computing Lab,Emerging Computing; Architecture & System
+Youngkyoon Suh,yksuh@knu.ac.kr,Data Engineering and Intelligence Lab,Big Data Analysis; Scalable IoT Data Engine; AI-based Data-driven Applications; Database Performance
+Youngwoo Kwon,ywkwon@knu.ac.kr,Software Systems Lab,
+Yunja Choi,yuchoi76@knu.ac.kr,Software Safety Engineering Lab,Software Safety Verification
