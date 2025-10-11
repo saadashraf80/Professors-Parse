@@ -1,36 +1,22 @@
 name,email,research,lab
-"Kim, Sungchan",s.kim@jbnu.ac.kr,Artificial Intelligence / Computer Vision,Vision and Learning Lab
-"Kim, Jiseung",jiseungkim@jbnu.ac.kr,Cryptography,Cryptography Lab
-"Kim, Hyungki",hk.kim@jbnu.ac.kr,Computer Graphics / Visualization / Simulation,Visual Computing Lab
-"Na, Seunghoon",nash@jbnu.ac.kr,Natural language processing,Cognitive Computing Lab
-"Park, Hyunchan",hyunchan.park@jbnu.ac.kr,Operating System / Virtualization,Operating System Lab
-"Yang, Jaedong",jdyang@jbnu.ac.kr,Knowledge-based Information Retrieval / Social Web,Intelligent Database Lab
-"Oh, Il-Seok",isoh@jbnu.ac.kr,Computer Vision / Pattern Recognition,Computer Vision Lab
+"Kim, Sungchan",s.kim@jbnu.ac.kr,"Artificial Intelligence, Computer Vision",Vision and Learning Lab
+"Kim, Hyungki",hk.kim@jbnu.ac.kr,Visualization,Visual Computing Lab
+"Park, Hyunchan",hyunchan.park@jbnu.ac.kr,"Operating System, Virtualization",Operating System Lab
+"Yang, Jaedong",jdyang@jbnu.ac.kr,Social Web,Intelligent Database Lab
+"Oh, Il-Seok",isoh@jbnu.ac.kr,"Computer Vision, Pattern Recognition",Computer Vision Lab
 "Yoon, Su-Kyung",sk.yoon@jbnu.ac.kr,Computer Architecture / Memory System,High Performance Computing Lab
-"Lee, Kyung Soon",selfsolee@jbnu.ac.kr,Information Retrieval / Information Mining,Information Mining Lab
-"Lee, Moonkun",moonkun@jbnu.ac.kr,Reverse Engineering / Behavior Engineering,Software Round-trip Engineering Lab
-"Lee, Joon",whoanchlee@jbnu.ac.kr,Artificial Intelligence / Computer Vision,Artificial Intelligence Lab
-"Lee, Hyojong",hlee@jbnu.ac.kr,Parallel·Image Processing / Medical Imaging,Software Engineering Lab
-"Jung, Jinhong",jinhongjung@jbnu.ac.kr,Data Science / Graph Mining,Data Science Lab
-"Cho, Gihwang",hcho@jbnu.ac.kr,Network / Information Security,Mobile Computing Lab
-"Pyun, Kihyun",khpyun@jbnu.ac.kr,Next Generation Internet / Mobile Game,Network Computing Lab
-"Kang, Dong Ki",dongkikang@jbnu.ac.kr,"Distributed Computing, Computer Systems",
+"Lee, Joon",whoanchlee@jbnu.ac.kr,"Artificial Intelligence, Computer Vision",Artificial Intelligence Lab
+"Lee, Hyojong",hlee@jbnu.ac.kr,"Parallel Image Processing, Medical Imaging",Software Engineering Lab
+"Cho, Gihwang",hcho@jbnu.ac.kr,Networks,Mobile Computing Lab
+"Kang, Dong Ki",dongkikang@jbnu.ac.kr,"Distributed Computing",
 "Kwak, Young-Tae",ytkwak@jbnu.ac.kr,"Pattern recognition, Image Processing",
 "Kim, Sungchan",s.k@jbnu.ac.kr,"Artificial Intelligence, Computer Vision",
-"Kim, Jiseung",jiseungkim@jbnu.ac.kr,"Cryptanalysis, Lattice-based cryptography, Post-quantum cryptography",
-"Kim, Chanki",carisis@jbnu.ac.kr,"Dependable computing, Fault-tolerant system",
 "Park, Soonchan",soonchan.park@jbnu.ac.kr,"Image/video synthesis AI, Pattern Recognition",
-"Park, Hyukwoo",hyukwoo.park@jbnu.ac.kr,Compiler,
 "Park, Hyunchan",hyunchan.park@jbnu.ac.kr,"Operating Systems, Cloud computing",
-"Sung, Jihoon",jh.sung@jbnu.ac.kr,Network,
-"Song, Hyun-Je",hyunje.song@jbnu.ac.kr,"Machine Learning, Natural Language Processing",
+"Sung, Jihoon",jh.sung@jbnu.ac.kr,Networks,
+"Song, Hyun-Je",hyunje.song@jbnu.ac.kr,"Machine Learning",
 "Oh, Il-Seok",isoh@jbnu.ac.kr,Computer Vision,
-"Yoon, Su-Kyung",sk.yoon@jbnu.ac.kr,"Computer Architecture, Memory System",
-"Lee, Kyungsu",ksl@jbnu.ac.kr,"Deep Learning, Medical Math, Image Processing",
-"Lee, Kyung-Soon",selfsolee@jbnu.ac.kr,"Information Retrieval, Information Mining",
-"Lee, Moonkun",moonkun@jbnu.ac.kr,"Software Reverse Engineering, Behavioral Engineering",
+"Lee, Kyungsu",ksl@jbnu.ac.kr,"Deep Learning",
 "Lee, Seho",seholee@jbnu.ac.kr,"Image Processing, Computer Vision",
 "Chang, Jae-Woo",jwchang@jbnu.ac.kr,Database,
 "Jeong, Jongwook",jwjeong55@jbnu.ac.kr,Software and Interactive Technologies,
-"Pyun, Kihyun",khpyun@jbnu.ac.kr,Next-Generation Internet / Mobile Games,
-"Hong, DeukJo",deukjo.hong@jbnu.ac.kr,Information Security and Cryptography,

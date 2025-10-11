@@ -1,41 +1,20 @@
 name,email,research,lab
 JiYeon Kang,jkangrobot@gist.ac.kr,Intelligent Robotics Technology,AI‑based Wearable Robotics Lab
-Kang Il Kim,kikim01@gist.ac.kr,AI / Machine Learning / Representation Learning / Evolutionary Computing / Natural Language Process,Intelligence Representation & Reasoning Lab
-KyungJoong Kim,kjkim@gist.ac.kr,Game / Vehicle AI,Cognition & Intelligence Lab
-Mansu Kim,mansu.kim@gist.ac.kr,"Medical Artificial Intelligence, Medical Image Processing, Image‑Genome Correlation Analysis",Laboratory of artificial intelligence on medical applications
-Sundong Kim,sundong@gist.ac.kr,"Analogical reasoning, Reinforcement learning, Representation learning, Data curation, Human‑like AI",Data Science Laboratory
-SeungJun Kim,seungjun@gist.ac.kr,"Human‑Computer Interaction, Multisensory XR, Physical AI Interaction (Robotics, Vehicles)",Human-Centered Intelligent Systems (HCIS) Lab
-Ue‑Hwan Kim,uehwan@gist.ac.kr,autonomous computing systems (AI for X),ACSL (Autonomous Computing Systems Lab)
-Jongwon Kim,jongwon@gist.ac.kr,Super Computing and Energy AI,Networked Intelligence Lab
+Kang Il Kim,kikim01@gist.ac.kr,"Machine Learning",Intelligence Representation & Reasoning Lab
+KyungJoong Kim,kjkim@gist.ac.kr,Vehicle AI,Cognition & Intelligence Lab
+Mansu Kim,mansu.kim@gist.ac.kr,"Medical Artificial Intelligence",Laboratory of artificial intelligence on medical applications
+Sundong Kim,sundong@gist.ac.kr,"Human‑like AI",Data Science Laboratory
+SeungJun Kim,seungjun@gist.ac.kr,"Human‑Computer Interaction, Physical AI Interaction (Robotics, Vehicles)",Human-Centered Intelligent Systems (HCIS) Lab
 BoChang Moon,bmoon@gist.ac.kr,Culture Technology,Computer Graphics Lab
-GunHyuk Park,maharaga@gist.ac.kr,Medical / Wearable Devices Human‑Computer Interaction,Haptic Assistive Media Laboratory
-Chang Wook Ahn,cwan@gist.ac.kr,Evolutional Computing / Machine Learning,Meta‑Evolutionary Machine Intelligence Laboratory
+GunHyuk Park,maharaga@gist.ac.kr,"Medical / Wearable Devices, Human‑Computer Interaction",Haptic Assistive Media Laboratory
+Chang Wook Ahn,cwan@gist.ac.kr,Machine Learning,Meta‑Evolutionary Machine Intelligence Laboratory
 Jung Won Yoon,jyoon@gist.ac.kr,Intelligent Robotics Technology,Intelligent Medical Robotics Laboratory
-Kyoobin Lee,kyoobinlee@gist.ac.kr,"AI+Robotics, AI+Medicine, AI+Military, AI+Industry",Artificial Intelligence Lab
+Kyoobin Lee,kyoobinlee@gist.ac.kr,"AI with Robotics, AI with Medicine, AI with Military, AI with Industry",Artificial Intelligence Lab
 YongGu Lee,lygu@gist.ac.kr,Self-driving cars,GLAD (GIST Laboratory for Autonomous Driving)
-Hyunju Lee,hyunjulee@gist.ac.kr,Health Care AI for Disease Prevention/Diagnosis/Treatment,Data Mining & Computational Biology Lab
-Sung Chan Jun,scjun@gist.ac.kr,Health Care for Brain Engineering,Bio Computing laboratory
-Jin Hyuk Hong,jh7.hong@gist.ac.kr,Multimodal Intelligent agent,Soft Computing & interaction Lab
-Kangwook Kim,mkkim@gist.ac.kr,"Concealed target detection and imaging based on ultrawide-band electromagnetics; Antenna modeling, analysis and implementation; 5G/6G antenna system rapid measurement technology",Microwave Sensing & Imaging Lab.
-Yun-Su Kim,yunsukim@gist.ac.kr,Power systems analysis/operation/control; Energy data analysis and learning model; Energy system optimization,Power Systems Lab.
-Jinho Kim,jeikim@gist.ac.kr,"Innovation and Convergence based Power System Analysis and Operational Planning; Electricity Market Design and Energy Policy Study for Innovative Energy Transactions; Energy Big Data, Artificial Intelligence, and Management Science for Optimal Decision Making",Power System Economics & Management Lab.
-Hong Kook Kim,hongkook@gist.ac.kr,"멀티미디어 및 음성 오디오 통신 신호처리, 임베디드 시스템; 실감형 오디오 콘테츠를 위한 오디오 취득, 전송, 재생 연구",Audio intelligence Technology and Research Lab. (AiTeR)
-Hojung Nam,hjnam@gist.ac.kr,Bioinformatics; AI-based Drug discovery; Biomarkers Discovery,Bioinformatics and Intelligence Lab.
-Yongsoon Park,yongsoon@gist.ac.kr,Inverter-based resources; High-power conversion systems; Motor drives,OPTIMUS Lab.
-Jae Woong Soh,jaewoongsoh@gist.ac.kr,Image Processing and Computational Photography; Computer Vision; Machine Learning,Intelligent Vision Lab.
-Jong Won Shin,jwshin@gist.ac.kr,"Speech, Audio, and Music Processing; Speech enhancement, separation, detection, source localization, echo cancellation, dereverberation; Codec, speaker recognition, emotion recognition",Speech and Audio Processing Lab.
-Nam Yul Yu,nyyu@gist.ac.kr,Multiple access techniques for 5G and 6G wireless communications; Deep learning for wireless communications; Communication and information theory,Communication & Information Science Lab.
-Minjae Lee,minjae@gist.ac.kr,"저전력, 고속 data converter (ADC, DAC), RF Circuits; Time-domain signal processing",Integrated Circuits and Systems Lab.
-Byung-Geun Lee,bglee@gist.ac.kr,뉴로모픽 시스템 개발; 광대역 우주용 이미지 센서; 사건 감시용 센서,Analog and Mixed-signal Integrated Circuit Design Lab.
-Byeong Ha Lee,leebh@gist.ac.kr,,Applied Optics Lab.
-Il-Min Yi,ilmin.yi@gist.ac.kr,Serial/parallel interface circuit design; Low-power high-speed ADC and DAC design; Optical interface circuit design,Integrated Circuit Design Lab.
-Heung-No Lee,heungno@gist.ac.kr,Machine Learning & Multi Agent Reinforcement Learning; Blockchain and Intelligence Convergence; Information and Signal Processing Theory,INFONET Lab.
-Chun T. RIM,ctrim@gist.ac.kr,"Wireless power for electric vehicles, medical devices, smart phones, robots, and drones; Magnetic focusing for Transcraneal Magnetic Stimulation and Synthesized magnetic field focusing; Policy studies on energy, industry, and strategic planning",Mobile Power Electronics Lab. (Tesla Lab.)
-Moongu Jeon,mgjeon@gist.ac.kr,"컴퓨터 응용을 위한 알고리즘에 관한 연구; 기계학습, 디지털 영상처리, Bio-Informatics 연구",Machine Learning and Vision Lab.
-Hyeon-Ho Jeong,jeong323@gist.ac.kr,3D nanofabrication; Plasmonic display; Multifunctional metasurface,NanoSystems Lab.
-Young-Dahl Jho,youngdahl-jho@gist.ac.kr,"Integration of photonics, electronics, and phononics for heat dissipation of AI-semiconductor devices; Phonon qubit for quantum computing; Novel material for phonon manipulation: phonon transistor, thermal circuitry, and, nanoscale thermal radiation",AI-Semiconductors Lab.
-Byoung Seung Ham,bham@gist.ac.kr,Quantum Sensing; Quantum Memory; Nonlinear Quantum Optics,Photon Information Processing Lab.
-Sung-Min Hong,smhong@gist.ac.kr,Acceleration of semiconductor device simulation by using a quasi-1D model; Development of advanced charge transport simulators; Optimization of semiconductor technology through process and device simulation,Semiconductor Device Simulation Lab.
-Euiseok Hwang,euiseokh@gist.ac.kr,IoT Security and AI; AI-enhanced Semantic Communications and Emerging ICT Systems; AI-driven Smart Grid Technologies,Intelligent Information Systems Lab.
+Hyunju Lee,hyunjulee@gist.ac.kr,Health Care AI for Disease Diagnosis,Data Mining & Computational Biology Lab
+Jin Hyuk Hong,jh7.hong@gist.ac.kr,Multimodal AI,Soft Computing & interaction Lab
+Jae Woong Soh,jaewoongsoh@gist.ac.kr,"Computer Vision, Machine Learning",Intelligent Vision Lab.
+Jong Won Shin,jwshin@gist.ac.kr,"Speech Audio and Music Processing",Speech and Audio Processing Lab.
+Heung-No Lee,heungno@gist.ac.kr,Machine Learning,INFONET Lab.
+Euiseok Hwang,euiseokh@gist.ac.kr,IoT Security and AI,Intelligent Information Systems Lab.
 Brian J. d'Auriol,dauriol@gist.ac.kr,,Visual Enabled Computing Lab.
-Suman Pandey,suman17@gist.ac.kr,,Hompage

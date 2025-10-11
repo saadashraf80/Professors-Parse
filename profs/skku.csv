@@ -1,56 +1,22 @@
-Name,Email,Research Interests,Lab
-"BAK, JINYEONG",jy.bak@skku.edu,"; Artificial Intelligence, Machine Learning, Natural Language Processing;",HLILab
-"CHA, SOOYOUNG",sooyoung.cha@skku.edu,"; Software Testing, Program Analysis;",Software Analysis Lab
-"CHEONG, YUN GYUNG",aimecca@skku.edu,; Game AI; Story generation; AI planner; Natural Language Processing;,Intelligent Narrative and Game
-"CHO, HYUNGMIN",hyungmin.cho@skku.edu,; Computing Platforms for Machine Learning; Processor Architecture; Hardware Reliability;,Computing Platforms Lab
-"CHO, JEAMIN",jmjo@skku.edu,"; Human-Computer Interaction, Information Visualization, Data Science;",Interactive Data Computing Laboratory
-"CHOI, HYOUNG-KEE",meosery@skku.edu,; 5G and 6G Mobile Network; Wireless LAN; Vehicle Ad-hoc Network (VANET); Machine To Machine (M2M); Security in Emerging Applications; Telemedicine and Digital-Healthcare; Cloud Computing; Reverse Engineering; Digital Forensic; Penetration Test;,Hackers in Intrusion
-"CHOO, HYUNSEUNG",choo@skku.edu,"; Medical Data Vision-Language Model; Medical Image Processing (Eye Fundus, OCT, Bone and Chest); Data Deep Learning (Life log, SKT Networks, Baseball Games); Generative Adversarial Network (GAN) and Transformer; Reinforcement Learning and Mobile Edge (MEC); Intelligent Internet of Things (AI-IoT); Network Softwarization (NetSoft-SDN/NDF); “Autonomous” Ad hoc and Sensor Networks; Human Things Interactions (Robot, Drone, Energy);",Superintelligence Lab
-"EOM, YOUNG IK",yieom@skku.edu,"; System Software, Operating System, File system, Storage system, Virtualization, Distributed Computing, UI/UX platform;",Distributed Computing Lab.
-"HAN, HWANSOO",hhan@skku.edu,; Deep Learning Compilers; Big-Data Analytics Frameworks; System SW for Non-Volatile Memory;,ARCS Lab
-"HEO, JAE-PIL",jaepilheo@skku.edu,; Large-Scale Image Search; Similarity Search for High-Dimensional Data; Object Detection and Recognition; Automatic Image Tagging; Collision Detection;,
-"HWANG, SUNG JAE",sungjaeh@skku.edu,,Software Security Lab
-"JEONG, JAE HOON",pauljeong@skku.edu,; Cyber-Physical Systems; Vehicular Networks; Wireless Sensor Networks; Mobile Computing;,Internet of Things (IoT) Laboratory
-"KIM, HYOUNGSHICK",hyoung@skku.edu,; Security engineering; Social network analysis; Human authentication; Usable security;,Security Engineering Lab.
-"KIM, JAEKWANG",linux@skku.edu,; Artificial Intelligence; Recommendation & Prediction System; Intelligent System; Machine Intelligence & Learning; Pattern Analysis; Medical Intelligence System;,Machine Intelligence Lab.
-"KIM, YUSUNG",yskim525@skku.edu,; Intelligent Systems; Reinforcement Learning; Machine Learning; System Optimization;,Computer Systems & Intelligence Lab.
-"KO, YOUNGJOONG",yjko@skku.edu,"; Natural Language Processing (Dialogue System, Question-Answering System etc.), Information Retrieval(Generative IR etc.), Generative AI(Controllable Text Generation-CTG etc.), small Language Model, Retrieval Augmented Generation(RAG), Text Mining(Text Classification/Summarization etc.);",NLP Lab.
-"KOO, HYUNG JOON",kevin.koo@skku.edu,"; Software security, System security, AI for Security , Security for Emerging Technologoies;",SecAI Lab
-"LEE, EUNSEOK",leees@skku.edu,"; Software Engineering Technologies:; Software Testing and Multi-Fault Localization(SFL based/ IR based, etc); Test Optimization(Test case reconfiguration and prioritization); Auto-Patch Generation and Code Auto-Fixing; Interactive Bug Reporting System; Self-adaptive Software Technologies; Adaptization Techniques for Legacy Software;",
-"LEE, HANKOOK",hankook.lee@skku.edu,"; Machine Learning, Deep Learning; Representation Learning, Self-supervised Learning; Transfer Learning, Few-Shot Learning, Continual Learning; Computer Vision, Molecular Graphs, Time-series Modeling, Tabular Data; Efficient Neural Network Architectures;",
-"LEE, HO JOON",hojoon.lee@skku.edu,,Systems Security Lab (SSLab)
-"LEE, JEE-HYONG",john@skku.edu,"; Deep Learning,; Machine Learning,; Federated Learning,; Medical Image Analysis,; User Modeling & Recommender System,; Text Mining ,; Pattern Analysis,; Outlier Detection,;",
-"LEE, JONG WUK",jongwuklee@skku.edu,; Recommender Systems; Information Retrieval; Natural Language Processing; Machine Learning;,Data Intelligence and Learning Lab
-"LEE, SUN JAE",sunjae.lee@skku.edu,"; AI Agent System, Mobile Computing, System for Future Computing;",Future Computing Lab
-"LEE, SUNG KIL",sungkil@skku.edu,"; GPU rendering, Deep Learning, VR, GPU algorithms, Optics, Global illumination;",Computer Graphics Lab.
-"MIN, DONGMOON",dongmoon.min@skku.edu,"; Cryogenic/Quantum Computer System,; CPU/Server/Datacenter Architecture,; System Modeling and Simulation,; Next-Generation Computer System;",Computer Architecture Laboratory
-"PARK, HOGUN",hogunpark@skku.edu,"; Machine Learning, Explainable AI(XAI), Knowledge Discovery, Relational learning, Natural Language Processing(NLP), Graph Mining;",LearnData laboratory
-"SEO, EUI SEONG",euiseong@skku.edu,; Power-aware System Software; Cloud Computing; Virtualization; Embedded Systems;,
-"SHIM, KYUHONG",khshim@skku.edu,"; Speech and Language AI,; Multimodal Generative Models,; Efficient Deep Learning,; On-device and Real-time AI;",Speech and Language Processing Lab
-"SHIN, DONG KUN",dongkun@skku.edu,"; Machine Learning Optimization, On-Device AI,; ML Accelerator (NPU/PIM),; OS/File systems, Storage;",Intelligent Embedded Systems
-"TAMER, ABUHMED",tamer@skku.edu,; - Information security; - Data Science; - ML/DL for Healthcare Applications;,InfoLab
-"WOO, HONGUK",hwoo@skku.edu,"; Reinforcement Learning, Embodied Agent, System Intelligence;",CSI Agent
-"WOO, SIMON SUNGIL",swoo@g.skku.edu,"; Anomaly Detection, Data-Driven Approach, Data Mining/Machine Learning, Security, Provacy, Human Computer Interaction (HCI), Satellite Systems;",
-"YEOM, IKJUN",ikjun@skku.edu,; overlay networks for content distribution; performance enhancement of mobile wireless networks; cooperative communications for multi-hop wireless networks; cognitive radio networks;,
-"ALI, FARMAN",farman0977@g.skku.edu,"; NLP (Sentiment Analysis and Topic Modeling), Social Networking Analysis,; Recommendation Systems, Medical Informatics, Data Mining, and AI;",Data Mining and AI Lab
-"CHO, TAEHO",thcho@skku.edu,; Intelligent System; Modeling and Simulation; Network Security; Ubiquitous Sensor Network (USN); Ubiquitous System Security; Enterprise Resource Planning;,Modeling and Simulation
-"CHUNG, TAI MYOUNG",tmchung@skku.edu,; Security based on SDN(Software Defined Network); Internet of Things Management; Mobile Computing Security;,
-"HAN, JIN YOUNG",jinyounghan@skku.edu,"; Data Science, Machine Learning, Networks, Computational Social Science, Artificial Intelligence;",Data Science and Artificial Intelligence Lab
-"HONG, JOO WHA",j.hong@skku.edu,"; Human-AI interaction, Social AI, AI ethics, Digital humans;",AAA Lab
-"HONG, SUNGEUN",csehong@skku.edu,"; Multimodal Learning. Vision-Language Models, Domain Adaptation, Robot Vision, 3D Perception;",AI & Media Lab
-"HWANG, DAE JOON",djhwang@skku.edu,; Learning science and technologies; ICT application in Bioscience; Learning Analytics and Academic Analysis; Cross-Contextual Flipped Learning System;,
-"KIM, JANGHYUN",alohakim@skku.edu,"; Data Science, AI Applications, Social/Semantic Network Analysis, Smart Media;",DSSAL:Data Science and Social Analytics Lab
-"KIM, MOONHYUN",mhkim@skku.edu,,
-"KIM, UNG MO",ukim@skku.edu,; Data Mining; Web Information Retrieval; Database Security; XML Databases; Spatial Databases;,
-"LEE, ANDY JOOHYUN",andy.lee@skku.edu,; User empowerment in digital business and marketing; Content business and applied technologies; Crowdsourced platform business; Data-driven content marketing;,
-"LEE, CHANGJUN",changjunlee@skku.edu,"; Media User, Culture Technology, Innovation System;",AXIS Lab
-"LEE, DAEHO",daeho.lee@skku.edu,,DE HuB Lab
-"LEE, JOONWON",joonwon@skku.edu,; Operating System; Embedded Software;,
-"LEE, KYUNG-HO",kyungholee@skku.edu,"; Generative AI, Human Motion Analysis, Interactive Motion Generation;",MotionAI Lab
-"MUHAMMAD, KHAN",khanmuhammad@g.skku.edu,,Visual Analytics for Knowledge Laboratory (VIS2KNOW Lab)
-"OH, HA YOUNG",hyoh79@skku.edu,"; Artificial Intelligence Convergence, Digital Therapeutics(DTx), Recommendation System, Multi-modal Data Processing;",Learning and Mining from Multimodal DAtaset (LAMDA) Lab
-"PARK, EUNIL",eunilpark@skku.edu,"; Data Science,; User eXperience and HCI,; Industrial AI;",Data eXperience Laboratory
-"SHIN, DONG RYEOL",drshin@skku.edu,,
-"WON, DONGHO",dhwon@security.re.kr,; Cryptology and Information Security;,ISG Lab
-"YI, YONG JEONG",yjyi@g.skku.edu,; Health & Medical Informatics; Consumer Health Information Behavior; Health literacy;,
-"YOUN, HEE YONG",youn7147@skku.edu,,
+name,email,research,lab
+"BAK, JINYEONG",jy.bak@skku.edu,"Artificial Intelligence, Machine Learning",HLILab
+"CHO, JEAMIN",jmjo@skku.edu,"; Human-Computer Interaction",Interactive Data Computing Laboratory
+"CHOI, HYOUNG-KEE",meosery@skku.edu,"Machine To Machine (M2M), Cloud Computing",Hackers in Intrusion
+"CHOO, HYUNSEUNG",choo@skku.edu,"Data Deep Learning (Life log, SKT Networks, Baseball Games), Intelligent Internet of Things (AI-IoT), Human-Things Interactions",Superintelligence Lab
+"EOM, YOUNG IK",yieom@skku.edu,"Operating System, File system, Storage system, Virtualization, Distributed Computing",Distributed Computing Lab.
+"HEO, JAE-PIL",jaepilheo@skku.edu,Collision Detection;,
+"JEONG, JAE HOON",pauljeong@skku.edu,"Vehicular Networks, Mobile Computing",Internet of Things (IoT) Laboratory
+"KIM, JAEKWANG",linux@skku.edu, "Artificial Intelligence, Recommendation & Prediction System",Machine Intelligence Lab.
+"KIM, YUSUNG",yskim525@skku.edu,"Intelligent Systems, Machine Learning",Computer Systems & Intelligence Lab.
+"LEE, HANKOOK",hankook.lee@skku.edu,"Machine Learning, Deep Learning, Computer Vision",
+"LEE, JEE-HYONG",john@skku.edu,"Deep Learning, Machine Learning",
+"LEE, SUN JAE",sunjae.lee@skku.edu,"AI Agent System, Mobile Computing",Future Computing Lab
+"LEE, SUNG KIL",sungkil@skku.edu,"Deep Learning",Computer Graphics Lab.
+"PARK, HOGUN",hogunpark@skku.edu,"Machine Learning",LearnData laboratory
+"SEO, EUI SEONG",euiseong@skku.edu,Cloud Computing,
+"SHIN, DONG KUN",dongkun@skku.edu,"On-Device AI, OS/File systems, Storage;",Intelligent Embedded Systems
+"TAMER, ABUHMED",tamer@skku.edu,ML/DL for Healthcare Applications;,InfoLab
+"WOO, SIMON SUNGIL",swoo@g.skku.edu,"Human Computer Interaction (HCI), Satellite Systems",
+"HONG, SUNGEUN",csehong@skku.edu,"Robot Vision",AI & Media Lab
+"KIM, UNG MO",ukim@skku.edu,"Web Information Retrieval, Databases",
+"LEE, JOONWON",joonwon@skku.edu, Operating System,
