@@ -1,0 +1,103 @@
+name,email,research,lab
+JiYeon Kang,jkangrobot@gist.ac.kr,Intelligent Robotics Technology,AI‑based Wearable Robotics Lab
+Kang Il Kim,kikim01@gist.ac.kr,Machine Learning,Intelligence Representation & Reasoning Lab
+KyungJoong Kim,kjkim@gist.ac.kr,Vehicle AI,Cognition & Intelligence Lab
+Mansu Kim,mansu.kim@gist.ac.kr,Medical Artificial Intelligence,Laboratory of artificial intelligence on medical applications
+Sundong Kim,sundong@gist.ac.kr,Human‑like AI,Data Science Laboratory
+SeungJun Kim,seungjun@gist.ac.kr,"Human‑Computer Interaction, Physical AI Interaction (Robotics, Vehicles)",Human-Centered Intelligent Systems (HCIS) Lab
+BoChang Moon,bmoon@gist.ac.kr,Culture Technology,Computer Graphics Lab
+GunHyuk Park,maharaga@gist.ac.kr,"Medical / Wearable Devices, Human‑Computer Interaction",Haptic Assistive Media Laboratory
+Chang Wook Ahn,cwan@gist.ac.kr,Machine Learning,Meta‑Evolutionary Machine Intelligence Laboratory
+Jung Won Yoon,jyoon@gist.ac.kr,Intelligent Robotics Technology,Intelligent Medical Robotics Laboratory
+Kyoobin Lee,kyoobinlee@gist.ac.kr,"AI with Robotics, AI with Medicine, AI with Military, AI with Industry",Artificial Intelligence Lab
+YongGu Lee,lygu@gist.ac.kr,Self-driving cars,GLAD (GIST Laboratory for Autonomous Driving)
+Hyunju Lee,hyunjulee@gist.ac.kr,Health Care AI for Disease Diagnosis,Data Mining & Computational Biology Lab
+Jin Hyuk Hong,jh7.hong@gist.ac.kr,Multimodal AI,Soft Computing & interaction Lab
+Jae Woong Soh,jaewoongsoh@gist.ac.kr,"Computer Vision, Machine Learning",Intelligent Vision Lab.
+Jong Won Shin,jwshin@gist.ac.kr,Speech Audio and Music Processing,Speech and Audio Processing Lab.
+Heung-No Lee,heungno@gist.ac.kr,Machine Learning,INFONET Lab.
+Euiseok Hwang,euiseokh@gist.ac.kr,IoT Security and AI,Intelligent Information Systems Lab.
+Brian J. d'Auriol,dauriol@gist.ac.kr,,Visual Enabled Computing Lab.
+"Kim, Sungchan",s.kim@jbnu.ac.kr,"Artificial Intelligence, Computer Vision",Vision and Learning Lab
+"Kim, Hyungki",hk.kim@jbnu.ac.kr,Visualization,Visual Computing Lab
+"Park, Hyunchan",hyunchan.park@jbnu.ac.kr,"Operating System, Virtualization",Operating System Lab
+"Yang, Jaedong",jdyang@jbnu.ac.kr,Social Web,Intelligent Database Lab
+"Oh, Il-Seok",isoh@jbnu.ac.kr,"Computer Vision, Pattern Recognition",Computer Vision Lab
+"Yoon, Su-Kyung",sk.yoon@jbnu.ac.kr,Computer Architecture / Memory System,High Performance Computing Lab
+"Lee, Joon",whoanchlee@jbnu.ac.kr,"Artificial Intelligence, Computer Vision",Artificial Intelligence Lab
+"Lee, Hyojong",hlee@jbnu.ac.kr,"Parallel Image Processing, Medical Imaging",Software Engineering Lab
+"Cho, Gihwang",hcho@jbnu.ac.kr,Networks,Mobile Computing Lab
+"Kang, Dong Ki",dongkikang@jbnu.ac.kr,Distributed Computing,
+"Kwak, Young-Tae",ytkwak@jbnu.ac.kr,"Pattern recognition, Image Processing",
+"Kim, Sungchan",s.k@jbnu.ac.kr,"Artificial Intelligence, Computer Vision",
+"Park, Soonchan",soonchan.park@jbnu.ac.kr,"Image/video synthesis AI, Pattern Recognition",
+"Park, Hyunchan",hyunchan.park@jbnu.ac.kr,"Operating Systems, Cloud computing",
+"Sung, Jihoon",jh.sung@jbnu.ac.kr,Networks,
+"Song, Hyun-Je",hyunje.song@jbnu.ac.kr,Machine Learning,
+"Oh, Il-Seok",isoh@jbnu.ac.kr,Computer Vision,
+"Lee, Kyungsu",ksl@jbnu.ac.kr,Deep Learning,
+"Lee, Seho",seholee@jbnu.ac.kr,"Image Processing, Computer Vision",
+"Chang, Jae-Woo",jwchang@jbnu.ac.kr,Database,
+"Jeong, Jongwook",jwjeong55@jbnu.ac.kr,Software and Interactive Technologies,
+Byungchul Tak,bctak@knu.ac.kr,"Container security enhancement study, NoSQL database monitoring and research on resources",Cloud System Application AI Lab
+Chun-Hee Lee,chunhee@knu.ac.kr,"Large-scale data management and analysis (knowledge graph data, social network data, artificial intelligence-related data)",Large-Scale Data Computing Lab
+Deunsol Jung,deunsol.jung@knu.ac.kr,Research topics in visual artificial intelligence,Computer Vision Lab
+Dongkyun Kim,dongkyun@knu.ac.kr,"Vehicle Network (V2X), Internet of Things, underwater network, sensor network, next-generation internet",Intelligent Network Lab
+Eunjoo Lee,ejlee@knu.ac.kr,Study on AI-based customized education support,Software Engineering Lab
+Hogi Baek,neloyou@knu.ac.kr,"Vehicle communication technology (V2X/V2V, autonomous vehicle control technology), Multi-access technology in IoT environment (Wi-Fi, WPAN, WBAN)",Advanced Intelligent Networking (AIN) Lab
+Jaehyup Lee,jaehyuplee@knu.ac.kr,"Artificial intelligence-based computer vision research, Artificial intelligence-based satellite image utilization research",Artificial Intelligence Research Lab (AIR lab)
+Jaeil Kim,jaeilkim@knu.ac.kr,"Image Processing, Artificial Intelligence, Machine Learning",Image Processing and Analysis Laboratory (IPA Lab)
+Jiyeon Lee,jiyeon@knu.ac.kr,Web security,SECURE Lab.
+Jongtaek Lee,jongtaeklee@knu.ac.kr,"Multi-user 3D posture estimation and evaluation using multiple cameras, Self-rehabilitation exercise platform based on sensorization of everyday objects using artificial intelligence",Vision & Intelligent Systems Lab.
+Limei Peng,auroraplm@knu.ac.kr,Vehicle communication,Convergence Communication and Networking Lab
+Myeonggyun Han,mhan@knu.ac.kr,"Large-scale data management and analysis (knowledge graph data, social network data, artificial intelligence-related data)",Computer Systems and AI Lab
+Youngkyoon Suh,yksuh@knu.ac.kr," ""Scalable IoT Data Engine, Database Performance""",Data Engineering and Intelligence Lab
+"BAK, JINYEONG",jy.bak@skku.edu,"Artificial Intelligence, Machine Learning",HLILab
+"CHO, JEAMIN",jmjo@skku.edu,; Human-Computer Interaction,Interactive Data Computing Laboratory
+"CHOI, HYOUNG-KEE",meosery@skku.edu,"Machine To Machine (M2M), Cloud Computing",Hackers in Intrusion
+"CHOO, HYUNSEUNG",choo@skku.edu,"Data Deep Learning (Life log, SKT Networks, Baseball Games), Intelligent Internet of Things (AI-IoT), Human-Things Interactions",Superintelligence Lab
+"EOM, YOUNG IK",yieom@skku.edu,"Operating System, File system, Storage system, Virtualization, Distributed Computing",Distributed Computing Lab.
+"HEO, JAE-PIL",jaepilheo@skku.edu,Collision Detection;,
+"JEONG, JAE HOON",pauljeong@skku.edu,"Vehicular Networks, Mobile Computing",Internet of Things (IoT) Laboratory
+"KIM, JAEKWANG",linux@skku.edu," ""Artificial Intelligence, Recommendation & Prediction System""",Machine Intelligence Lab.
+"KIM, YUSUNG",yskim525@skku.edu,"Intelligent Systems, Machine Learning",Computer Systems & Intelligence Lab.
+"LEE, HANKOOK",hankook.lee@skku.edu,"Machine Learning, Deep Learning, Computer Vision",
+"LEE, JEE-HYONG",john@skku.edu,"Deep Learning, Machine Learning",
+"LEE, SUN JAE",sunjae.lee@skku.edu,"AI Agent System, Mobile Computing",Future Computing Lab
+"LEE, SUNG KIL",sungkil@skku.edu,Deep Learning,Computer Graphics Lab.
+"PARK, HOGUN",hogunpark@skku.edu,Machine Learning,LearnData laboratory
+"SEO, EUI SEONG",euiseong@skku.edu,Cloud Computing,
+"SHIN, DONG KUN",dongkun@skku.edu,"On-Device AI, OS/File systems, Storage;",Intelligent Embedded Systems
+"TAMER, ABUHMED",tamer@skku.edu,ML/DL for Healthcare Applications;,InfoLab
+"WOO, SIMON SUNGIL",swoo@g.skku.edu,"Human Computer Interaction (HCI), Satellite Systems",
+"HONG, SUNGEUN",csehong@skku.edu,Robot Vision,AI & Media Lab
+"KIM, UNG MO",ukim@skku.edu,"Web Information Retrieval, Databases",
+"LEE, JOONWON",joonwon@skku.edu, Operating System,
+Byung-Gon Chun,bgchun@snu.ac.kr,"Datacenter infrastructure / cloud computing, Operating systems",Software Platform Lab
+Seung-won Hwang,seungwonh@snu.ac.kr,Information retrieval and search engines,Language and Data Intelligence Lab
+Hanbyul Joo,hbjoo@snu.ac.kr,"Computer Vision, Machine Learning",Visual Computing Lab
+Gunhee Kim,gunhee@snu.ac.kr,"Computer Vision, Machine Learning",Vision and Learning Lab
+Jin-Soo Kim,jinsoo.kim@snu.ac.kr,"Operating System, Storage System, Parallel and Distributed Computing",Systems Software and Architecture Lab
+Youngki LEE,youngkilee@snu.ac.kr,"On-device AI Systems, Interactive AI agents, Mobile and Ubiquitous Computing",Human-Centered Computer Systems Lab
+KyoungSoo Park,kyoungsoo@gmail.com,"Systems support for AI, Computer networking; Distributed systems",T-Networking Lab
+Jaesik Park,jaesik.park@snu.ac.kr,"Computer Vision, Machine Learning",Visual and Geometric Intelligence Lab
+Jinwook Seo,jseo@snu.ac.kr,Human-Computer Interaction,Human-Computer Interaction Lab
+Hyun Oh Song,hyunoh@snu.ac.kr,Machine learning in Robotics,Machine Learning Lab
+Young-ri Choi,ychoi@unist.ac.kr,"Machine Learning, Databases, Operating Systems",System Software Laboratory
+Woongki Baek,wbaek@unist.ac.kr,"Machine Learning, Operating Systems",Intelligent System Software Lab
+Hyungon Moon,hyungon@unist.ac.kr,"Machine Learning, Operating Systems",CSSL
+Jooyong Yi,jooyong@unist.ac.kr, Software Engineering,Lab of Software
+Youngbin Im,ybim@unist.ac.kr,"Mobile Computing; Measurement & Performance analysis, Operating Systems",Next-generation Networks and Systems Laboratory
+Seulki Lee,seulki.lee@unist.ac.kr," ""Machine Learning, Mobile Computing""",Embedded AI Lab
+Jaeyeon Lee,jaeyeonlee@unist.ac.kr,Human-computer Interaction,TACT Lab
+Junghoon KIM,junghoon.kim@unist.ac.kr,"The Web & information retrieval, Databases",Data Mining Lab
+Seongil Wi,seongil.wi@unist.ac.kr,"The Web & information retrieval, Software Engineering",Web Security (WebSec) Lab
+Seungryul Baek,srbaek@unist.ac.kr,"Computer Vision, Machine Learning",UNIST Vision and Learning Lab
+Kyungdon Joo,kyungdon@unist.ac.kr,Computer Vision; Machine Learning,3D Vision & Robotics Lab
+Taehwan Kim,taehwankim@unist.ac.kr,"Computer Vision, Machine Learning","Machine Learning, Vision and Language Lab"
+Yeon-Chang Lee,yeonchang@unist.ac.kr,"Artificial Intelligence, The Web & Information retrieval",Data Intelligence Lab
+Kyungho Lee, KHLEE89@yonsei.ac.kr,,
+In kwon Lee,iklee@yonsei.ac.kr,,
+Hojung Cha,hjcha@cs.yonsei.ac.kr,,
+Seungjae Han,SEUNGJAEHAN@yonsei.ac.kr,,
+Bernd Burgstaller,BBURG@yonsei.ac.kr,,
