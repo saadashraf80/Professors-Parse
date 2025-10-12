@@ -72,14 +72,13 @@ function buildEmailBody(prof) {
     "yonsei.ac.kr": { name: "Yonsei University", country: "South Korea" }
   };
 
-  // Extract domain and find matching university
   const emailDomain = prof.email.split('@')[1].toLowerCase();
   const universityInfo =
     Object.entries(universityEmailMap).find(([domain]) =>
       emailDomain.endsWith(domain)
     )?.[1] || { name: "your university", country: "South Korea" };
 
-  // Clean and format research field
+  // Format research and lab mentions
   let formattedResearch = prof.research ? prof.research.trim() : null;
   if (formattedResearch && formattedResearch.includes(',')) {
     const parts = formattedResearch.split(',').map(p => p.trim()).filter(Boolean);
@@ -87,16 +86,15 @@ function buildEmailBody(prof) {
       formattedResearch = parts.slice(0, -1).join(', ') + ' and ' + parts.slice(-1);
   }
 
-  // Compose the combined sentence for research + lab
   let researchAndLab = "";
   if (formattedResearch && prof.lab) {
-    researchAndLab = `I was particularly drawn to your research on <b>${formattedResearch}</b> conducted at the <b>${prof.lab}</b>.`;
+    researchAndLab = `I was particularly inspired by your research on <b>${formattedResearch}</b> at the <b>${prof.lab}</b>, which reflects a strong synergy between innovative AI methodologies and real-world applications.`;
   } else if (formattedResearch) {
-    researchAndLab = `I was especially interested in your research on <b>${formattedResearch}</b>.`;
+    researchAndLab = `I was especially interested in your research on <b>${formattedResearch}</b>, which aligns with my interests in artificial intelligence and applied systems.`;
   } else if (prof.lab) {
-    researchAndLab = `I found the work being done at your <b>${prof.lab}</b> very inspiring.`;
+    researchAndLab = `I found the ongoing work at your <b>${prof.lab}</b> deeply engaging and relevant to my research interests.`;
   } else {
-    researchAndLab = `I was very interested to read about your research directions.`;
+    researchAndLab = `I was very interested to read about your ongoing research directions.`;
   }
 
   const locationText = `${universityInfo.name}, ${universityInfo.country}`;
@@ -104,19 +102,27 @@ function buildEmailBody(prof) {
   return `
 <p>Dear Professor ${prof.name.split(" ").slice(-1)[0]},</p>
 
-<p>My name is <b>Waqas Ali Qureshi</b>, and I am pursuing a B.E. in Software Engineering at the <b>National University of Sciences and Technology (NUST)</b>, Pakistan (CGPA 3.18/4, 7th semester). ${researchAndLab} It aligns strongly with my interests in artificial intelligence, multimodal learning, and intelligent software systems.</p>
+<p>My name is <b>Waqas Ali Qureshi</b>, and I am pursuing a B.E. in Software Engineering at the <b>National University of Sciences and Technology (NUST)</b>, Pakistan (CGPA 3.18/4, 7th semester). ${researchAndLab}</p>
 
-<p>I am currently researching <b>multimodal survival analysis for cardiovascular risk prediction</b>, integrating ECG signals, echocardiography, and clinical data using deep learning. My final year project involves developing an <b>AI-driven lead generation system</b> that automates over 70% of the process through large language models and a “Lead Memory Vault” for personalized outreach. Additionally, I have contributed to scalable systems through internships at <b>Markaz (YC W22)</b>—Pakistan’s second-largest marketplace—and <b>Ehsaas</b>.</p>
+<p>My background lies at the intersection of <b>software engineering, AI, and cloud systems</b>. I have gained practical experience at <b>Markaz (YC W22)</b>—Pakistan’s second-largest marketplace—where I enhanced authentication systems, built a voucher and SEO module, and optimized infrastructure costs by $700/month. It strengthened my technical foundation in <b>React, Node.js, DevOps, and scalable architectures</b>.</p>
 
-<p>I aspire to pursue a <b>Master’s degree at ${locationText}</b> to deepen my expertise at the intersection of <b>AI, robotics, and intelligent systems</b>. It would be a great honor to contribute to your research group and learn under your guidance. My CV is attached for your reference.</p>
+<p>Recently, I have developed a growing interest in <b>multimodal AI</b>, particularly how vision, text, and structured data can be jointly modeled to create intelligent systems. To build a solid foundation, I am currently studying <b>computer vision</b> and implementing small projects to strengthen my understanding of deep learning pipelines.</p>
+
+<p>My ongoing research includes <b>multimodal survival analysis for cardiovascular risk prediction</b>, integrating ECG, echocardiography, and clinical data through deep learning. For my final year project, I am building an <b>AI-driven lead generation system</b> that automates over 70% of the process using large language models and a dynamic “Lead Memory Vault” for context-aware personalization.</p>
+
+<p>I plan to pursue a <b>Master’s degree at ${locationText}</b> to deepen my expertise at the intersection of <b>AI, multimodal learning, and intelligent cloud systems</b>. It would be an honor to contribute to your research group and learn under your guidance. My CV is attached for your reference.</p>
 
 <p>Would you be open to discussing potential supervision or funded MSc opportunities for a motivated student with my background?</p>
 
 <p>Best regards,<br>
 <b>Waqas Ali Qureshi</b><br>
-<a href="mailto:waqasali00123@gmail.com">waqasali00123@gmail.com</a> | <a href="mailto:wqureshi.bese22seecs@seecs.edu.pk">wqureshi.bese22seecs@seecs.edu.pk</a> | +92 331 5849858</p>
+<a href="mailto:waqasali00123@gmail.com">waqasali00123@gmail.com</a> | 
+<a href="mailto:wqureshi.bese22seecs@seecs.edu.pk">wqureshi.bese22seecs@seecs.edu.pk</a> | 
+<a href="https://www.linkedin.com/in/waqas2714/">My Linkedin</a> | 
+<p>+92 331 5849858</p>
 `;
 }
+
 
 
 
