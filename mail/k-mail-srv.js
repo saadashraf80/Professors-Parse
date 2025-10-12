@@ -5,7 +5,7 @@ import nodemailer from "nodemailer";
 import "dotenv/config";
 
 // === CONFIG ===
-const CSV_PATH = path.resolve("k-test.csv");      // professors file
+const CSV_PATH = path.resolve("k-final.csv");      // professors file
 const CV_PATH = path.resolve("resume.pdf");     // your CV
 const SENT_LOG = path.resolve("k-sent.json");     // track sent emails
 const BATCH_SIZE = 10;                          // max per run
